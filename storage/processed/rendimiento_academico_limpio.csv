@@ -1,0 +1,507 @@
+id_estudiante,fecha_registro,edad,carrera,semestre,modalidad,turno,asistencia_pct,horas_estudio_sem,tareas_entregadas_pct,calificacion_parcial_1,calificacion_parcial_2,materias_reprobadas_prev,beca,calificacion_final,promedio_parciales,indice_compromiso,nivel_desempeno,en_riesgo
+EST-1001,2026-06-27,21,Ingeniería en Sistemas,1,Híbrida,Matutino,78.1,11.1,84.9,78.7,87.7,1,No,72.7,83.2,76.3,Satisfactorio,0
+EST-1002,2026-04-22,21,Ingeniería en Sistemas,6,En Línea,Vespertino,70.7,11.6,71.7,71.8,76.4,0,No,61.5,74.1,68.6,En Riesgo,1
+EST-1003,2026-04-15,24,Ciencia de Datos,5,Híbrida,Vespertino,88.3,15.9,83.3,78.1,75.2,2,No,71.6,76.6,84.5,Satisfactorio,0
+EST-1005,2026-02-12,22,Ingeniería Industrial,7,Presencial,Matutino,63.4,1.0,63.5,55.7,43.4,4,No,49.0,49.6,51.8,En Riesgo,1
+EST-1006,2026-05-19,25,Ingeniería en Sistemas,9,Híbrida,Matutino,71.1,9.2,61.6,74.4,64.7,2,No,61.4,69.6,62.3,En Riesgo,1
+EST-1007,2026-02-01,22,Ingeniería en Sistemas,6,Presencial,Matutino,84.6,8.1,61.5,72.3,66.0,2,Sí,71.9,69.2,66.5,Satisfactorio,0
+EST-1008,2026-05-09,24,Ciencia de Datos,7,Presencial,Matutino,100.0,18.0,96.3,87.0,97.9,0,No,94.5,92.4,96.5,Excelente,0
+EST-1009,2026-07-12,26,Contaduría Pública,8,Presencial,Matutino,78.0,8.6,66.4,73.9,67.7,1,No,71.7,70.8,66.4,Satisfactorio,0
+EST-1010,2026-03-22,22,Ciencia de Datos,6,Presencial,Matutino,82.5,9.4,70.6,84.4,80.4,0,No,80.4,82.4,70.6,Satisfactorio,0
+EST-1011,2026-01-17,23,Contaduría Pública,5,En Línea,Matutino,72.9,6.1,66.7,55.1,70.9,3,No,64.5,63.0,61.9,En Riesgo,1
+EST-1012,2026-02-03,22,Ciencia de Datos,9,Presencial,Matutino,78.6,5.6,85.7,70.0,63.3,2,No,74.9,66.6,71.3,Satisfactorio,0
+EST-1013,2026-04-30,24,Ingeniería en Sistemas,3,Híbrida,Matutino,81.0,5.5,67.5,75.0,54.1,2,No,64.8,64.6,64.9,En Riesgo,1
+EST-1014,2026-04-09,24,Ingeniería en Sistemas,2,En Línea,Matutino,82.3,9.1,75.0,67.0,78.6,1,No,72.7,72.8,72.0,Satisfactorio,0
+EST-1015,2026-04-01,21,Contaduría Pública,5,Híbrida,Matutino,68.5,4.8,65.4,57.9,61.6,2,Sí,61.2,59.8,58.4,En Riesgo,1
+EST-1016,2026-02-07,20,Ciencia de Datos,5,Presencial,Matutino,91.7,12.7,80.0,92.5,91.0,0,Sí,98.3,91.8,81.4,Excelente,0
+EST-1017,2026-02-15,24,Administración de Empresas,3,En Línea,Vespertino,84.0,7.3,72.0,77.7,64.9,1,No,79.1,71.3,69.7,Satisfactorio,0
+EST-1018,2026-02-19,19,Ciencia de Datos,4,Presencial,Matutino,78.7,7.9,71.8,64.8,73.5,2,Sí,53.9,69.2,68.1,En Riesgo,1
+EST-1019,2026-03-12,21,Ingeniería Industrial,7,Presencial,Matutino,69.7,1.0,64.5,64.5,50.6,3,No,54.2,57.6,54.7,En Riesgo,1
+EST-1020,2026-02-04,19,Administración de Empresas,1,Híbrida,Matutino,83.7,11.4,77.3,77.0,79.7,2,No,68.3,78.4,75.8,En Riesgo,1
+EST-1021,2026-02-11,22,Contaduría Pública,1,En Línea,Vespertino,75.5,10.8,70.4,67.8,63.8,2,No,60.4,65.8,69.2,En Riesgo,1
+EST-1022,2026-06-26,18,Administración de Empresas,3,Presencial,Vespertino,88.3,6.7,72.0,82.1,75.6,0,No,90.3,78.8,70.8,Excelente,0
+EST-1023,2026-03-27,22,Contaduría Pública,5,Híbrida,Vespertino,85.1,12.8,75.4,77.1,78.9,1,No,75.4,78.0,77.0,Satisfactorio,0
+EST-1024,2026-02-14,23,Contaduría Pública,3,Presencial,Vespertino,63.6,1.0,51.2,48.4,49.8,3,Sí,50.5,49.1,46.9,En Riesgo,1
+EST-1025,2026-05-07,21,Ingeniería Industrial,3,En Línea,Matutino,71.8,9.9,73.1,81.6,57.8,1,Sí,72.5,69.7,67.9,Satisfactorio,1
+EST-1026,2026-01-30,21,Contaduría Pública,2,En Línea,Matutino,77.0,10.5,77.9,74.4,69.1,2,Sí,67.6,71.8,72.5,En Riesgo,1
+EST-1027,2026-06-29,23,Ciencia de Datos,5,En Línea,Matutino,83.7,12.1,78.0,72.7,61.2,2,No,63.3,67.0,76.8,En Riesgo,1
+EST-1028,2026-03-24,20,Contaduría Pública,1,Híbrida,Matutino,73.9,10.0,66.7,46.3,57.0,3,No,53.6,51.6,66.2,En Riesgo,1
+EST-1029,2026-04-28,19,Contaduría Pública,1,Híbrida,Vespertino,85.2,8.4,81.8,63.7,74.8,0,No,65.3,69.2,75.2,En Riesgo,1
+EST-1030,2026-03-30,23,Contaduría Pública,5,Presencial,Vespertino,75.6,9.5,78.0,66.8,82.5,2,No,76.6,74.6,70.9,Satisfactorio,0
+EST-1031,2026-06-03,25,Administración de Empresas,8,En Línea,Nocturno,81.7,7.5,70.5,75.3,65.2,2,No,78.8,70.2,68.4,Satisfactorio,0
+EST-1032,2026-02-23,23,Ingeniería en Sistemas,8,Híbrida,Matutino,78.6,7.4,81.8,73.7,66.6,0,No,64.5,70.2,71.6,En Riesgo,1
+EST-1033,2026-07-11,19,Ingeniería Industrial,1,Presencial,Vespertino,88.8,15.3,95.5,100.0,99.2,0,Sí,94.3,99.6,89.0,Excelente,0
+EST-1034,2026-06-14,22,Ingeniería Industrial,7,Híbrida,Matutino,100.0,22.1,100.0,100.0,100.0,0,Sí,98.8,100.0,100.0,Excelente,0
+EST-1035,2026-04-15,21,Ciencia de Datos,4,Híbrida,Vespertino,56.2,1.0,53.9,44.3,57.1,2,No,48.6,50.7,45.0,En Riesgo,1
+EST-1036,2026-03-31,20,Ingeniería Industrial,2,Presencial,Matutino,91.8,10.3,73.8,66.6,80.9,2,No,76.3,73.8,76.5,Satisfactorio,0
+EST-1037,2026-06-07,18,Ingeniería Industrial,4,Híbrida,Matutino,86.2,12.5,100.0,85.1,84.6,2,No,78.7,84.8,87.0,Satisfactorio,0
+EST-1038,2026-03-27,22,Ingeniería en Sistemas,6,Presencial,Matutino,75.7,1.0,68.2,59.0,57.9,3,Sí,72.7,58.4,58.6,Satisfactorio,0
+EST-1039,2026-06-05,22,Ciencia de Datos,4,En Línea,Matutino,56.5,9.6,60.2,59.3,54.7,3,No,54.6,57.0,56.3,En Riesgo,1
+EST-1040,2026-02-11,23,Administración de Empresas,9,Presencial,Vespertino,90.8,14.5,100.0,77.0,84.8,3,No,78.5,80.9,90.8,Satisfactorio,0
+EST-1041,2026-06-18,18,Administración de Empresas,2,Híbrida,Matutino,65.4,1.4,59.7,57.7,47.5,3,No,50.0,52.6,51.4,En Riesgo,1
+EST-1042,2026-04-09,21,Ingeniería en Sistemas,7,Presencial,Vespertino,86.9,18.4,89.7,97.8,92.4,0,No,100.0,95.1,89.0,Excelente,0
+EST-1043,2026-01-21,22,Contaduría Pública,5,Presencial,Matutino,56.4,2.3,45.2,44.5,25.6,4,No,39.1,35.0,42.9,En Riesgo,1
+EST-1044,2026-03-25,24,Administración de Empresas,7,Presencial,Matutino,82.5,10.2,84.4,76.0,82.7,0,Sí,79.1,79.4,77.0,Satisfactorio,0
+EST-1045,2026-05-31,22,Ciencia de Datos,9,Híbrida,Vespertino,84.6,10.6,93.1,77.2,87.4,1,No,79.8,82.3,81.7,Satisfactorio,0
+EST-1046,2026-04-04,20,Ingeniería Industrial,4,Presencial,Matutino,95.7,16.2,85.5,75.8,91.7,0,No,82.0,83.8,88.7,Satisfactorio,0
+EST-1047,2026-06-08,23,Contaduría Pública,6,En Línea,Vespertino,81.4,13.0,86.9,77.4,88.0,1,No,91.9,82.7,80.3,Excelente,0
+EST-1048,2026-05-16,22,Contaduría Pública,3,En Línea,Matutino,83.0,19.2,100.0,91.4,97.7,1,No,91.9,94.6,92.4,Excelente,0
+EST-1049,2026-04-23,25,Ingeniería Industrial,5,Híbrida,Matutino,69.4,6.5,55.7,54.9,50.1,4,Sí,37.6,52.5,56.5,En Riesgo,1
+EST-1050,2026-05-19,19,Ciencia de Datos,4,En Línea,Matutino,80.2,8.6,80.7,79.3,88.6,0,Sí,77.3,83.9,73.0,Satisfactorio,0
+EST-1051,2026-03-28,22,Administración de Empresas,4,Híbrida,Matutino,59.9,10.6,70.6,64.2,72.9,2,No,49.7,68.6,62.8,En Riesgo,1
+EST-1052,2026-03-25,23,Administración de Empresas,9,Presencial,Matutino,89.1,11.0,80.9,78.9,78.2,2,No,95.8,78.6,79.0,Excelente,0
+EST-1053,2026-05-09,20,Contaduría Pública,1,En Línea,Matutino,81.2,10.5,83.3,85.0,84.9,0,No,78.9,85.0,76.3,Satisfactorio,0
+EST-1054,2026-05-29,18,Ingeniería Industrial,2,En Línea,Vespertino,76.9,9.5,70.7,77.5,72.6,1,No,67.5,75.0,68.5,En Riesgo,1
+EST-1055,2026-05-13,21,Administración de Empresas,3,En Línea,Matutino,74.3,7.2,80.7,45.9,66.2,3,Sí,53.7,56.0,69.2,En Riesgo,1
+EST-1056,2026-03-03,23,Administración de Empresas,8,Presencial,Vespertino,98.4,8.4,100.0,96.1,95.7,0,Sí,100.0,95.9,87.8,Excelente,0
+EST-1057,2026-01-29,21,Ingeniería en Sistemas,7,Presencial,Vespertino,51.9,1.0,54.1,52.8,44.5,3,Sí,39.5,48.6,43.4,En Riesgo,1
+EST-1058,2026-03-03,25,Administración de Empresas,9,Presencial,Vespertino,90.2,13.7,80.6,76.4,91.3,2,Sí,89.1,83.8,82.0,Excelente,0
+EST-1059,2026-07-13,23,Ciencia de Datos,6,Presencial,Matutino,93.9,13.2,75.5,67.8,74.3,2,No,76.1,71.0,81.0,Satisfactorio,0
+EST-1060,2026-06-05,22,Contaduría Pública,3,Híbrida,Matutino,88.0,13.7,93.6,99.2,87.0,1,No,100.0,93.1,86.3,Excelente,0
+EST-1061,2026-02-23,22,Ciencia de Datos,6,En Línea,Vespertino,76.3,7.9,69.9,67.8,82.4,0,Sí,66.4,75.1,66.4,En Riesgo,1
+EST-1062,2026-04-05,22,Ingeniería Industrial,6,En Línea,Matutino,68.1,4.5,65.2,65.3,60.1,2,No,66.1,62.7,57.8,En Riesgo,1
+EST-1063,2026-02-07,23,Administración de Empresas,9,Presencial,Matutino,74.6,8.5,76.9,78.9,75.5,1,Sí,78.2,77.2,69.1,Satisfactorio,1
+EST-1064,2026-07-08,22,Contaduría Pública,2,Presencial,Matutino,95.1,14.9,97.1,86.7,93.3,0,No,92.3,90.0,91.8,Excelente,0
+EST-1065,2026-05-25,24,Contaduría Pública,8,Híbrida,Matutino,78.1,6.4,68.4,69.5,68.5,1,No,53.6,69.0,65.0,En Riesgo,1
+EST-1066,2026-01-23,21,Contaduría Pública,2,Presencial,Matutino,76.3,4.6,69.1,74.5,70.2,0,No,63.4,72.4,62.8,En Riesgo,1
+EST-1067,2026-07-08,22,Ingeniería Industrial,8,Presencial,Matutino,76.7,11.4,76.5,65.8,75.0,3,No,77.0,70.4,72.7,Satisfactorio,0
+EST-1069,2026-03-07,23,Ingeniería Industrial,6,Presencial,Matutino,67.7,1.0,77.6,48.9,68.4,3,Sí,59.8,58.6,59.1,En Riesgo,1
+EST-1070,2026-06-28,23,Contaduría Pública,9,Presencial,Nocturno,74.3,8.9,71.1,73.2,76.5,1,No,81.3,74.8,67.1,Satisfactorio,1
+EST-1071,2026-03-19,22,Ingeniería en Sistemas,5,Presencial,Matutino,87.4,13.4,85.7,77.8,74.6,1,No,82.4,76.2,82.6,Satisfactorio,0
+EST-1072,2026-06-19,25,Ingeniería Industrial,7,Híbrida,Nocturno,78.2,13.3,74.6,77.0,71.1,0,No,72.1,74.0,74.4,Satisfactorio,0
+EST-1073,2026-05-20,25,Ingeniería en Sistemas,9,Presencial,Matutino,82.1,12.4,86.8,80.0,80.6,1,No,80.5,80.3,80.0,Satisfactorio,0
+EST-1074,2026-05-02,23,Ingeniería Industrial,7,Presencial,Nocturno,100.0,20.9,100.0,94.8,100.0,0,No,98.0,97.4,100.0,Excelente,0
+EST-1075,2026-03-04,20,Ingeniería en Sistemas,1,En Línea,Matutino,60.3,3.8,61.1,53.4,51.8,4,Sí,48.2,52.6,52.4,En Riesgo,1
+EST-1076,2026-02-20,19,Contaduría Pública,4,Presencial,Matutino,60.4,6.5,67.9,57.9,52.6,3,No,60.1,55.2,57.8,En Riesgo,1
+EST-1077,2026-05-13,22,Ingeniería en Sistemas,9,Presencial,Matutino,81.8,12.1,72.8,65.2,75.8,1,Sí,76.3,70.5,73.9,Satisfactorio,0
+EST-1078,2026-02-14,22,Administración de Empresas,4,Híbrida,Vespertino,86.5,10.2,85.5,74.1,69.4,1,No,83.6,71.8,79.0,Satisfactorio,0
+EST-1079,2026-06-05,23,Contaduría Pública,7,Presencial,Matutino,87.3,15.5,92.9,75.7,88.6,1,Sí,82.7,82.2,87.6,Satisfactorio,0
+EST-1080,2026-07-05,18,Ingeniería en Sistemas,1,Presencial,Nocturno,83.9,9.4,81.0,75.3,76.4,0,Sí,73.4,75.8,75.4,Satisfactorio,0
+EST-1081,2026-02-08,21,Contaduría Pública,3,Presencial,Vespertino,100.0,17.4,78.0,89.3,85.4,0,No,89.8,87.4,88.6,Excelente,0
+EST-1082,2026-06-08,23,Ingeniería en Sistemas,9,En Línea,Matutino,67.3,7.2,84.5,62.8,57.8,2,No,59.7,60.3,67.9,En Riesgo,1
+EST-1083,2026-06-02,26,Ingeniería Industrial,7,Híbrida,Matutino,81.5,9.9,63.1,62.0,79.7,2,No,73.7,70.8,67.7,Satisfactorio,0
+EST-1084,2026-03-31,20,Ciencia de Datos,2,Presencial,Matutino,61.7,5.4,65.3,57.8,53.8,3,No,56.8,55.8,56.2,En Riesgo,1
+EST-1085,2026-04-30,22,Administración de Empresas,2,Híbrida,Vespertino,79.3,9.0,75.9,73.5,74.3,2,No,71.0,73.9,71.1,Satisfactorio,0
+EST-1087,2026-06-04,24,Ingeniería en Sistemas,8,En Línea,Matutino,68.2,1.0,53.6,53.8,61.1,3,Sí,57.0,57.4,49.7,En Riesgo,1
+EST-1088,2026-06-01,22,Contaduría Pública,2,Presencial,Matutino,95.5,10.1,82.4,68.6,77.6,0,No,86.8,73.1,81.3,Excelente,0
+EST-1089,2026-02-05,21,Ingeniería en Sistemas,3,Presencial,Matutino,74.6,10.6,58.5,72.4,64.4,3,No,68.1,68.4,63.8,En Riesgo,1
+EST-1090,2026-07-02,23,Administración de Empresas,7,Presencial,Vespertino,72.5,8.0,66.0,54.7,71.6,2,Sí,62.9,63.2,63.4,En Riesgo,1
+EST-1091,2026-06-22,21,Ciencia de Datos,5,En Línea,Vespertino,78.4,9.7,73.8,61.6,64.1,3,Sí,56.1,62.8,70.6,En Riesgo,1
+EST-1092,2026-02-18,24,Ciencia de Datos,7,En Línea,Vespertino,69.3,9.7,62.5,66.4,65.9,2,No,58.0,66.2,62.4,En Riesgo,1
+EST-1093,2026-01-25,23,Administración de Empresas,9,Presencial,Matutino,69.3,5.4,61.0,70.5,65.4,4,Sí,68.4,68.0,57.5,En Riesgo,1
+EST-1094,2026-02-27,24,Ingeniería Industrial,5,Presencial,Matutino,97.5,22.1,100.0,81.5,100.0,0,No,92.8,90.8,99.0,Excelente,0
+EST-1096,2026-07-08,17,Ingeniería en Sistemas,1,Presencial,Vespertino,100.0,16.3,96.0,92.0,91.8,0,No,90.8,91.9,94.7,Excelente,0
+EST-1097,2026-02-07,18,Ingeniería en Sistemas,1,Presencial,Matutino,78.3,7.8,78.0,63.8,58.7,3,No,61.8,61.2,70.3,En Riesgo,1
+EST-1098,2026-03-10,24,Ciencia de Datos,7,Híbrida,Matutino,88.2,16.7,95.5,99.3,94.3,0,Sí,91.1,96.8,90.2,Excelente,0
+EST-1099,2026-01-28,23,Ciencia de Datos,8,Presencial,Matutino,82.8,9.4,70.2,74.8,64.0,2,No,64.7,69.4,70.6,En Riesgo,1
+EST-1100,2026-05-03,20,Administración de Empresas,2,Híbrida,Vespertino,90.2,19.4,77.4,93.2,76.8,1,Sí,77.7,85.0,86.4,Satisfactorio,0
+EST-1101,2026-07-04,23,Ciencia de Datos,2,Presencial,Matutino,71.8,10.3,77.7,70.3,55.0,2,No,62.7,62.6,70.1,En Riesgo,1
+EST-1102,2026-06-10,20,Ingeniería en Sistemas,4,Híbrida,Matutino,84.6,8.1,93.0,92.8,88.8,2,No,89.3,90.8,79.1,Excelente,0
+EST-1103,2026-05-27,22,Ingeniería en Sistemas,7,Presencial,Matutino,100.0,19.8,100.0,95.9,100.0,0,Sí,91.0,98.0,99.8,Excelente,0
+EST-1104,2026-04-10,23,Ingeniería en Sistemas,7,En Línea,Vespertino,74.2,7.4,70.0,65.7,80.1,3,Sí,75.2,72.9,65.1,Satisfactorio,1
+EST-1105,2026-05-06,23,Ciencia de Datos,4,Presencial,Nocturno,73.1,11.1,72.7,71.6,72.8,4,No,68.1,72.2,69.4,En Riesgo,1
+EST-1106,2026-07-12,21,Contaduría Pública,1,Presencial,Nocturno,63.7,8.7,74.5,85.3,80.6,1,Sí,89.9,82.9,64.0,Excelente,1
+EST-1107,2026-04-20,23,Ingeniería en Sistemas,5,En Línea,Matutino,80.0,8.8,82.1,92.0,91.6,0,No,100.0,91.8,73.6,Excelente,0
+EST-1108,2026-06-21,23,Ciencia de Datos,5,Presencial,Nocturno,93.5,10.9,93.2,78.0,92.8,1,No,86.1,85.4,85.6,Excelente,0
+EST-1109,2026-03-27,29,Ingeniería en Sistemas,8,Híbrida,Vespertino,82.6,10.3,88.0,100.0,93.5,0,Sí,95.4,96.8,78.5,Excelente,0
+EST-1110,2026-06-09,25,Contaduría Pública,3,Híbrida,Matutino,86.5,13.0,96.1,86.9,85.7,1,No,93.3,86.3,86.0,Excelente,0
+EST-1111,2026-02-02,20,Ingeniería Industrial,7,Híbrida,Matutino,100.0,22.2,100.0,96.1,89.3,0,No,100.0,92.7,100.0,Excelente,0
+EST-1112,2026-06-09,19,Ingeniería en Sistemas,3,Híbrida,Nocturno,90.7,12.8,78.7,75.1,85.1,1,No,79.5,80.1,80.6,Satisfactorio,0
+EST-1113,2026-02-26,20,Administración de Empresas,8,En Línea,Matutino,86.3,13.5,94.0,84.3,81.8,1,No,88.1,83.0,85.6,Excelente,0
+EST-1114,2026-02-26,23,Contaduría Pública,7,Presencial,Matutino,99.5,13.7,78.3,95.5,89.6,0,Sí,93.0,92.6,84.8,Excelente,0
+EST-1115,2026-02-04,17,Administración de Empresas,2,Presencial,Matutino,82.8,12.0,88.1,80.6,88.1,0,Sí,80.8,84.4,80.4,Satisfactorio,0
+EST-1116,2026-07-09,22,Administración de Empresas,4,Presencial,Matutino,71.6,13.0,66.1,63.5,82.1,1,No,76.8,72.8,68.1,Satisfactorio,1
+EST-1118,2026-02-28,22,Ingeniería Industrial,7,Presencial,Vespertino,100.0,18.2,100.0,78.7,96.8,0,No,90.9,87.8,98.2,Excelente,0
+EST-1119,2026-05-01,22,Contaduría Pública,2,Presencial,Matutino,71.0,1.0,53.1,50.4,62.0,3,No,60.5,56.2,50.6,En Riesgo,1
+EST-1120,2026-06-26,23,Ingeniería en Sistemas,1,Presencial,Vespertino,92.1,12.9,89.8,82.3,88.8,0,No,85.0,85.6,85.7,Excelente,0
+EST-1121,2026-02-17,23,Ciencia de Datos,1,Presencial,Vespertino,72.8,13.4,74.1,76.6,81.6,1,No,67.9,79.1,72.2,En Riesgo,1
+EST-1122,2026-07-01,21,Ingeniería Industrial,4,Presencial,Vespertino,78.8,10.1,79.2,68.2,64.6,0,No,53.5,66.4,73.3,En Riesgo,1
+EST-1123,2026-07-05,22,Ingeniería Industrial,9,Presencial,Matutino,63.8,8.2,65.9,85.2,60.2,1,Sí,75.4,72.7,60.1,Satisfactorio,1
+EST-1124,2026-06-22,21,Ingeniería en Sistemas,8,En Línea,Vespertino,75.3,11.9,71.2,74.6,62.6,2,No,70.7,68.6,70.5,Satisfactorio,0
+EST-1127,2026-01-27,19,Ingeniería en Sistemas,1,Presencial,Matutino,85.9,11.1,83.7,78.8,83.5,1,Sí,72.7,81.2,78.9,Satisfactorio,0
+EST-1128,2026-03-07,22,Ingeniería Industrial,7,Presencial,Matutino,100.0,13.0,85.7,73.9,94.0,0,No,79.3,84.0,87.3,Satisfactorio,0
+EST-1129,2026-03-30,25,Ingeniería Industrial,6,Presencial,Matutino,70.7,7.6,51.9,63.1,55.8,4,Sí,52.8,59.4,56.6,En Riesgo,1
+EST-1130,2026-02-24,21,Ingeniería en Sistemas,7,En Línea,Vespertino,67.5,5.2,48.3,39.7,49.2,4,No,29.9,44.4,51.5,En Riesgo,1
+EST-1131,2026-03-13,26,Ingeniería Industrial,9,Híbrida,Vespertino,89.9,18.5,82.9,67.5,80.3,1,Sí,83.9,73.9,87.6,Satisfactorio,0
+EST-1132,2026-02-04,24,Administración de Empresas,8,En Línea,Matutino,74.7,4.2,68.7,65.5,60.8,3,No,60.8,63.2,61.6,En Riesgo,1
+EST-1133,2026-06-17,22,Administración de Empresas,6,Híbrida,Matutino,79.7,1.9,65.2,58.9,57.4,3,No,59.1,58.2,59.9,En Riesgo,1
+EST-1134,2026-06-26,21,Contaduría Pública,2,Híbrida,Matutino,86.1,9.6,84.1,76.8,76.1,3,No,68.6,76.4,77.7,En Riesgo,1
+EST-1135,2026-07-11,21,Ciencia de Datos,5,Presencial,Matutino,95.8,16.1,91.8,87.3,91.6,0,Sí,90.2,89.4,91.1,Excelente,0
+EST-1136,2026-02-13,21,Ingeniería Industrial,9,Presencial,Vespertino,68.9,5.6,52.7,42.0,51.5,4,No,44.3,46.8,54.2,En Riesgo,1
+EST-1137,2026-06-21,22,Contaduría Pública,4,Híbrida,Vespertino,99.2,21.4,100.0,100.0,92.4,0,No,94.3,96.2,99.7,Excelente,0
+EST-1138,2026-03-31,23,Administración de Empresas,3,En Línea,Matutino,76.0,11.6,75.8,79.7,75.7,1,No,75.0,77.7,72.3,Satisfactorio,0
+EST-1139,2026-04-06,22,Contaduría Pública,4,En Línea,Vespertino,68.5,8.8,74.9,67.9,76.4,1,No,78.2,72.2,66.2,Satisfactorio,1
+EST-1140,2026-04-07,20,Administración de Empresas,2,Presencial,Matutino,97.8,15.4,100.0,96.2,99.4,0,Sí,95.9,97.8,94.5,Excelente,0
+EST-1141,2026-07-13,19,Administración de Empresas,2,Híbrida,Matutino,96.9,14.4,76.2,89.6,94.5,0,Sí,84.0,92.0,83.6,Satisfactorio,0
+EST-1142,2026-07-09,22,Ingeniería Industrial,2,Presencial,Nocturno,81.0,11.9,82.6,65.1,82.1,1,No,70.7,73.6,77.3,Satisfactorio,0
+EST-1143,2026-04-13,23,Ciencia de Datos,7,En Línea,Nocturno,85.0,13.2,77.4,94.3,86.7,0,No,94.9,90.5,78.2,Excelente,0
+EST-1144,2026-05-19,22,Administración de Empresas,6,Híbrida,Matutino,68.9,5.8,72.0,61.5,63.5,3,No,69.5,62.5,62.2,En Riesgo,1
+EST-1145,2026-03-27,21,Ciencia de Datos,9,Presencial,Vespertino,72.3,2.8,65.0,62.3,56.5,2,No,63.3,59.4,57.7,En Riesgo,1
+EST-1146,2026-05-23,22,Ingeniería en Sistemas,4,En Línea,Vespertino,92.0,10.9,84.6,74.1,89.6,2,No,78.8,81.8,81.5,Satisfactorio,0
+EST-1147,2026-01-26,21,Ingeniería en Sistemas,6,Presencial,Nocturno,67.9,6.5,64.1,46.0,51.3,3,No,53.0,48.6,59.3,En Riesgo,1
+EST-1148,2026-06-28,22,Ingeniería Industrial,4,Presencial,Matutino,80.5,11.1,88.3,83.0,65.7,2,No,75.1,74.4,78.6,Satisfactorio,0
+EST-1149,2026-04-28,22,Contaduría Pública,1,En Línea,Vespertino,53.3,1.0,45.3,42.8,48.6,4,Sí,31.8,45.7,40.4,En Riesgo,1
+EST-1150,2026-05-24,19,Administración de Empresas,3,Híbrida,Matutino,55.3,1.0,52.3,52.2,53.7,4,No,42.6,53.0,44.0,En Riesgo,1
+EST-1151,2026-07-12,21,Contaduría Pública,2,Presencial,Matutino,54.3,1.0,52.2,51.7,50.8,3,Sí,40.1,51.2,43.6,En Riesgo,1
+EST-1152,2026-03-08,23,Administración de Empresas,9,Híbrida,Vespertino,71.3,6.7,73.3,54.6,73.1,2,No,56.7,63.8,64.5,En Riesgo,1
+EST-1153,2026-06-26,20,Ingeniería en Sistemas,2,En Línea,Matutino,75.2,12.8,73.7,72.4,87.7,0,Sí,75.1,80.1,72.4,Satisfactorio,0
+EST-1154,2026-03-17,26,Ingeniería en Sistemas,3,Presencial,Matutino,70.4,8.6,71.5,54.4,59.0,1,No,56.6,56.7,65.4,En Riesgo,1
+EST-1155,2026-06-07,25,Ingeniería en Sistemas,9,Presencial,Nocturno,56.5,1.0,38.8,38.1,45.0,2,No,40.8,41.6,39.1,En Riesgo,1
+EST-1156,2026-04-15,18,Contaduría Pública,9,Presencial,Nocturno,100.0,17.6,96.1,93.2,87.2,0,Sí,100.0,90.2,96.0,Excelente,0
+EST-1157,2026-07-07,22,Administración de Empresas,1,Híbrida,Vespertino,68.5,12.1,92.3,59.5,82.3,0,No,78.3,70.9,76.4,Satisfactorio,1
+EST-1158,2026-07-10,19,Ingeniería en Sistemas,1,Híbrida,Matutino,81.0,7.3,69.4,89.1,67.7,2,Sí,76.7,78.4,67.5,Satisfactorio,0
+EST-1159,2026-03-16,24,Contaduría Pública,7,En Línea,Matutino,67.1,3.5,63.8,47.5,47.0,4,No,43.6,47.2,55.9,En Riesgo,1
+EST-1161,2026-02-04,22,Ciencia de Datos,6,Presencial,Matutino,89.0,16.4,91.6,72.8,79.3,0,No,77.2,76.0,88.6,Satisfactorio,0
+EST-1162,2026-04-26,21,Contaduría Pública,2,Presencial,Vespertino,93.1,16.3,100.0,96.3,90.4,0,Sí,93.7,93.4,93.5,Excelente,0
+EST-1163,2026-06-16,22,Administración de Empresas,7,Híbrida,Vespertino,92.9,11.6,85.0,81.8,81.9,1,No,86.8,81.8,82.8,Excelente,0
+EST-1164,2026-03-04,20,Administración de Empresas,9,Presencial,Matutino,59.7,5.9,64.4,54.2,63.8,2,No,49.2,59.0,55.5,En Riesgo,1
+EST-1165,2026-01-19,22,Ciencia de Datos,1,En Línea,Matutino,81.0,10.9,78.8,80.8,86.9,1,Sí,82.6,83.8,74.8,Satisfactorio,0
+EST-1166,2026-04-22,18,Ingeniería en Sistemas,2,En Línea,Vespertino,87.2,14.7,84.9,79.3,80.0,1,No,76.5,79.6,83.5,Satisfactorio,0
+EST-1167,2026-07-04,24,Ciencia de Datos,2,Presencial,Matutino,79.7,12.3,88.3,75.6,69.1,1,No,79.9,72.4,79.5,Satisfactorio,0
+EST-1168,2026-06-06,26,Ingeniería Industrial,8,Híbrida,Matutino,75.5,13.8,78.0,73.9,67.6,1,No,71.4,70.8,75.2,Satisfactorio,0
+EST-1169,2026-01-15,21,Contaduría Pública,7,Híbrida,Nocturno,72.7,8.6,80.9,74.1,80.5,2,No,74.4,77.3,70.0,Satisfactorio,1
+EST-1170,2026-06-28,22,Administración de Empresas,8,Híbrida,Vespertino,80.1,13.3,76.4,85.3,79.2,2,Sí,76.3,82.2,75.9,Satisfactorio,0
+EST-1171,2026-05-27,21,Ingeniería en Sistemas,2,Híbrida,Vespertino,81.0,10.6,97.0,100.0,100.0,0,Sí,94.9,100.0,81.8,Excelente,0
+EST-1172,2026-04-08,24,Ingeniería Industrial,7,Híbrida,Matutino,65.0,7.3,75.1,59.6,70.1,3,No,60.3,64.8,63.3,En Riesgo,1
+EST-1173,2026-07-10,23,Ingeniería Industrial,9,Presencial,Vespertino,81.2,11.3,78.5,76.8,83.4,1,No,71.6,80.1,75.2,Satisfactorio,0
+EST-1174,2026-04-14,22,Administración de Empresas,7,En Línea,Matutino,68.2,12.9,70.3,71.1,66.4,1,No,66.5,68.8,68.3,En Riesgo,1
+EST-1175,2026-02-17,19,Ingeniería Industrial,2,Presencial,Vespertino,70.5,11.1,74.5,75.5,80.2,1,No,68.0,77.8,69.1,En Riesgo,1
+EST-1176,2026-06-16,21,Ingeniería en Sistemas,5,Presencial,Matutino,79.0,10.6,89.0,87.2,82.6,1,No,90.8,84.9,77.8,Excelente,0
+EST-1177,2026-03-08,19,Contaduría Pública,9,Híbrida,Vespertino,53.3,1.0,54.7,49.4,52.2,3,No,49.7,50.8,44.2,En Riesgo,1
+EST-1178,2026-04-22,23,Contaduría Pública,2,En Línea,Vespertino,87.7,15.4,80.8,80.3,88.0,1,No,80.2,84.2,82.8,Satisfactorio,0
+EST-1179,2026-01-22,21,Contaduría Pública,5,Presencial,Matutino,76.7,11.4,89.0,73.4,86.7,0,No,76.7,80.1,77.7,Satisfactorio,0
+EST-1180,2026-02-21,22,Contaduría Pública,3,Presencial,Vespertino,91.7,16.1,77.9,67.9,76.6,1,No,77.4,72.2,83.9,Satisfactorio,0
+EST-1182,2026-06-21,22,Administración de Empresas,6,En Línea,Nocturno,74.4,12.6,68.0,88.1,68.8,0,No,72.9,78.4,69.6,Satisfactorio,1
+EST-1183,2026-05-27,20,Ingeniería en Sistemas,4,Presencial,Matutino,94.6,19.5,100.0,100.0,100.0,0,No,90.4,100.0,97.3,Excelente,0
+EST-1185,2026-02-14,24,Ciencia de Datos,4,Presencial,Vespertino,84.7,7.7,73.3,69.5,67.0,1,No,62.4,68.2,70.9,En Riesgo,1
+EST-1186,2026-04-01,21,Ingeniería Industrial,2,Presencial,Matutino,70.9,8.0,64.2,63.0,58.1,2,Sí,61.5,60.6,62.0,En Riesgo,1
+EST-1187,2026-04-09,22,Contaduría Pública,7,Híbrida,Vespertino,66.2,3.8,62.2,80.3,51.4,2,No,60.0,65.8,55.2,En Riesgo,1
+EST-1188,2026-02-14,26,Ingeniería en Sistemas,8,Híbrida,Matutino,74.6,13.3,95.6,80.4,89.4,0,No,85.5,84.9,81.4,Excelente,1
+EST-1189,2026-07-06,20,Administración de Empresas,8,Híbrida,Vespertino,78.0,10.7,80.7,79.0,65.4,0,No,71.4,72.2,74.2,Satisfactorio,0
+EST-1190,2026-06-10,26,Contaduría Pública,7,Presencial,Matutino,83.0,7.0,62.1,71.5,53.8,3,No,68.3,62.6,65.0,En Riesgo,1
+EST-1191,2026-05-29,24,Ingeniería Industrial,6,Presencial,Nocturno,62.6,4.6,37.7,46.5,47.0,4,No,49.2,46.8,44.7,En Riesgo,1
+EST-1192,2026-05-07,20,Ingeniería en Sistemas,5,Presencial,Matutino,70.5,9.0,76.4,74.9,69.4,2,Sí,64.8,72.2,67.8,En Riesgo,1
+EST-1193,2026-06-15,22,Administración de Empresas,6,Presencial,Vespertino,73.4,3.7,53.8,63.1,41.0,3,No,44.0,52.0,54.6,En Riesgo,1
+EST-1195,2026-06-15,22,Administración de Empresas,7,Híbrida,Matutino,73.8,4.1,71.0,59.0,60.7,2,No,65.6,59.8,62.0,En Riesgo,1
+EST-1196,2026-06-26,22,Ingeniería en Sistemas,3,Híbrida,Matutino,71.7,10.0,84.5,90.2,70.3,1,Sí,66.2,80.2,72.5,En Riesgo,1
+EST-1197,2026-01-28,26,Ingeniería en Sistemas,9,En Línea,Matutino,81.0,2.5,56.1,49.4,62.7,3,Sí,49.1,56.0,57.3,En Riesgo,1
+EST-1198,2026-07-02,19,Administración de Empresas,3,Presencial,Vespertino,64.1,1.3,49.6,56.0,40.2,4,No,42.0,48.1,46.8,En Riesgo,1
+EST-1199,2026-07-14,23,Ingeniería Industrial,2,Híbrida,Nocturno,95.8,10.6,86.0,71.9,80.6,1,No,79.2,76.2,83.3,Satisfactorio,0
+EST-1200,2026-06-10,25,Ingeniería Industrial,7,Presencial,Nocturno,100.0,10.6,88.6,86.2,85.1,0,Sí,82.6,85.6,86.0,Satisfactorio,0
+EST-1201,2026-03-26,23,Ingeniería Industrial,1,Híbrida,Vespertino,68.6,7.9,66.2,68.7,73.2,2,No,83.1,71.0,61.8,Satisfactorio,1
+EST-1202,2026-04-13,23,Ingeniería en Sistemas,5,Híbrida,Matutino,80.0,9.0,60.8,71.8,70.9,1,Sí,62.9,71.4,65.3,En Riesgo,1
+EST-1203,2026-06-30,22,Ingeniería Industrial,6,Presencial,Vespertino,94.4,14.4,89.2,77.6,87.3,0,No,90.3,82.4,87.8,Excelente,0
+EST-1204,2026-06-16,20,Ciencia de Datos,2,Híbrida,Matutino,98.4,17.3,85.2,80.9,82.3,2,No,77.2,81.6,90.7,Satisfactorio,0
+EST-1205,2026-01-30,24,Administración de Empresas,7,Presencial,Matutino,65.9,9.9,70.7,65.9,70.3,1,No,67.2,68.1,64.5,En Riesgo,1
+EST-1206,2026-01-24,20,Administración de Empresas,5,Presencial,Matutino,99.2,17.5,90.3,99.4,93.6,0,No,93.8,96.5,93.3,Excelente,0
+EST-1207,2026-02-07,25,Ingeniería Industrial,9,En Línea,Matutino,69.0,8.4,70.6,66.6,76.0,2,Sí,74.7,71.3,64.2,Satisfactorio,1
+EST-1208,2026-05-31,22,Administración de Empresas,1,Presencial,Matutino,87.3,13.8,73.8,85.7,85.8,0,No,81.7,85.8,78.2,Satisfactorio,0
+EST-1209,2026-04-03,26,Ingeniería en Sistemas,8,Híbrida,Nocturno,87.0,13.1,95.8,82.5,100.0,0,Sí,91.1,91.2,86.2,Excelente,0
+EST-1210,2026-06-12,19,Ingeniería en Sistemas,3,Presencial,Nocturno,80.4,10.3,78.0,78.8,66.8,1,No,63.0,72.8,73.7,En Riesgo,1
+EST-1211,2026-03-02,20,Administración de Empresas,2,Híbrida,Vespertino,90.9,14.4,88.3,87.3,77.4,1,Sí,84.7,82.4,86.1,Satisfactorio,0
+EST-1212,2026-05-06,26,Ingeniería Industrial,6,Híbrida,Nocturno,85.1,10.2,79.6,75.7,79.0,2,No,77.4,77.4,76.1,Satisfactorio,0
+EST-1213,2026-03-12,22,Ingeniería en Sistemas,8,Híbrida,Matutino,86.5,13.8,76.3,76.0,84.4,1,No,78.2,80.2,78.9,Satisfactorio,0
+EST-1214,2026-02-27,24,Contaduría Pública,9,En Línea,Matutino,42.7,1.0,23.3,44.4,31.9,5,No,23.9,38.2,27.4,En Riesgo,1
+EST-1215,2026-07-12,23,Ingeniería en Sistemas,8,Presencial,Matutino,64.4,6.4,58.0,58.1,48.1,6,No,49.2,53.1,55.4,En Riesgo,1
+EST-1216,2026-06-24,25,Ingeniería en Sistemas,7,En Línea,Matutino,77.1,11.3,67.2,59.7,85.9,2,Sí,75.4,72.8,69.0,Satisfactorio,0
+EST-1217,2026-02-19,21,Ingeniería Industrial,4,Híbrida,Vespertino,59.2,1.0,54.9,61.6,49.2,2,No,50.8,55.4,46.6,En Riesgo,1
+EST-1218,2026-07-11,22,Ingeniería en Sistemas,4,En Línea,Matutino,88.2,15.3,87.7,100.0,74.6,0,Sí,87.5,87.3,85.7,Excelente,0
+EST-1219,2026-03-15,21,Contaduría Pública,6,Presencial,Matutino,69.4,3.0,61.9,69.3,70.1,2,No,67.3,69.7,55.5,En Riesgo,1
+EST-1220,2026-07-11,22,Ciencia de Datos,3,Presencial,Matutino,94.3,15.5,97.3,92.1,86.6,1,Sí,94.3,89.4,92.1,Excelente,0
+EST-1221,2026-04-09,23,Ingeniería Industrial,8,En Línea,Nocturno,45.2,1.0,37.4,43.0,42.0,5,No,42.5,42.5,34.0,En Riesgo,1
+EST-1222,2026-01-20,24,Ingeniería en Sistemas,9,En Línea,Vespertino,89.8,10.6,88.9,84.5,80.9,0,No,79.6,82.7,82.1,Satisfactorio,0
+EST-1223,2026-05-08,17,Ingeniería Industrial,3,En Línea,Nocturno,92.6,14.9,95.0,100.0,72.9,1,Sí,100.0,86.4,89.9,Excelente,0
+EST-1224,2026-01-25,24,Ingeniería Industrial,5,Presencial,Vespertino,83.7,11.5,93.2,84.3,84.1,0,Sí,81.5,84.2,82.3,Satisfactorio,0
+EST-1225,2026-02-14,23,Ingeniería Industrial,9,Híbrida,Matutino,92.0,18.4,98.1,88.9,100.0,0,Sí,96.6,94.4,94.4,Excelente,0
+EST-1226,2026-07-12,20,Ingeniería Industrial,2,Híbrida,Matutino,94.5,14.7,81.8,84.2,88.1,1,Sí,91.8,86.2,85.2,Excelente,0
+EST-1227,2026-02-13,18,Ciencia de Datos,1,Presencial,Matutino,89.5,13.9,89.9,97.4,86.4,1,No,91.5,91.9,85.7,Excelente,0
+EST-1228,2026-07-02,24,Contaduría Pública,1,Presencial,Nocturno,85.2,12.8,83.2,80.3,89.7,0,Sí,93.1,85.0,80.2,Excelente,0
+EST-1229,2026-06-12,23,Ingeniería en Sistemas,9,Presencial,Matutino,100.0,19.2,100.0,94.5,89.5,0,No,89.1,92.0,99.2,Excelente,0
+EST-1230,2026-04-17,22,Ingeniería Industrial,9,Híbrida,Matutino,75.5,6.7,55.2,55.2,41.6,3,No,57.6,48.4,59.0,En Riesgo,1
+EST-1231,2026-07-07,20,Ingeniería en Sistemas,2,Presencial,Matutino,80.1,9.3,79.9,56.6,62.7,1,No,72.2,59.6,73.3,Satisfactorio,0
+EST-1232,2026-05-11,23,Ingeniería en Sistemas,2,Presencial,Vespertino,86.4,12.7,82.0,65.6,75.3,0,No,80.5,70.4,80.1,Satisfactorio,0
+EST-1233,2026-06-02,17,Contaduría Pública,1,En Línea,Matutino,88.0,16.1,85.9,73.6,82.3,0,No,77.8,77.9,85.7,Satisfactorio,0
+EST-1234,2026-05-21,26,Contaduría Pública,7,Híbrida,Matutino,81.0,14.6,79.3,89.7,95.3,1,No,89.3,92.5,78.7,Excelente,0
+EST-1235,2026-02-13,17,Ingeniería Industrial,3,Presencial,Matutino,90.1,11.4,80.4,90.6,82.6,0,No,80.2,86.6,79.6,Satisfactorio,0
+EST-1236,2026-02-03,23,Contaduría Pública,4,Presencial,Matutino,76.6,8.0,66.0,64.2,65.5,2,No,65.3,64.8,65.0,En Riesgo,1
+EST-1237,2026-05-11,20,Contaduría Pública,3,En Línea,Vespertino,73.1,5.6,79.2,62.0,60.4,1,No,71.8,61.2,66.5,Satisfactorio,1
+EST-1238,2026-01-31,19,Ciencia de Datos,7,Presencial,Matutino,78.0,10.9,81.9,74.7,69.2,3,Sí,75.7,72.0,74.9,Satisfactorio,0
+EST-1239,2026-05-19,17,Ingeniería en Sistemas,1,En Línea,Matutino,61.1,6.2,57.1,70.7,55.2,2,No,60.2,63.0,53.5,En Riesgo,1
+EST-1240,2026-04-09,23,Contaduría Pública,7,En Línea,Vespertino,82.9,10.7,81.7,89.4,89.9,0,No,89.9,89.6,76.5,Excelente,0
+EST-1241,2026-06-19,20,Ingeniería en Sistemas,1,Híbrida,Vespertino,100.0,16.7,100.0,100.0,86.0,0,Sí,85.2,93.0,96.7,Excelente,0
+EST-1242,2026-01-23,23,Ingeniería Industrial,2,En Línea,Nocturno,65.9,1.9,38.8,33.7,43.5,4,No,29.6,38.6,43.8,En Riesgo,1
+EST-1243,2026-04-27,23,Ciencia de Datos,5,Presencial,Matutino,97.1,11.0,96.7,90.5,82.4,0,No,80.1,86.4,88.5,Satisfactorio,0
+EST-1244,2026-06-20,21,Ciencia de Datos,2,En Línea,Matutino,89.8,10.2,84.0,80.2,79.9,2,No,77.9,80.1,79.7,Satisfactorio,0
+EST-1245,2026-05-21,22,Administración de Empresas,3,Presencial,Matutino,100.0,19.6,100.0,100.0,95.9,0,No,94.3,98.0,99.6,Excelente,0
+EST-1247,2026-02-20,17,Ingeniería Industrial,2,Presencial,Nocturno,81.4,14.1,86.4,91.8,68.5,1,Sí,73.3,80.2,81.2,Satisfactorio,0
+EST-1248,2026-02-13,20,Administración de Empresas,1,Presencial,Nocturno,76.3,8.3,66.7,71.3,64.2,2,No,76.3,67.8,65.5,Satisfactorio,0
+EST-1249,2026-05-22,21,Ingeniería en Sistemas,6,Presencial,Vespertino,80.6,5.3,66.4,68.0,53.0,3,No,45.4,60.5,64.1,En Riesgo,1
+EST-1250,2026-06-28,24,Ingeniería Industrial,6,Híbrida,Vespertino,75.5,9.0,77.4,62.6,75.2,2,No,68.6,68.9,70.2,En Riesgo,1
+EST-1251,2026-04-16,24,Ingeniería en Sistemas,6,Presencial,Vespertino,64.2,9.3,70.5,61.9,72.4,1,No,70.9,67.2,63.2,Satisfactorio,1
+EST-1252,2026-07-09,22,Ingeniería Industrial,4,Híbrida,Matutino,88.9,15.2,90.0,89.9,78.6,2,Sí,80.7,84.2,86.8,Satisfactorio,0
+EST-1253,2026-05-11,22,Administración de Empresas,5,Presencial,Nocturno,81.9,9.1,69.6,83.4,76.7,1,Sí,85.4,80.1,69.7,Excelente,0
+EST-1254,2026-04-02,21,Ingeniería en Sistemas,3,Presencial,Matutino,75.2,12.4,75.4,76.6,80.3,2,No,64.7,78.4,72.6,En Riesgo,1
+EST-1255,2026-03-31,20,Contaduría Pública,7,Presencial,Matutino,72.9,2.3,54.1,56.7,67.3,2,No,51.4,62.0,53.1,En Riesgo,1
+EST-1256,2026-05-16,23,Ingeniería en Sistemas,8,Híbrida,Vespertino,76.0,7.8,61.8,72.4,59.3,1,No,60.3,65.8,62.9,En Riesgo,1
+EST-1258,2026-01-26,22,Contaduría Pública,5,En Línea,Matutino,73.4,14.1,75.2,54.6,73.6,2,No,48.5,64.1,73.5,En Riesgo,1
+EST-1259,2026-05-24,21,Administración de Empresas,2,Presencial,Matutino,88.9,9.2,88.7,76.3,83.4,1,Sí,83.2,79.8,80.2,Satisfactorio,0
+EST-1260,2026-07-08,21,Ingeniería Industrial,1,Presencial,Vespertino,76.4,7.6,77.9,61.5,67.8,2,No,66.3,64.6,69.3,En Riesgo,1
+EST-1261,2026-04-05,19,Ingeniería Industrial,1,En Línea,Nocturno,68.0,4.2,63.2,58.2,67.1,1,No,65.2,62.6,56.7,En Riesgo,1
+EST-1262,2026-05-28,18,Ingeniería Industrial,3,Presencial,Nocturno,90.2,9.2,82.5,81.7,85.3,0,No,80.6,83.5,78.3,Satisfactorio,0
+EST-1263,2026-07-04,22,Contaduría Pública,4,Presencial,Matutino,61.7,1.1,56.2,36.6,41.8,4,No,37.0,39.2,48.3,En Riesgo,1
+EST-1264,2026-03-23,24,Contaduría Pública,8,Híbrida,Nocturno,95.8,15.7,99.8,92.3,73.6,0,No,91.3,82.9,93.9,Excelente,0
+EST-1265,2026-04-19,18,Contaduría Pública,5,Presencial,Matutino,100.0,21.7,100.0,100.0,100.0,0,Sí,100.0,100.0,100.0,Excelente,0
+EST-1266,2026-06-19,20,Ciencia de Datos,3,Presencial,Matutino,62.6,1.0,62.5,47.2,54.6,3,No,55.4,50.9,51.0,En Riesgo,1
+EST-1267,2026-02-15,20,Contaduría Pública,2,Presencial,Vespertino,81.6,12.5,77.8,82.2,76.0,1,No,87.7,79.1,76.3,Excelente,0
+EST-1268,2026-06-02,22,Ciencia de Datos,5,Presencial,Matutino,86.2,12.1,85.3,84.7,90.1,1,Sí,87.4,87.4,80.7,Excelente,0
+EST-1269,2026-02-13,20,Ingeniería Industrial,1,Presencial,Vespertino,83.0,10.7,69.5,85.1,82.4,1,No,78.0,83.8,71.7,Satisfactorio,0
+EST-1270,2026-06-06,19,Administración de Empresas,1,Presencial,Matutino,87.8,13.6,68.2,79.1,81.9,1,No,73.2,80.5,76.0,Satisfactorio,0
+EST-1271,2026-06-06,24,Ingeniería Industrial,7,Presencial,Vespertino,48.3,1.0,49.0,43.4,41.2,3,No,43.0,42.3,39.9,En Riesgo,1
+EST-1272,2026-06-30,28,Ingeniería en Sistemas,9,Presencial,Nocturno,71.4,10.5,59.0,72.8,70.5,1,No,59.1,71.6,62.7,En Riesgo,1
+EST-1273,2026-03-12,20,Ciencia de Datos,8,En Línea,Matutino,95.9,10.5,73.7,77.6,87.8,1,No,83.4,82.7,78.3,Satisfactorio,0
+EST-1274,2026-07-07,25,Ingeniería en Sistemas,9,Híbrida,Vespertino,93.2,13.2,82.3,77.3,86.8,1,No,77.2,82.0,83.4,Satisfactorio,0
+EST-1275,2026-01-21,23,Ciencia de Datos,7,En Línea,Nocturno,92.1,14.5,89.7,95.9,74.0,0,Sí,88.9,85.0,87.2,Excelente,0
+EST-1276,2026-02-15,19,Ingeniería en Sistemas,1,En Línea,Matutino,63.3,11.5,71.5,67.5,60.9,3,No,61.5,64.2,65.4,En Riesgo,1
+EST-1278,2026-06-02,20,Ciencia de Datos,3,Presencial,Vespertino,97.4,16.2,94.5,100.0,92.3,0,Sí,95.3,96.2,93.0,Excelente,0
+EST-1279,2026-06-21,26,Ingeniería Industrial,7,Presencial,Matutino,70.1,2.3,53.4,60.0,66.3,2,No,60.7,63.2,51.7,En Riesgo,1
+EST-1280,2026-04-17,17,Ingeniería en Sistemas,1,Presencial,Matutino,87.9,12.9,76.8,86.4,81.8,1,Sí,84.5,84.1,78.8,Satisfactorio,0
+EST-1281,2026-01-31,22,Ingeniería en Sistemas,3,En Línea,Matutino,90.0,17.1,80.1,88.3,77.5,0,No,86.3,82.9,85.1,Excelente,0
+EST-1282,2026-05-25,22,Administración de Empresas,9,Presencial,Vespertino,75.2,4.6,79.7,78.2,68.0,0,Sí,66.5,73.1,66.6,En Riesgo,1
+EST-1283,2026-02-05,25,Ingeniería Industrial,8,Presencial,Matutino,83.0,14.1,80.3,82.3,84.2,1,Sí,76.9,83.2,79.4,Satisfactorio,0
+EST-1284,2026-07-08,22,Ingeniería Industrial,4,Híbrida,Nocturno,72.3,10.9,76.9,87.3,75.6,1,No,71.9,81.4,70.6,Satisfactorio,1
+EST-1286,2026-06-09,23,Ingeniería en Sistemas,3,Presencial,Nocturno,68.9,4.1,60.3,62.6,56.0,2,Sí,62.1,59.3,55.8,En Riesgo,1
+EST-1287,2026-04-23,22,Ingeniería Industrial,4,Presencial,Vespertino,87.8,15.5,75.5,88.3,87.1,1,No,82.0,87.7,80.8,Satisfactorio,0
+EST-1288,2026-05-12,21,Ingeniería Industrial,4,Presencial,Matutino,74.1,1.0,59.5,52.9,47.7,3,Sí,45.9,50.3,54.4,En Riesgo,1
+EST-1289,2026-07-12,21,Contaduría Pública,2,Presencial,Nocturno,100.0,18.9,100.0,97.8,93.5,0,Sí,78.8,95.6,98.9,Satisfactorio,0
+EST-1290,2026-07-06,23,Administración de Empresas,7,Presencial,Matutino,94.5,14.7,88.0,83.9,88.2,0,Sí,88.2,86.1,87.7,Excelente,0
+EST-1291,2026-02-27,19,Ingeniería en Sistemas,1,Híbrida,Matutino,89.5,12.7,84.7,91.7,77.7,0,Sí,82.6,84.7,82.4,Satisfactorio,0
+EST-1292,2026-04-11,17,Ciencia de Datos,2,Presencial,Nocturno,81.5,13.0,87.3,81.3,72.6,2,No,74.5,76.9,80.5,Satisfactorio,0
+EST-1293,2026-06-30,19,Contaduría Pública,6,Presencial,Nocturno,100.0,14.1,93.3,85.8,88.5,0,No,94.2,87.2,91.4,Excelente,0
+EST-1294,2026-01-19,24,Contaduría Pública,8,Presencial,Vespertino,47.2,1.7,57.0,44.2,47.1,4,Sí,31.6,45.7,43.4,En Riesgo,1
+EST-1295,2026-03-27,19,Ingeniería Industrial,1,Híbrida,Nocturno,80.2,7.4,73.2,77.5,62.1,3,Sí,66.9,69.8,68.8,En Riesgo,1
+EST-1296,2026-03-08,23,Ciencia de Datos,2,Presencial,Vespertino,91.1,9.4,85.1,84.0,70.7,1,No,82.4,77.4,79.9,Satisfactorio,0
+EST-1297,2026-05-18,24,Ingeniería en Sistemas,7,Presencial,Matutino,72.4,8.0,66.3,64.0,75.4,2,No,61.2,69.7,63.5,En Riesgo,1
+EST-1298,2026-06-14,23,Ingeniería en Sistemas,7,En Línea,Nocturno,88.2,14.1,69.5,68.9,74.5,1,Sí,79.5,71.7,77.2,Satisfactorio,0
+EST-1299,2026-06-29,23,Ciencia de Datos,5,Híbrida,Nocturno,86.2,11.8,87.4,79.1,76.4,1,No,73.6,77.8,81.2,Satisfactorio,0
+EST-1300,2026-02-06,17,Ingeniería en Sistemas,6,En Línea,Matutino,74.6,12.8,79.6,79.4,80.4,1,Sí,71.5,79.9,74.5,Satisfactorio,1
+EST-1301,2026-03-02,18,Ciencia de Datos,5,En Línea,Matutino,91.1,13.9,93.7,92.8,91.8,0,Sí,93.0,92.3,87.8,Excelente,0
+EST-1302,2026-03-24,25,Administración de Empresas,8,Híbrida,Vespertino,76.1,9.6,81.3,83.4,62.0,1,Sí,62.6,72.7,72.6,En Riesgo,1
+EST-1303,2026-03-19,21,Ingeniería Industrial,8,Híbrida,Vespertino,100.0,12.1,84.4,85.0,88.2,1,Sí,88.4,86.6,85.9,Excelente,0
+EST-1304,2026-04-23,20,Ingeniería Industrial,4,Híbrida,Nocturno,76.4,14.8,83.3,83.6,98.3,2,No,84.2,90.9,78.7,Satisfactorio,0
+EST-1305,2026-01-22,22,Ciencia de Datos,6,En Línea,Vespertino,90.3,12.3,90.9,82.6,79.9,1,No,78.2,81.2,84.8,Satisfactorio,0
+EST-1306,2026-03-15,18,Ciencia de Datos,5,Presencial,Matutino,70.5,11.3,76.4,90.5,89.1,0,Sí,82.8,89.8,70.1,Satisfactorio,1
+EST-1307,2026-04-26,24,Ingeniería en Sistemas,9,En Línea,Matutino,73.1,6.8,66.9,72.7,53.1,3,Sí,65.0,62.9,62.8,En Riesgo,1
+EST-1308,2026-02-23,22,Ciencia de Datos,4,Híbrida,Matutino,92.5,7.0,96.4,72.2,93.9,0,No,86.3,83.1,82.6,Excelente,0
+EST-1309,2026-06-12,24,Ingeniería en Sistemas,5,Presencial,Matutino,100.0,18.3,97.5,100.0,98.3,0,Sí,91.2,99.2,97.3,Excelente,0
+EST-1310,2026-02-22,20,Administración de Empresas,4,Presencial,Matutino,57.5,5.1,58.7,45.6,51.0,2,No,39.7,48.3,51.6,En Riesgo,1
+EST-1311,2026-06-10,23,Contaduría Pública,8,Presencial,Vespertino,70.4,10.6,65.9,78.8,70.1,2,No,70.3,74.4,65.1,Satisfactorio,1
+EST-1312,2026-07-11,19,Ciencia de Datos,1,Híbrida,Vespertino,93.1,15.6,95.7,88.4,98.8,1,Sí,91.5,93.6,91.1,Excelente,0
+EST-1313,2026-06-11,21,Administración de Empresas,6,Híbrida,Nocturno,100.0,18.8,95.5,93.2,100.0,0,Sí,100.0,96.6,97.0,Excelente,0
+EST-1314,2026-03-24,21,Ciencia de Datos,6,Híbrida,Vespertino,100.0,12.7,100.0,100.0,91.6,0,No,100.0,95.8,92.7,Excelente,0
+EST-1315,2026-03-12,17,Administración de Empresas,2,Híbrida,Matutino,78.0,8.0,67.1,63.0,70.1,3,No,65.0,66.6,66.0,En Riesgo,1
+EST-1316,2026-06-27,22,Ingeniería Industrial,4,Híbrida,Matutino,73.0,4.8,66.4,57.7,57.0,3,No,43.3,57.4,60.6,En Riesgo,1
+EST-1317,2026-06-05,17,Administración de Empresas,1,En Línea,Matutino,59.0,8.7,82.0,61.5,75.9,1,No,76.2,68.7,65.1,Satisfactorio,1
+EST-1318,2026-02-18,20,Contaduría Pública,6,En Línea,Matutino,77.3,10.1,67.6,69.3,77.1,1,No,74.7,73.2,68.1,Satisfactorio,0
+EST-1319,2026-01-29,20,Ingeniería Industrial,1,Híbrida,Matutino,83.9,13.0,84.6,84.8,81.7,2,No,82.0,83.2,80.4,Satisfactorio,0
+EST-1320,2026-02-19,23,Ingeniería Industrial,7,Presencial,Nocturno,91.1,14.9,90.9,86.9,76.4,1,No,70.5,81.6,87.7,Satisfactorio,0
+EST-1321,2026-04-24,22,Ciencia de Datos,2,En Línea,Vespertino,90.1,13.3,92.1,89.3,89.5,0,Sí,85.2,89.4,86.2,Excelente,0
+EST-1322,2026-02-10,21,Contaduría Pública,3,Presencial,Matutino,86.7,10.1,84.3,82.9,84.0,1,No,82.9,83.4,78.5,Satisfactorio,0
+EST-1323,2026-04-18,23,Ingeniería Industrial,6,Híbrida,Matutino,78.0,8.5,75.2,66.1,67.4,2,Sí,66.4,66.8,69.8,En Riesgo,1
+EST-1324,2026-03-26,25,Ciencia de Datos,7,Presencial,Matutino,77.4,14.6,71.0,68.8,70.1,2,No,68.5,69.4,74.0,En Riesgo,1
+EST-1325,2026-06-07,23,Ingeniería Industrial,6,Presencial,Vespertino,84.6,8.4,83.7,72.3,69.9,2,No,79.0,71.1,75.7,Satisfactorio,0
+EST-1326,2026-04-27,22,Contaduría Pública,5,Presencial,Matutino,79.3,12.7,71.9,79.1,78.6,0,No,89.1,78.8,73.2,Excelente,0
+EST-1327,2026-03-19,20,Ciencia de Datos,9,Presencial,Vespertino,73.0,1.9,54.6,59.5,50.7,4,Sí,59.1,55.1,52.9,En Riesgo,1
+EST-1328,2026-06-24,23,Contaduría Pública,9,Presencial,Matutino,97.1,15.2,81.7,94.8,86.9,0,Sí,91.5,90.8,86.7,Excelente,0
+EST-1329,2026-04-25,21,Contaduría Pública,4,Presencial,Matutino,100.0,21.5,100.0,92.3,93.7,0,No,100.0,93.0,100.0,Excelente,0
+EST-1330,2026-04-11,22,Ingeniería en Sistemas,4,Presencial,Vespertino,80.6,10.1,82.3,78.7,78.8,0,No,79.2,78.8,75.3,Satisfactorio,0
+EST-1331,2026-02-12,22,Administración de Empresas,3,En Línea,Matutino,78.2,12.5,79.4,83.9,81.0,1,Sí,75.0,82.4,75.5,Satisfactorio,0
+EST-1332,2026-02-22,23,Ciencia de Datos,6,Presencial,Matutino,100.0,20.1,100.0,92.9,95.4,0,No,98.6,94.2,100.0,Excelente,0
+EST-1333,2026-06-04,24,Administración de Empresas,9,Híbrida,Vespertino,64.4,8.3,61.0,64.6,61.0,1,No,79.6,62.8,58.5,Satisfactorio,1
+EST-1334,2026-05-02,21,Ciencia de Datos,4,En Línea,Matutino,98.7,17.3,100.0,95.6,93.8,0,Sí,87.9,94.7,96.8,Excelente,0
+EST-1335,2026-05-15,23,Administración de Empresas,6,Presencial,Matutino,80.8,9.5,84.2,73.2,84.2,1,Sí,84.4,78.7,75.5,Satisfactorio,0
+EST-1336,2026-03-12,20,Administración de Empresas,3,En Línea,Nocturno,98.8,12.0,94.8,93.5,96.2,0,No,97.3,94.8,89.4,Excelente,0
+EST-1337,2026-03-04,21,Contaduría Pública,4,Híbrida,Matutino,100.0,20.2,100.0,98.1,96.8,0,No,95.3,97.4,100.0,Excelente,0
+EST-1338,2026-06-14,24,Administración de Empresas,8,Híbrida,Nocturno,97.5,15.5,88.4,77.4,96.6,0,Sí,81.0,87.0,89.9,Satisfactorio,0
+EST-1339,2026-06-20,21,Contaduría Pública,2,En Línea,Vespertino,83.6,9.1,87.9,91.2,78.8,0,Sí,81.7,85.0,77.7,Satisfactorio,0
+EST-1340,2026-06-09,20,Administración de Empresas,1,Presencial,Matutino,62.6,3.1,65.2,54.8,66.1,2,No,61.4,60.4,54.2,En Riesgo,1
+EST-1341,2026-04-27,23,Ingeniería en Sistemas,4,Presencial,Matutino,93.1,11.5,95.1,99.0,75.8,1,No,88.0,87.4,86.8,Excelente,0
+EST-1342,2026-06-17,19,Administración de Empresas,1,En Línea,Matutino,75.8,12.7,57.8,77.0,66.2,2,No,60.0,71.6,66.1,En Riesgo,1
+EST-1343,2026-02-26,19,Ciencia de Datos,6,En Línea,Vespertino,63.6,10.4,58.0,52.1,60.9,1,No,59.2,56.5,59.0,En Riesgo,1
+EST-1344,2026-02-16,23,Administración de Empresas,2,Presencial,Vespertino,69.5,8.2,71.1,73.7,61.0,2,Sí,51.9,67.4,64.4,En Riesgo,1
+EST-1345,2026-05-04,21,Contaduría Pública,6,Presencial,Matutino,78.9,11.0,86.7,75.9,83.9,0,No,71.3,79.9,77.2,Satisfactorio,0
+EST-1347,2026-07-06,21,Ciencia de Datos,1,En Línea,Matutino,84.1,5.9,70.6,94.6,65.8,1,No,78.1,80.2,67.8,Satisfactorio,0
+EST-1348,2026-02-09,29,Ciencia de Datos,9,Presencial,Vespertino,70.7,12.0,75.8,77.1,75.3,1,No,73.9,76.2,70.6,Satisfactorio,1
+EST-1349,2026-03-18,24,Administración de Empresas,5,Híbrida,Matutino,72.3,7.6,78.0,69.0,68.0,2,No,66.5,68.5,67.7,En Riesgo,1
+EST-1350,2026-04-05,20,Administración de Empresas,3,Presencial,Matutino,67.6,13.4,68.7,68.1,61.3,3,Sí,56.1,64.7,67.9,En Riesgo,1
+EST-1351,2026-02-05,24,Ciencia de Datos,5,Presencial,Matutino,81.1,15.0,73.0,83.5,75.8,1,No,80.7,79.6,76.6,Satisfactorio,0
+EST-1352,2026-06-23,26,Ingeniería en Sistemas,7,Presencial,Vespertino,76.7,9.8,75.3,73.2,70.2,1,No,81.8,71.7,70.6,Satisfactorio,0
+EST-1353,2026-04-05,19,Ingeniería en Sistemas,1,Presencial,Matutino,98.0,12.7,83.1,80.1,83.0,1,No,81.2,81.6,85.1,Satisfactorio,0
+EST-1354,2026-05-02,23,Ingeniería en Sistemas,2,Presencial,Vespertino,82.3,14.9,78.6,79.7,76.2,1,No,77.8,78.0,79.3,Satisfactorio,0
+EST-1355,2026-04-05,17,Administración de Empresas,1,Presencial,Vespertino,91.1,14.5,83.1,84.1,83.4,1,No,87.1,83.8,84.2,Excelente,0
+EST-1356,2026-01-26,21,Ingeniería en Sistemas,1,En Línea,Matutino,60.8,5.3,65.2,66.1,70.2,3,Sí,70.1,68.2,55.7,Satisfactorio,1
+EST-1357,2026-05-18,23,Ciencia de Datos,2,Presencial,Matutino,83.5,9.7,86.4,80.9,77.9,1,No,83.5,79.4,77.7,Satisfactorio,0
+EST-1358,2026-02-11,21,Ciencia de Datos,4,En Línea,Matutino,71.1,7.0,69.9,74.5,78.5,1,No,70.8,76.5,63.4,Satisfactorio,1
+EST-1359,2026-05-05,20,Ciencia de Datos,3,Presencial,Matutino,96.9,15.2,93.7,92.8,95.4,0,No,93.2,94.1,91.4,Excelente,0
+EST-1360,2026-06-22,25,Administración de Empresas,7,Presencial,Matutino,70.2,9.5,75.5,63.2,72.0,1,No,68.2,67.6,67.8,En Riesgo,1
+EST-1361,2026-05-04,23,Ingeniería Industrial,1,Presencial,Matutino,77.0,9.8,79.4,78.5,82.0,0,No,82.8,80.2,72.4,Satisfactorio,0
+EST-1363,2026-03-05,19,Administración de Empresas,2,En Línea,Nocturno,63.6,1.0,47.9,49.5,38.9,5,No,23.3,44.2,45.6,En Riesgo,1
+EST-1364,2026-07-09,26,Ciencia de Datos,8,Híbrida,Vespertino,77.5,8.7,74.4,83.6,78.5,1,Sí,88.4,81.0,69.5,Excelente,0
+EST-1366,2026-06-09,24,Administración de Empresas,9,Presencial,Vespertino,96.4,13.7,82.8,80.7,82.1,0,No,88.9,81.4,85.4,Excelente,0
+EST-1367,2026-06-08,20,Ingeniería Industrial,1,Híbrida,Matutino,86.0,8.8,80.1,82.0,67.3,1,No,74.0,74.6,75.2,Satisfactorio,0
+EST-1368,2026-02-23,23,Ingeniería Industrial,5,Híbrida,Nocturno,72.9,9.8,72.2,59.2,65.5,3,No,63.4,62.4,67.8,En Riesgo,1
+EST-1369,2026-06-21,25,Ingeniería en Sistemas,7,Presencial,Matutino,91.3,17.1,100.0,94.2,98.4,0,Sí,91.5,96.3,93.6,Excelente,0
+EST-1370,2026-07-02,22,Contaduría Pública,8,Presencial,Nocturno,64.7,2.7,75.3,73.6,55.2,2,No,62.7,64.4,58.7,En Riesgo,1
+EST-1371,2026-06-29,24,Administración de Empresas,7,En Línea,Vespertino,93.3,14.2,91.2,80.1,84.0,0,No,86.2,82.0,88.0,Excelente,0
+EST-1372,2026-04-23,20,Administración de Empresas,2,Presencial,Matutino,79.1,9.5,88.7,80.9,86.5,1,Sí,86.3,83.7,76.6,Excelente,0
+EST-1373,2026-02-08,19,Ciencia de Datos,1,En Línea,Nocturno,91.5,13.9,83.7,80.8,79.5,0,No,86.0,80.2,84.0,Excelente,0
+EST-1374,2026-04-01,18,Ingeniería en Sistemas,2,Presencial,Matutino,100.0,17.1,100.0,99.3,97.8,0,No,96.5,98.6,97.1,Excelente,0
+EST-1375,2026-01-22,23,Ingeniería en Sistemas,6,Presencial,Matutino,84.4,9.0,79.4,90.3,85.6,0,Sí,88.6,87.9,74.5,Excelente,0
+EST-1376,2026-01-25,18,Ingeniería en Sistemas,1,Presencial,Matutino,62.5,4.5,50.2,52.8,54.5,3,No,45.8,53.6,49.6,En Riesgo,1
+EST-1377,2026-06-21,24,Ingeniería Industrial,6,Presencial,Matutino,85.3,15.7,90.0,66.6,78.0,0,No,86.3,72.3,85.8,Excelente,0
+EST-1378,2026-02-03,22,Ingeniería en Sistemas,5,En Línea,Matutino,78.0,15.1,80.3,89.6,68.5,0,No,75.2,79.0,78.4,Satisfactorio,0
+EST-1379,2026-06-05,24,Ciencia de Datos,2,Presencial,Vespertino,100.0,17.3,100.0,100.0,96.3,0,No,90.5,98.2,97.3,Excelente,0
+EST-1380,2026-06-02,22,Ingeniería Industrial,1,En Línea,Vespertino,83.7,12.9,79.8,80.4,67.5,2,Sí,64.9,74.0,78.3,En Riesgo,1
+EST-1381,2026-06-09,22,Contaduría Pública,5,Presencial,Matutino,68.7,2.8,53.9,57.2,66.6,3,Sí,53.8,61.9,51.8,En Riesgo,1
+EST-1382,2026-05-13,25,Ingeniería en Sistemas,8,Presencial,Matutino,66.2,4.3,70.8,63.5,38.2,4,No,45.0,50.8,59.1,En Riesgo,1
+EST-1383,2026-05-24,25,Administración de Empresas,6,Presencial,Vespertino,91.4,18.2,93.8,92.4,84.5,0,Sí,88.3,88.4,92.3,Excelente,0
+EST-1384,2026-04-17,23,Ingeniería Industrial,7,En Línea,Matutino,79.8,8.2,78.3,79.0,74.9,2,No,76.8,77.0,71.4,Satisfactorio,0
+EST-1385,2026-06-08,27,Contaduría Pública,9,Híbrida,Vespertino,91.0,14.2,90.1,91.2,97.1,0,No,97.5,94.2,86.6,Excelente,0
+EST-1386,2026-04-17,20,Administración de Empresas,4,Presencial,Matutino,81.2,7.3,77.4,82.6,80.9,0,No,84.4,81.8,70.7,Satisfactorio,0
+EST-1387,2026-03-23,25,Contaduría Pública,8,Híbrida,Matutino,86.5,11.4,90.6,90.5,80.8,0,No,80.4,85.6,82.2,Satisfactorio,0
+EST-1388,2026-05-06,25,Ingeniería Industrial,8,Híbrida,Vespertino,57.5,2.5,55.6,49.1,44.8,4,No,37.7,47.0,47.7,En Riesgo,1
+EST-1389,2026-05-04,23,Ingeniería Industrial,6,Presencial,Vespertino,86.6,7.4,70.7,75.0,65.8,2,No,67.4,70.4,70.3,En Riesgo,1
+EST-1390,2026-02-27,21,Ingeniería en Sistemas,1,En Línea,Vespertino,100.0,19.5,100.0,93.1,95.6,0,No,89.1,94.4,99.5,Excelente,0
+EST-1391,2026-04-15,20,Ingeniería en Sistemas,4,Híbrida,Matutino,71.1,10.0,74.9,79.7,68.9,1,No,81.6,74.3,68.4,Satisfactorio,1
+EST-1392,2026-02-17,19,Ciencia de Datos,2,En Línea,Nocturno,83.6,9.8,78.3,83.5,75.9,1,No,84.0,79.7,74.6,Satisfactorio,0
+EST-1393,2026-04-16,27,Contaduría Pública,8,Presencial,Matutino,70.1,9.8,70.5,72.6,81.0,3,No,67.3,76.8,66.0,En Riesgo,1
+EST-1394,2026-06-07,20,Ingeniería Industrial,5,Híbrida,Matutino,75.0,10.3,70.4,79.8,77.1,2,No,75.2,78.4,68.5,Satisfactorio,0
+EST-1395,2026-04-15,20,Contaduría Pública,2,Híbrida,Vespertino,80.2,13.0,90.2,85.7,76.4,2,Sí,81.1,81.1,81.2,Satisfactorio,0
+EST-1396,2026-01-23,24,Ingeniería Industrial,2,En Línea,Matutino,78.8,14.1,84.3,83.0,83.1,0,No,81.5,83.0,79.3,Satisfactorio,0
+EST-1397,2026-03-07,20,Ingeniería en Sistemas,5,En Línea,Vespertino,88.1,15.6,78.0,79.3,86.4,1,Sí,92.1,82.8,82.0,Excelente,0
+EST-1399,2026-05-20,22,Contaduría Pública,8,Presencial,Vespertino,100.0,10.3,99.0,87.2,82.6,0,No,89.4,84.9,89.9,Excelente,0
+EST-1400,2026-02-14,21,Administración de Empresas,5,Híbrida,Nocturno,84.8,6.7,67.6,82.0,77.0,2,Sí,61.6,79.5,67.7,En Riesgo,1
+EST-1401,2026-05-01,24,Ciencia de Datos,3,Presencial,Nocturno,90.7,13.7,90.6,84.4,85.2,1,Sí,77.1,84.8,86.2,Satisfactorio,0
+EST-1402,2026-07-02,17,Ciencia de Datos,2,Presencial,Matutino,97.8,16.5,95.4,89.3,82.1,0,Sí,83.7,85.7,93.8,Satisfactorio,0
+EST-1403,2026-02-20,24,Ciencia de Datos,8,En Línea,Matutino,69.4,10.4,68.4,71.2,70.5,3,No,61.4,70.8,65.5,En Riesgo,1
+EST-1404,2026-03-20,25,Ingeniería en Sistemas,9,En Línea,Vespertino,90.3,17.1,91.0,97.5,100.0,0,Sí,87.2,98.8,89.6,Excelente,0
+EST-1405,2026-01-23,23,Ingeniería Industrial,8,Presencial,Nocturno,75.0,8.5,69.8,67.3,68.5,1,Sí,72.0,67.9,66.4,Satisfactorio,0
+EST-1406,2026-01-30,23,Ingeniería Industrial,2,En Línea,Matutino,61.3,4.2,71.7,45.2,76.4,4,No,67.4,60.8,57.4,En Riesgo,1
+EST-1407,2026-05-08,19,Ingeniería en Sistemas,5,Híbrida,Vespertino,94.2,12.9,84.1,72.4,89.4,0,No,94.9,80.9,84.2,Excelente,0
+EST-1408,2026-04-03,23,Ciencia de Datos,3,Presencial,Matutino,89.3,6.9,85.4,85.0,85.8,1,Sí,83.8,85.4,76.8,Satisfactorio,0
+EST-1409,2026-06-01,19,Contaduría Pública,4,En Línea,Matutino,61.6,11.8,78.0,64.1,74.1,2,Sí,63.3,69.1,67.6,En Riesgo,1
+EST-1410,2026-04-16,22,Ingeniería en Sistemas,3,Presencial,Matutino,100.0,17.0,100.0,96.2,97.8,0,No,92.0,97.0,97.0,Excelente,0
+EST-1411,2026-05-24,20,Ingeniería en Sistemas,7,Presencial,Matutino,80.1,11.2,64.4,57.5,73.0,1,Sí,62.9,65.2,69.0,En Riesgo,1
+EST-1412,2026-04-02,20,Ingeniería Industrial,2,Presencial,Nocturno,81.0,6.0,71.6,67.0,74.6,2,No,72.9,70.8,67.0,Satisfactorio,0
+EST-1413,2026-03-28,20,Administración de Empresas,7,Híbrida,Matutino,60.9,1.2,51.0,49.4,49.9,4,Sí,40.3,49.6,46.0,En Riesgo,1
+EST-1414,2026-05-02,20,Ciencia de Datos,3,Presencial,Vespertino,83.9,12.9,75.9,91.9,86.3,0,Sí,88.8,89.1,76.8,Excelente,0
+EST-1415,2026-05-10,25,Contaduría Pública,6,Híbrida,Vespertino,62.0,5.0,52.6,61.0,60.7,2,Sí,65.1,60.8,50.8,En Riesgo,1
+EST-1416,2026-01-21,21,Contaduría Pública,5,Presencial,Matutino,84.6,7.3,69.3,71.2,68.5,3,Sí,69.4,69.8,68.9,En Riesgo,1
+EST-1417,2026-02-03,22,Ingeniería Industrial,6,Presencial,Vespertino,55.5,4.1,52.1,48.4,58.1,4,Sí,51.0,53.2,47.1,En Riesgo,1
+EST-1418,2026-01-27,26,Ingeniería Industrial,8,Presencial,Nocturno,79.0,10.2,78.5,80.9,78.0,1,Sí,78.2,79.4,73.2,Satisfactorio,0
+EST-1419,2026-06-19,19,Administración de Empresas,7,Híbrida,Matutino,99.3,20.1,94.4,97.8,92.9,0,Sí,92.9,95.4,97.5,Excelente,0
+EST-1420,2026-07-06,17,Administración de Empresas,1,Presencial,Vespertino,67.8,6.9,52.5,72.7,67.9,2,No,63.5,70.3,55.0,En Riesgo,1
+EST-1421,2026-04-27,24,Contaduría Pública,7,Presencial,Matutino,70.0,5.8,66.8,61.4,60.5,1,No,57.5,61.0,60.5,En Riesgo,1
+EST-1422,2026-07-08,22,Ingeniería en Sistemas,7,Híbrida,Matutino,83.3,11.4,87.7,79.8,72.9,1,No,74.9,76.4,79.8,Satisfactorio,0
+EST-1423,2026-05-12,23,Ingeniería Industrial,4,Presencial,Nocturno,83.2,9.2,71.0,55.1,59.5,2,Sí,64.5,57.3,70.9,En Riesgo,1
+EST-1424,2026-05-15,17,Administración de Empresas,2,Híbrida,Nocturno,61.2,1.0,43.1,40.9,50.0,3,No,40.8,45.4,42.7,En Riesgo,1
+EST-1425,2026-06-12,22,Ingeniería en Sistemas,3,Presencial,Vespertino,87.2,15.2,82.2,82.6,73.7,0,No,80.2,78.2,83.0,Satisfactorio,0
+EST-1426,2026-03-30,19,Ingeniería Industrial,3,Híbrida,Matutino,75.1,9.8,69.9,66.4,75.4,0,No,75.6,70.9,67.8,Satisfactorio,0
+EST-1427,2026-04-21,19,Administración de Empresas,3,En Línea,Vespertino,84.0,11.0,77.4,64.5,66.2,2,No,69.5,65.4,75.6,En Riesgo,1
+EST-1428,2026-05-31,21,Contaduría Pública,2,En Línea,Matutino,83.6,9.7,64.4,68.5,70.0,1,No,62.9,69.2,68.9,En Riesgo,1
+EST-1429,2026-05-17,19,Administración de Empresas,2,Híbrida,Vespertino,81.0,18.1,100.0,99.9,100.0,0,Sí,93.0,100.0,90.5,Excelente,0
+EST-1430,2026-05-18,21,Contaduría Pública,5,En Línea,Matutino,83.7,7.9,72.8,84.8,85.3,0,No,80.7,85.0,70.5,Satisfactorio,0
+EST-1431,2026-03-15,21,Ciencia de Datos,5,Presencial,Matutino,78.5,9.5,82.8,79.9,65.4,1,Sí,78.1,72.6,74.0,Satisfactorio,0
+EST-1432,2026-04-15,21,Ingeniería Industrial,8,Presencial,Vespertino,100.0,22.9,100.0,95.9,93.4,0,No,97.5,94.6,100.0,Excelente,0
+EST-1433,2026-03-26,17,Ingeniería en Sistemas,2,Presencial,Matutino,85.0,11.2,74.0,87.6,75.6,0,No,79.2,81.6,74.8,Satisfactorio,0
+EST-1434,2026-02-22,24,Ciencia de Datos,5,Híbrida,Vespertino,80.3,6.3,61.5,55.1,73.7,2,No,70.8,64.4,63.0,Satisfactorio,0
+EST-1435,2026-03-06,24,Ingeniería Industrial,5,Presencial,Nocturno,97.1,10.9,93.1,95.1,87.3,0,No,74.7,91.2,87.0,Satisfactorio,0
+EST-1436,2026-02-24,18,Contaduría Pública,2,Híbrida,Matutino,84.6,9.2,67.1,80.4,81.3,0,No,79.1,80.8,69.9,Satisfactorio,0
+EST-1437,2026-01-19,23,Ingeniería en Sistemas,4,Presencial,Matutino,61.1,5.4,66.9,68.5,47.2,4,No,51.5,57.8,56.6,En Riesgo,1
+EST-1438,2026-03-09,19,Ciencia de Datos,5,Presencial,Nocturno,97.8,23.3,100.0,100.0,100.0,0,Sí,99.3,100.0,99.1,Excelente,0
+EST-1439,2026-05-27,18,Ingeniería en Sistemas,3,Híbrida,Matutino,80.6,12.4,90.8,77.0,85.1,1,No,85.9,81.0,81.0,Excelente,0
+EST-1440,2026-06-28,25,Administración de Empresas,8,Presencial,Nocturno,82.8,12.4,76.7,75.0,79.8,2,No,79.9,77.4,76.2,Satisfactorio,0
+EST-1441,2026-03-02,21,Ingeniería Industrial,2,Híbrida,Matutino,96.4,11.7,91.7,96.1,89.3,0,No,92.7,92.7,86.9,Excelente,0
+EST-1442,2026-05-13,22,Administración de Empresas,9,Presencial,Nocturno,94.1,16.8,89.2,98.9,100.0,0,No,94.8,99.4,90.1,Excelente,0
+EST-1443,2026-06-21,20,Ingeniería en Sistemas,4,Presencial,Matutino,69.1,4.7,54.0,63.3,59.1,1,No,52.0,61.2,53.9,En Riesgo,1
+EST-1444,2026-01-17,24,Contaduría Pública,8,Presencial,Matutino,80.6,11.1,85.7,75.3,86.3,0,No,84.8,80.8,77.6,Satisfactorio,0
+EST-1445,2026-05-27,23,Ingeniería Industrial,2,Híbrida,Matutino,97.5,12.1,92.5,89.2,89.2,2,Sí,80.7,89.2,88.1,Satisfactorio,0
+EST-1446,2026-02-22,24,Contaduría Pública,9,Híbrida,Vespertino,97.7,9.4,79.7,82.8,73.2,1,No,73.3,78.0,80.4,Satisfactorio,0
+EST-1447,2026-05-16,24,Administración de Empresas,6,Presencial,Nocturno,76.3,15.8,63.6,86.1,81.7,0,No,86.2,83.9,71.8,Excelente,0
+EST-1448,2026-04-27,24,Ingeniería en Sistemas,3,Presencial,Matutino,84.3,6.2,71.6,61.4,72.3,2,Sí,73.2,66.8,68.6,Satisfactorio,0
+EST-1449,2026-02-27,24,Administración de Empresas,5,Presencial,Matutino,73.6,14.2,69.9,86.2,76.8,0,No,70.9,81.5,71.6,Satisfactorio,1
+EST-1450,2026-03-12,20,Contaduría Pública,7,Híbrida,Matutino,70.4,10.4,66.7,72.1,66.6,0,No,74.3,69.4,65.2,Satisfactorio,1
+EST-1451,2026-01-25,18,Ingeniería Industrial,8,En Línea,Vespertino,68.8,5.3,69.6,62.3,63.1,2,No,64.0,62.7,60.7,En Riesgo,1
+EST-1452,2026-05-12,21,Ingeniería Industrial,3,Presencial,Vespertino,80.9,6.0,81.5,54.6,61.7,3,No,67.3,58.2,71.0,En Riesgo,1
+EST-1453,2026-04-14,25,Ingeniería Industrial,8,En Línea,Vespertino,70.3,7.7,73.9,76.7,67.0,0,Sí,64.7,71.8,65.4,En Riesgo,1
+EST-1454,2026-03-31,22,Contaduría Pública,2,Presencial,Matutino,84.4,11.1,77.1,88.8,80.4,1,No,93.3,84.6,75.7,Excelente,0
+EST-1455,2026-05-27,26,Contaduría Pública,7,Híbrida,Nocturno,88.4,9.1,73.5,77.0,62.3,2,No,70.6,69.6,73.9,Satisfactorio,0
+EST-1456,2026-03-14,25,Ingeniería Industrial,9,En Línea,Matutino,84.7,10.7,91.0,86.0,84.3,3,Sí,82.1,85.2,81.0,Satisfactorio,0
+EST-1457,2026-06-17,24,Administración de Empresas,7,Híbrida,Nocturno,72.3,9.4,71.8,81.1,55.5,2,No,70.4,68.3,67.0,Satisfactorio,1
+EST-1458,2026-06-17,23,Ciencia de Datos,3,Presencial,Nocturno,80.6,6.4,80.2,61.2,67.4,1,No,72.0,64.3,70.7,Satisfactorio,0
+EST-1459,2026-04-11,17,Administración de Empresas,2,Híbrida,Matutino,62.5,5.7,66.4,68.2,61.0,3,Sí,72.1,64.6,57.3,Satisfactorio,1
+EST-1460,2026-03-01,22,Administración de Empresas,3,Presencial,Vespertino,52.7,6.8,46.2,56.9,48.2,5,No,42.4,52.6,46.4,En Riesgo,1
+EST-1461,2026-05-09,27,Ingeniería en Sistemas,9,Presencial,Matutino,100.0,18.1,100.0,81.2,97.3,0,No,87.4,89.2,98.1,Excelente,0
+EST-1462,2026-05-09,19,Ciencia de Datos,5,En Línea,Matutino,82.1,13.2,83.0,75.7,92.6,1,No,81.8,84.2,79.2,Satisfactorio,0
+EST-1464,2026-03-17,24,Ingeniería Industrial,3,En Línea,Nocturno,79.7,11.7,81.2,67.5,72.4,0,No,76.7,70.0,76.1,Satisfactorio,0
+EST-1465,2026-05-19,19,Ingeniería Industrial,1,Híbrida,Matutino,70.5,9.7,74.4,57.1,62.2,4,No,50.7,59.6,67.7,En Riesgo,1
+EST-1466,2026-02-16,24,Contaduría Pública,1,Presencial,Matutino,85.6,13.7,73.4,91.6,77.4,1,Sí,82.3,84.5,77.3,Satisfactorio,0
+EST-1467,2026-06-28,21,Ingeniería en Sistemas,7,Presencial,Nocturno,76.2,13.8,84.1,84.6,70.5,1,No,75.9,77.6,77.9,Satisfactorio,0
+EST-1468,2026-03-15,24,Ingeniería en Sistemas,7,Presencial,Matutino,55.9,3.0,50.8,50.3,54.6,3,No,42.0,52.4,45.7,En Riesgo,1
+EST-1469,2026-02-23,23,Administración de Empresas,9,En Línea,Matutino,94.2,17.7,100.0,84.6,93.0,1,No,95.6,88.8,95.4,Excelente,0
+EST-1470,2026-04-11,23,Ingeniería Industrial,7,Presencial,Vespertino,74.6,14.5,74.0,72.2,64.6,1,Sí,71.1,68.4,73.9,Satisfactorio,1
+EST-1471,2026-03-07,20,Ciencia de Datos,6,Híbrida,Matutino,86.3,16.7,84.7,84.6,98.7,1,Sí,85.2,91.6,85.1,Excelente,0
+EST-1472,2026-06-24,20,Ingeniería en Sistemas,2,Híbrida,Matutino,86.1,14.2,79.8,80.3,86.3,1,Sí,84.8,83.3,80.6,Satisfactorio,0
+EST-1473,2026-02-22,20,Ciencia de Datos,7,Presencial,Nocturno,87.6,11.5,89.4,98.5,96.6,0,No,97.0,97.6,82.3,Excelente,0
+EST-1474,2026-05-20,22,Contaduría Pública,6,En Línea,Nocturno,86.1,11.1,88.2,96.2,80.0,2,No,76.1,88.1,80.8,Satisfactorio,0
+EST-1475,2026-05-28,21,Ingeniería en Sistemas,8,Presencial,Matutino,75.6,6.7,61.5,50.8,47.7,5,Sí,46.2,49.2,61.5,En Riesgo,1
+EST-1476,2026-05-26,23,Administración de Empresas,7,Híbrida,Matutino,84.0,10.1,79.2,83.9,86.1,0,No,71.9,85.0,75.4,Satisfactorio,0
+EST-1478,2026-05-21,24,Contaduría Pública,3,Presencial,Matutino,84.4,12.4,86.2,79.6,87.6,1,No,77.4,83.6,80.6,Satisfactorio,0
+EST-1479,2026-03-11,19,Administración de Empresas,5,En Línea,Vespertino,76.0,12.9,73.5,65.5,82.4,2,No,63.3,74.0,72.7,En Riesgo,1
+EST-1480,2026-04-16,20,Administración de Empresas,6,Presencial,Vespertino,92.5,14.1,89.4,97.3,74.0,0,Sí,90.1,85.6,86.9,Excelente,0
+EST-1481,2026-06-25,24,Ciencia de Datos,7,Presencial,Matutino,65.9,3.1,62.9,58.2,63.8,3,Sí,53.8,61.0,54.6,En Riesgo,1
+EST-1482,2026-02-01,23,Ingeniería Industrial,8,Híbrida,Matutino,73.1,1.3,68.6,56.6,57.8,2,No,65.6,57.2,58.0,En Riesgo,1
+EST-1483,2026-03-19,25,Ciencia de Datos,6,Híbrida,Nocturno,67.2,7.4,59.3,53.9,43.7,3,No,58.0,48.8,58.0,En Riesgo,1
+EST-1484,2026-02-21,21,Contaduría Pública,6,Presencial,Vespertino,94.7,18.4,100.0,81.3,93.7,0,No,93.8,87.5,96.3,Excelente,0
+EST-1485,2026-06-01,24,Ciencia de Datos,4,En Línea,Vespertino,95.4,18.8,87.5,72.8,91.5,2,No,86.4,82.2,92.0,Excelente,0
+EST-1486,2026-05-11,21,Ingeniería Industrial,4,Híbrida,Matutino,100.0,22.8,100.0,99.3,96.8,0,Sí,100.0,98.0,100.0,Excelente,0
+EST-1487,2026-01-29,25,Ciencia de Datos,8,Presencial,Matutino,93.3,18.8,96.6,82.9,100.0,0,No,85.4,91.4,94.8,Excelente,0
+EST-1488,2026-06-06,20,Ingeniería en Sistemas,1,Híbrida,Vespertino,100.0,23.2,93.6,100.0,89.8,0,No,100.0,94.9,97.4,Excelente,0
+EST-1489,2026-06-12,24,Ingeniería Industrial,9,En Línea,Matutino,93.0,12.9,83.4,88.6,90.1,0,No,84.8,89.4,83.5,Satisfactorio,0
+EST-1490,2026-02-11,20,Ciencia de Datos,4,Híbrida,Vespertino,78.5,9.1,75.0,82.2,81.7,0,Sí,92.5,82.0,70.5,Excelente,0
+EST-1491,2026-02-26,27,Administración de Empresas,8,Híbrida,Matutino,74.6,7.8,85.4,91.6,66.1,0,Sí,83.5,78.8,71.8,Satisfactorio,1
+EST-1492,2026-01-23,21,Ingeniería en Sistemas,5,Presencial,Matutino,100.0,22.4,100.0,94.8,100.0,0,No,89.1,97.4,100.0,Excelente,0
+EST-1494,2026-03-15,23,Ingeniería en Sistemas,5,Presencial,Vespertino,74.8,6.7,63.4,63.6,64.3,2,No,56.8,64.0,62.0,En Riesgo,1
+EST-1495,2026-03-20,20,Ciencia de Datos,6,En Línea,Vespertino,87.5,10.0,97.5,89.8,91.1,0,No,84.7,90.4,84.0,Satisfactorio,0
+EST-1496,2026-06-11,19,Ingeniería en Sistemas,5,En Línea,Vespertino,94.5,11.7,85.8,71.7,77.8,1,Sí,76.0,74.8,83.8,Satisfactorio,0
+EST-1497,2026-01-15,20,Contaduría Pública,2,Presencial,Nocturno,70.5,8.7,55.0,67.2,68.0,1,No,63.3,67.6,58.9,En Riesgo,1
+EST-1498,2026-05-04,24,Contaduría Pública,8,Híbrida,Vespertino,93.5,14.2,97.1,92.5,90.5,0,No,82.7,91.5,90.4,Satisfactorio,0
+EST-1499,2026-02-07,23,Ingeniería en Sistemas,4,Híbrida,Vespertino,75.9,15.5,75.9,77.3,76.4,2,No,68.8,76.8,76.2,En Riesgo,1
+EST-1500,2026-03-20,22,Contaduría Pública,2,Híbrida,Vespertino,82.3,9.3,80.9,75.7,75.6,2,No,70.9,75.6,74.6,Satisfactorio,0
+EST-1501,2026-02-13,23,Ingeniería en Sistemas,3,Presencial,Vespertino,70.4,11.6,79.8,67.7,76.4,2,No,69.7,72.1,71.7,En Riesgo,1
+EST-1502,2026-06-10,23,Ciencia de Datos,4,Presencial,Nocturno,82.7,10.8,72.2,83.9,79.4,0,No,83.5,81.6,72.8,Satisfactorio,0
+EST-1503,2026-03-04,21,Administración de Empresas,8,Presencial,Matutino,92.6,13.0,95.2,87.1,83.1,1,No,69.1,85.1,88.1,En Riesgo,1
+EST-1504,2026-07-05,22,Ingeniería Industrial,7,Presencial,Nocturno,92.6,18.8,92.0,100.0,91.1,0,Sí,91.2,95.6,92.6,Excelente,0
+EST-1505,2026-06-30,25,Ingeniería Industrial,5,En Línea,Vespertino,59.1,6.2,67.1,50.7,57.1,2,No,45.3,53.9,56.7,En Riesgo,1
+EST-1506,2026-04-07,19,Ciencia de Datos,4,Presencial,Matutino,68.6,6.0,70.5,53.6,67.6,2,No,58.2,60.6,61.6,En Riesgo,1
+EST-1507,2026-06-17,19,Ingeniería Industrial,3,En Línea,Vespertino,92.9,11.7,81.6,84.6,82.8,1,No,77.8,83.7,81.5,Satisfactorio,0
+EST-1508,2026-05-20,22,Contaduría Pública,2,Presencial,Matutino,94.3,13.9,84.9,81.5,80.8,1,Sí,80.6,81.2,85.6,Satisfactorio,0
+EST-1509,2026-06-18,22,Contaduría Pública,5,En Línea,Matutino,82.0,9.2,84.6,75.8,76.8,1,No,80.9,76.3,75.8,Satisfactorio,0
+EST-1510,2026-03-17,25,Ingeniería Industrial,7,Híbrida,Vespertino,84.7,14.4,83.9,89.3,77.2,0,No,88.7,83.2,81.8,Excelente,0
+EST-1511,2026-06-19,24,Ciencia de Datos,6,Presencial,Matutino,66.9,7.5,60.8,58.4,46.3,3,Sí,42.2,52.4,58.6,En Riesgo,1
+EST-1512,2026-05-09,23,Administración de Empresas,2,Presencial,Matutino,90.4,15.7,94.7,87.9,87.6,0,Sí,88.5,87.8,89.7,Excelente,0
+EST-1514,2026-05-31,20,Ciencia de Datos,4,Híbrida,Matutino,92.1,5.6,78.2,80.8,63.7,1,Sí,76.4,72.2,73.7,Satisfactorio,0
+EST-1515,2026-03-29,22,Administración de Empresas,9,Híbrida,Vespertino,75.9,12.7,93.5,74.3,76.4,0,No,78.3,75.4,80.5,Satisfactorio,0
+EST-1516,2026-04-21,19,Ingeniería Industrial,6,Presencial,Vespertino,94.5,12.1,74.4,76.7,92.0,0,No,92.2,84.4,79.7,Excelente,0
+EST-1517,2026-06-27,25,Ingeniería en Sistemas,5,Presencial,Matutino,72.1,10.6,65.6,85.2,70.1,2,No,72.9,77.6,65.7,Satisfactorio,1
+EST-1518,2026-04-13,22,Contaduría Pública,6,Presencial,Matutino,94.0,9.5,88.3,80.9,76.6,2,No,71.7,78.8,82.4,Satisfactorio,0
+EST-1519,2026-04-25,21,Ciencia de Datos,1,Presencial,Matutino,97.4,10.3,84.0,89.4,84.0,1,Sí,89.6,86.7,82.9,Excelente,0
+EST-1520,2026-03-22,23,Contaduría Pública,9,Híbrida,Nocturno,70.5,10.1,78.0,60.8,67.9,2,No,71.9,64.4,69.5,Satisfactorio,1
+EST-1521,2026-02-21,23,Contaduría Pública,4,En Línea,Matutino,85.4,11.9,68.1,69.3,78.4,2,Sí,74.4,73.8,73.3,Satisfactorio,0
+EST-1522,2026-04-03,24,Ciencia de Datos,8,En Línea,Vespertino,66.4,7.4,58.6,59.2,65.7,2,No,63.6,62.4,57.4,En Riesgo,1
+EST-1523,2026-03-01,19,Ingeniería en Sistemas,3,Presencial,Nocturno,56.6,1.1,78.0,66.9,76.4,4,No,56.3,71.6,54.9,En Riesgo,1
+EST-1525,2026-01-30,23,Contaduría Pública,2,Presencial,Nocturno,95.7,18.7,97.7,78.8,100.0,1,Sí,86.0,89.4,96.1,Excelente,0
+EST-1526,2026-05-22,20,Administración de Empresas,7,Híbrida,Nocturno,80.3,12.3,76.1,70.3,76.8,2,No,69.0,73.6,74.9,En Riesgo,1
+EST-1527,2026-03-02,19,Administración de Empresas,1,Híbrida,Vespertino,67.3,3.2,57.2,60.5,65.4,2,No,54.3,63.0,53.0,En Riesgo,1
+EST-1528,2026-06-04,21,Ingeniería Industrial,9,En Línea,Matutino,99.4,17.8,97.0,90.1,81.8,0,Sí,92.3,85.9,96.4,Excelente,0
+EST-1529,2026-05-30,20,Ciencia de Datos,1,Presencial,Nocturno,94.6,14.3,68.0,87.4,85.7,0,Sí,91.1,86.6,79.3,Excelente,0
+EST-1530,2026-04-24,20,Contaduría Pública,6,Presencial,Vespertino,77.9,8.7,78.8,80.1,69.4,3,Sí,67.4,74.8,71.4,En Riesgo,1
