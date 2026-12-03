@@ -507,12 +507,12 @@ def build_pdf() -> Path:
         [
             ["Modalidad de desarrollo", "Individual"],
             ["Estudiante / Autor", "Juan Carlos Carrillo Viveros"],
-            ["Matricula", "[Completar matricula si aplica]"],
+            ["Matricula", "217O02237"],
             ["Asignatura", "Proyecto Integrador - Contenedores, Datos y Machine Learning"],
-            ["Docente", "[Completar nombre del docente]"],
-            ["Institucion", "[Completar institucion]"],
+            ["Docente", "Miguel Gonzalez Garcia"],
+            ["Institucion", "Instituto Tecnologico Superior de Xalapa"],
             ["Fecha de elaboracion", str(date.today())],
-            ["Repositorio GitHub", "[Insertar URL del repositorio de GitHub]"],
+            ["Repositorio GitHub", "https://github.com/2410JCCV/acadpulse-ml-proyecto-final"],
         ],
         [58, 128],
     )
@@ -748,7 +748,7 @@ def build_pdf() -> Path:
     pdf.bullet("Ramirez, S. (2025). FastAPI Documentation. https://fastapi.tiangolo.com/")
     pdf.bullet("Streamlit Inc. & Plotly Technologies. (2025). Streamlit & Plotly Graphing Libraries.")
     pdf.bullet("Google Cloud. (2025). Google Kubernetes Engine (GKE) Autopilot Architecture Overview. https://cloud.google.com/kubernetes-engine/docs")
-    pdf.bullet("URL del Repositorio GitHub: [Insertar URL del repositorio con acceso para el docente]")
+    pdf.bullet("URL del Repositorio GitHub: https://github.com/2410JCCV/acadpulse-ml-proyecto-final")
 
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
     pdf.output(str(OUTPUT_PDF))

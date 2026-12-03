@@ -7,7 +7,10 @@
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED)
 
 > **Proyecto Final Integrador (Desarrollo Individual)**  
-> **Autor:** Juan Carlos Carrillo Viveros  
+> **Autor:** Juan Carlos Carrillo Viveros (`217O02237`)  
+> **Institución:** Instituto Tecnológico Superior de Xalapa  
+> **Docente:** Miguel González García  
+> **Repositorio:** https://github.com/2410JCCV/acadpulse-ml-proyecto-final  
 > Sistema contenerizado de extremo a extremo para importar, limpiar, transformar, analizar y visualizar datos académicos, además de entrenar, comparar y seleccionar automáticamente un modelo de aprendizaje automático para predecir el riesgo de reprobación estudiantil.
 
 ---
@@ -65,8 +68,8 @@ El sistema se ejecuta mediante **Docker Compose** con 3 servicios colaborando so
 
 ### 1. Clonar el repositorio
 ```bash
-git clone <URL_DEL_REPOSITORIO>
-cd HSN_proyecto_final
+git clone https://github.com/2410JCCV/acadpulse-ml-proyecto-final.git
+cd acadpulse-ml-proyecto-final
 ```
 
 ### 2. Levantar el sistema con escalado horizontal (2 réplicas de la API)
