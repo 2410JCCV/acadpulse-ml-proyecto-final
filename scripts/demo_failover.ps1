@@ -1,6 +1,6 @@
 ﻿<#
 .SYNOPSIS
-    Demuestra la tolerancia a fallos y recuperación automática al matar una réplica de 'api'.
+    Demuestra la tolerancia a fallos y recuperación automática ante la caída de una réplica de 'api'.
 #>
 $ErrorActionPreference = "Stop"
 
@@ -13,24 +13,33 @@ if ($apiIds.Count -lt 2) {
 
 $victimId = $apiIds[0]
 $victimShort = $victimId.Substring(0, 12)
+$restartsBefore = (docker inspect --format '{{.RestartCount}}' $victimId).Trim()
 Write-Host "Contenedores API activos: $($apiIds.Count)"
-Write-Host "Simulando fallo crítico en réplica: $victimShort (docker kill)..." -ForegroundColor Yellow
-docker kill $victimId | Out-Null
+Write-Host "Réplica seleccionada: $victimShort | RestartCount antes del fallo: $restartsBefore"
+Write-Host "Simulando caída del proceso uvicorn (SIGTERM a PID 1) en réplica $victimShort..." -ForegroundColor Yellow
 
-Write-Host "`n=== 2. Verificando continuidad del servicio inmediatamente tras el fallo ===" -ForegroundColor Cyan
-for ($i = 1; $i -le 6; $i++) {
-    $resp = Invoke-RestMethod -Uri "http://localhost:8080/health" -Method Get -TimeoutSec 5
-    Write-Host ("  Petición #{0:D2} durante fallo -> HTTP 200 OK | atendida por réplica sana: {1}" -f $i, $resp.instance_id) -ForegroundColor Green
-    Start-Sleep -Milliseconds 400
+try {
+    docker exec $victimId python -c "import os, signal; os.kill(1, signal.SIGTERM)" 2>$null
+} catch {
+    # Es esperado que docker exec termine al cerrarse el contenedor
 }
 
-Write-Host "`n=== 3. Esperando recuperación automática (restart: unless-stopped) ===" -ForegroundColor Cyan
-Start-Sleep -Seconds 6
+Write-Host "`n=== 2. Verificando continuidad del servicio inmediatamente tras la caída ===" -ForegroundColor Cyan
+for ($i = 1; $i -le 6; $i++) {
+    $resp = Invoke-RestMethod -Uri "http://localhost:8080/health" -Method Get -TimeoutSec 5
+    Write-Host ("  Petición #{0:D2} durante caída -> HTTP 200 OK | atendida por réplica: {1}" -f $i, $resp.instance_id) -ForegroundColor Green
+    Start-Sleep -Milliseconds 300
+}
+
+Write-Host "`n=== 3. Verificando recuperación automática de Docker (restart: always) ===" -ForegroundColor Cyan
+Start-Sleep -Seconds 4
+$restartsAfter = (docker inspect --format '{{.RestartCount}}' $victimId).Trim()
+Write-Host "Réplica $victimShort | RestartCount después del fallo: $restartsAfter (auto-reiniciada por Docker)" -ForegroundColor Yellow
 docker compose ps api
 
 Write-Host "`n=== 4. Confirmando balanceo nuevamente entre 2 réplicas ===" -ForegroundColor Cyan
 $seen = @{}
-for ($i = 1; $i -le 8; $i++) {
+for ($i = 1; $i -le 12; $i++) {
     $resp = Invoke-RestMethod -Uri "http://localhost:8080/health" -Method Get -TimeoutSec 5
     $seen[$resp.instance_id] = $true
     Write-Host ("  Petición #{0:D2} post-recuperación -> réplica={1}" -f $i, $resp.instance_id)

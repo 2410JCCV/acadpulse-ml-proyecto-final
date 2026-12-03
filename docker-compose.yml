@@ -10,7 +10,7 @@ services:
       - ./storage:/app/storage
     networks:
       - acadpulse_net
-    restart: unless-stopped
+    restart: always
     deploy:
       replicas: 2
     healthcheck:
