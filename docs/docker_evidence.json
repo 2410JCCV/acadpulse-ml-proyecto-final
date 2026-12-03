@@ -1,0 +1,10 @@
+{
+  "scaling_replicas_seen": 2,
+  "scaling_distribution": "d3815dbeab81: 7 reqs | cccbf8ce6e0f: 3 reqs (10/10 HTTP 200 OK)",
+  "failover_victim": "3440fba7c441",
+  "failover_ok_requests": 6,
+  "failover_total_requests": 6,
+  "restart_count_before": 0,
+  "restart_count_after": 1,
+  "post_recovery_replicas": 2
+}
