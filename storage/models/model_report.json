@@ -1,0 +1,87 @@
+{
+  "trained_at": "2026-12-03T19:56:29.513268+00:00",
+  "problem_type": "Clasificación binaria supervisada (Riesgo de Reprobación)",
+  "target_column": "en_riesgo",
+  "input_features": {
+    "numeric": [
+      "edad",
+      "semestre",
+      "asistencia_pct",
+      "horas_estudio_sem",
+      "tareas_entregadas_pct",
+      "calificacion_parcial_1",
+      "calificacion_parcial_2",
+      "materias_reprobadas_prev",
+      "promedio_parciales",
+      "indice_compromiso"
+    ],
+    "categorical": [
+      "carrera",
+      "modalidad",
+      "turno",
+      "beca"
+    ]
+  },
+  "selection_criterion": "Mayor F1-Score (desempate por ROC-AUC)",
+  "dataset_split": {
+    "total_samples": 506,
+    "train_samples": 404,
+    "test_samples": 102,
+    "test_size_ratio": 0.2,
+    "positive_class_rate_pct": 41.7
+  },
+  "best_model": "Random Forest",
+  "best_metrics": {
+    "model_name": "Random Forest",
+    "accuracy": 0.951,
+    "precision": 0.975,
+    "recall": 0.907,
+    "f1_score": 0.9398,
+    "roc_auc": 0.9933
+  },
+  "confusion_matrix": [
+    [
+      58,
+      1
+    ],
+    [
+      4,
+      39
+    ]
+  ],
+  "comparison_table": [
+    {
+      "model_name": "Random Forest",
+      "accuracy": 0.951,
+      "precision": 0.975,
+      "recall": 0.907,
+      "f1_score": 0.9398,
+      "roc_auc": 0.9933
+    },
+    {
+      "model_name": "Support Vector Machine (SVC)",
+      "accuracy": 0.9412,
+      "precision": 0.9302,
+      "recall": 0.9302,
+      "f1_score": 0.9302,
+      "roc_auc": 0.9917
+    },
+    {
+      "model_name": "Gradient Boosting",
+      "accuracy": 0.9314,
+      "precision": 0.9737,
+      "recall": 0.8605,
+      "f1_score": 0.9136,
+      "roc_auc": 0.9834
+    },
+    {
+      "model_name": "Logistic Regression",
+      "accuracy": 0.9118,
+      "precision": 0.8864,
+      "recall": 0.907,
+      "f1_score": 0.8966,
+      "roc_auc": 0.9886
+    }
+  ],
+  "model_path": "/app/storage/models/best_model.joblib"
+}

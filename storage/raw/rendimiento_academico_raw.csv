@@ -1,0 +1,561 @@
+id_estudiante,fecha_registro,edad,carrera,semestre,modalidad,turno,asistencia_pct,horas_estudio_sem,tareas_entregadas_pct,calificacion_parcial_1,calificacion_parcial_2,materias_reprobadas_prev,beca,calificacion_final
+EST-1436,24/02/2026,18,contaduria publica,2,Híbrida,Matutino,84.6,9.2,67.1%,80.4,"81,3",0,No,79.1
+EST-1263,2026-07-04,22,Contaduría Pública,4,Presencial,Matutino,"61,7","1,1",56.2,36.6,41.8,4,No,37.0
+EST-1259,2026-05-24,21,Administración de Empresas,2,Presencial,Matutino,"88,9",9.2,88.7,76.3,83.4,1,1,83.2
+EST-1037,2026-06-07,18,Ingeniería Industrial,4,Híbrida,Matutino,86.2,12.5,100.0,85.1,84.6,2,No,78.7
+EST-1182,2026/06/21,22,Administración de Empresas,6,En Línea,Nocturno,74.4%,12.6,68.0,88.1,68.8,0,No,72.9
+EST-1318,2026/02/18,20,contaduria publica,6,Online,Matutino,77.3,10.1,67.6,69.3,77.1,1,No,74.7
+EST-1508,2026-05-20,22,Contaduría Pública,2,Presencial,Matutino,94.3%,13.9,84.9,81.5,"80,8",1,1,"80,6"
+EST-1530,2026-04-24,20,CONTADURIA,6,Presencial,Vespertino,77.9,8.7,78.8,80.1,69.4,3,si,"67,4"
+EST-1314,2026-03-24,21,Ciencia de Datos,6,Híbrida,Vespertino,100.0,12.7,"100,0",100.0,91.6,0,No,"100,0"
+EST-1267,2026-02-15,20, Contaduria Publica ,2, PRESENCIAL ,Vespertino,"81,6","12,5",77.8,82.2,"76,0",1,No,87.7
+EST-1135,11/07/2026,21,ciencia de datos,5,Presencial,Matutino,95.8,16.1,91.8,87.3,91.6,0,Sí,90.2
+EST-1165,2026/01/19,22,Ciencia de Datos,1,En Línea,Matutino,81.0%,10.9,78.8%,80.8,"86,9",1,Sí,82.6
+EST-1065,2026-05-25,24,Contaduría Pública,8,Híbrida,Matutino,"78,1",6.4,68.4,69.5,"68,5",1,No,53.6
+EST-1308,2026-02-23,22,Lic. Ciencia de Datos,4,Híbrida,Matutino,92.5,7.0,"96,4",72.2,93.9,0,No,"86,3"
+EST-1220,2026-07-11,22,Ciencia de Datos,3, PRESENCIAL ,Matutino,"94,3",15.5,97.3,"92,1",86.6,1,Sí,94.3
+EST-1293,2026-06-30,19,Contaduría Pública,6,Presencial,Nocturno,"100,0",14.1,93.3,85.8,88.5,0,No,"94,2"
+EST-1506,2026-04-07,19,Ciencia de Datos,4, PRESENCIAL ,Matutino,68.6,6.0,70.5%,53.6,67.6,2,No,"58,2"
+EST-1480,2026-04-16,20,Administración de Empresas,6,Presencial,Vespertino,"92,5",14.1,89.4,"97,3","74,0",0,Sí,90.1
+EST-1164,2026-03-04,20,Administración de Empresas,9, PRESENCIAL ,Matutino,59.7,5.9,64.4,54.2,63.8,2,No,"49,2"
+EST-1405,23/01/2026,23,Ingeniería Industrial,8,Presencial,nocturno,"75,0",8.5,69.8%,67.3,"68,5",1,si,72.0
+EST-1469,2026-02-23,23,Administración de Empresas,9,En Línea,Matutino,94.2,17.7,100.0,84.6,93.0,1,NO,95.6
+EST-1385,2026-06-08,27,Contaduría Pública,9,Híbrida,vespertino,"91,0",14.2,90.1,91.2,97.1,0,No,97.5
+EST-1079,2026/06/05,23,Contaduría Pública,7,Presencial, MATUTINO ,87.3,15.5,92.9%,"75,7",88.6,1,Sí,82.7
+EST-1446,2026-02-22,24,Contaduría Pública,9,Híbrida, VESPERTINO ,97.7%,9.4,79.7,82.8,73.2,1,No,73.3
+EST-1488,2026-06-06,20,Ingeniería en Sistemas,1,Híbrida,Vespertino,100.0%,23.2,"93,6",100.0,"89,8",0,0,100.0
+EST-1511,2026-06-19,24,Ciencia de Datos,6,Presencial,Matutino,66.9,"7,5",60.8,58.4,"46,3",3,Sí,42.2
+EST-1414,2026-05-02,20,Ciencia de Datos,3,Presencial, VESPERTINO ,83.9,12.9,75.9,91.9,86.3,0,Sí,88.8
+EST-1350,2026-04-05,20,ADMIN. EMPRESAS,3,Presencial,Matutino,67.6,"13,4",68.7,68.1,"61,3",3,Sí,"56,1"
+EST-1015,01/04/2026,21,CONTADURIA,5,Híbrida,Matutino,68.5,4.8,65.4,57.9,61.6,2,Yes,61.2
+EST-1457,2026-06-17,24,Administración de Empresas,7,Híbrida,Nocturno,72.3,"9,4",71.8%,81.1,"55,5",2,NO,"70,4"
+EST-1390,2026-02-27,21,Ingeniería en Sistemas,1,En Línea,Vespertino,100.0,19.5,100.0%,"93,1",95.6,0,No,89.1
+EST-1089,2026-02-05,21,ingenieria en sistemas,3,Presencial,Matutino,74.6,null,58.5,72.4,64.4,3,No,"68,1"
+EST-1208,2026-05-31,22,Administración de Empresas,1,Presencial,Matutino,87.3,13.8,"73,8",85.7,"85,8",0,No,81.7
+EST-1078,2026-02-14,22,Administración de Empresas,4,Híbrida,Vespertino,"86,5",10.2,85.5%,74.1,69.4,1,No,"83,6"
+EST-1501,2026-02-13,23,Ing Sistemas,3,Presencial,Vespertino,70.4,11.6,79.8,67.7,null,2,No,"69,7"
+EST-1003,2026-04-15,24,Ciencia de Datos,5,Híbrida,Vespertino,88.3,15.9,83.3,"78,1","75,2",2,NO,71.6
+EST-1411,24/05/2026,20,Ingeniería en Sistemas,7,Presencial,Matutino,80.1,11.2,"64,4","57,5","73,0",1,Sí,62.9
+EST-1216,2026-06-24,25,Ingeniería en Sistemas,7,EN LÍNEA,Matutino,77.1%,11.3,67.2,59.7,85.9,2,SI,75.4
+EST-1172,2026-04-08,24,Ingeniería Industrial,7,Híbrida,Matutino,65.0,7.3,75.1,"59,6",70.1,3,No,"60,3"
+EST-1236,2026-02-03,23,Contaduría Pública,4,Presencial,Matutino,76.6,8.0,66.0,"64,2",65.5,2,No,65.3
+EST-1479,2026/03/11,19, Administracion ,5,En Línea,Vespertino,76.0,12.9,73.5,65.5,82.4,2,No,63.3
+EST-1528,2026-06-04,21,Ingeniería Industrial,9,En Línea,Matutino,99.4,"17,8","97,0",90.1,81.8,0,SI,92.3
+EST-1430,2026-05-18,21, Contaduria Publica ,5,En Línea,matutino,83.7,7.9,72.8,84.8,"85,3",0,No,"80,7"
+EST-1098,2026/03/10,24,Ciencia de Datos,7,HIBRIDA,Matutino,88.2,16.7,95.5,99.3,94.3,0,Sí,91.1
+EST-1213,2026-03-12,22,Ingeniería en Sistemas,8,Híbrida,Matutino,86.5,13.8,76.3,76.0,84.4,1,No,78.2
+EST-1529,2026-05-30,20,Ciencia de Datos,1,Presencial,Nocturno,94.6,14.3,68.0,87.4,85.7,0,Sí,91.1
+EST-1490,2026/02/11,20,Ciencia de Datos,4,Híbrida,Vespertino,"78,5",9.1,75.0,82.2,81.7,0,si,92.5
+EST-1387,2026/03/23,25,Contaduría Pública,8,HIBRIDA,Matutino,86.5%,11.4,90.6,90.5,80.8,0,No,80.4
+EST-1039,2026-06-05,22,Ciencia de Datos,4,En Línea,Matutino,56.5,9.6,60.2,59.3,54.7,3,NO,54.6
+EST-1099,2026-01-28,23,Ciencia de Datos,8,Presencial, MATUTINO ,82.8,9.4,70.2,74.8,64.0,2,NO,64.7
+EST-1423,2026-05-12,23,Ingeniería Industrial,4, PRESENCIAL ,Nocturno,83.2,"9,2",71.0,55.1,59.5,2,Sí,64.5
+EST-1169,2026-01-15,21, Contaduria Publica ,7,Híbrida, NOCTURNO ,72.7,"8,6",80.9%,"74,1","80,5",2,No,"74,4"
+EST-1151,12/07/2026,21,Contaduría Pública,2, PRESENCIAL ,Matutino,54.3,1.0,52.2,51.7,50.8,3,Yes,40.1
+EST-1395,2026-04-15,20,Contaduría Pública,2,Híbrida,Vespertino,80.2,"13,0",90.2,"85,7",76.4,2,Sí,81.1
+EST-1158,2026-07-10,19,Ingeniería en Sistemas,1,Híbrida,Matutino,,7.3,69.4,89.1,67.7,2,Sí,76.7
+EST-1464,2026-03-17,24,Ingeniería Industrial,3,En Línea, NOCTURNO ,79.7,11.7,81.2,67.5,72.4,0,No,76.7
+EST-1180,2026-02-21,22,Contaduría Pública,3,Presencial,Vespertino,91.7,"16,1","77,9",67.9,76.6,1,No,77.4
+EST-1319,2026-01-29,20,Ingeniería Industrial,1,HIBRIDA,matutino,83.9,13.0,84.6,84.8,81.7,2,No,82.0
+EST-1355,05/04/2026,17,Administración de Empresas,1,Presencial,Vespertino,91.1,14.5,83.1%,84.1,"83,4",1,No,87.1
+EST-1250,2026-06-28,24,Ingeniería Industrial,6,Híbrida,Vespertino,75.5,9.0,77.4,62.6,75.2,2,No,68.6
+EST-1317,05/06/2026,17,Administración de Empresas,1,En Línea,Matutino,59.0,8.7,82.0,61.5,"75,9",1,No,"76,2"
+EST-1419,2026-06-19,19,Administración de Empresas,7,Híbrida,Matutino,99.3,"20,1",94.4,97.8,92.9,0,Yes,92.9
+EST-1307,2026-04-26,24,Ingeniería en Sistemas,9,En Línea,Matutino,73.1,"6,8",66.9,72.7,"53,1",3,Sí,65.0
+EST-1049,2026-04-23,25, Ing Industrial ,5,Híbrida,,69.4,6.5,55.7%,54.9,50.1,4,1,37.6
+EST-1345,04/05/2026,21,Contaduría Pública,6,Presencial,Matutino,78.9,11.0,86.7,75.9,"83,9",0,No,71.3
+EST-1454,2026/03/31,22,Contaduría Pública,2,Presencial,matutino,84.4,11.1,77.1,88.8,"80,4",1,No,"93,3"
+EST-1020,04/02/2026,19, Administracion ,1,Híbrida,Matutino,"83,7",11.4,77.3,,79.7,2,NO,68.3
+EST-1366,2026-06-09,24,Administración de Empresas,9,Presencial,Vespertino,"96,4",13.7,82.8,80.7,82.1,0,0,88.9
+EST-1412,02/04/2026,20,Ingeniería Industrial,2,Presencial ,Nocturno,null,"6,0",71.6%,67.0,"74,6",2,No,72.9
+EST-1456,2026-03-14,25,Ingeniería Industrial,9,En Línea,Matutino,84.7,10.7,91.0,86.0,84.3,3,Sí,"82,1"
+EST-1295,2026-03-27,19,Ingeniería Industrial,1,Híbrida,Nocturno,80.2%,7.4,73.2%,"77,5",62.1,3,Sí,"66,9"
+EST-1369,2026-06-21,25,Ing Sistemas,7,Presencial,matutino,91.3,"17,1",100.0,94.2,"98,4",0,Sí,91.5
+EST-1373,2026-02-08,19,Ciencia de Datos,1,En Línea,Nocturno,91.5%,13.9,83.7,"80,8","79,5",0,No,86.0
+EST-1270,2026-06-06,19,Administración de Empresas,1,Presencial,Matutino,87.8,13.6,68.2,79.1,"81,9",1,No,"73,2"
+EST-1313,2026-06-11,21,ADMIN. EMPRESAS,6, Híbrida ,nocturno,100.0%,18.8,95.5,93.2,100.0,0,si,"100,0"
+EST-1205,2026-01-30,24,Administración de Empresas,7,Presencial,Matutino,65.9,9.9,70.7%,65.9,70.3,1,No,"67,2"
+EST-1160,2026/03/21,9,Ingeniería Industrial,1,Presencial, MATUTINO ,64.7,4.3,56.0,54.5,51.2,3,no,56.4
+EST-1379,2026-06-05,24, CIENCIA DE DATOS ,2,Presencial,Vespertino,100.0%,"17,3","100,0",100.0,"96,3",0,0,90.5
+EST-1524,13/05/2026,22,Contaduría Pública,5,Presencial ,Vespertino,72.9,7.0,"74,2",71.0,59.1,2,No,-15
+EST-1432,2026-04-15,21,Ingeniería Industrial,8, PRESENCIAL ,Vespertino,100.0,22.9,100.0,"95,9","93,4",0,No,97.5
+EST-1209,2026-04-03,26,ingenieria en sistemas,8,hibrida,Nocturno,87.0%,"13,1",95.8,82.5,100.0,0,Sí,91.1
+EST-1393,16/04/2026,27,Contaduría Pública,8,Presencial ,Matutino,70.1,"9,8",70.5,"72,6",81.0,3,No,67.3
+EST-1073,2026/05/20,25,Ingeniería en Sistemas,9,Presencial,Matutino,82.1,12.4,"86,8","80,0",80.6,1,No,80.5
+EST-1087,2026-06-04,24,Ingeniería en Sistemas,8,En Línea,Matutino,68.2,1.0,53.6,"53,8",61.1,3,Sí,57.0
+EST-1512,2026-05-09,23, Administracion ,2,Presencial,Matutino,90.4,"15,7",94.7%,87.9,87.6,0,si,88.5
+EST-1005,2026/02/12,22,Ingeniería Industrial,7,Presencial,Matutino,63.4,1.0,63.5%,55.7,43.4,4,NO,"49,0"
+EST-1264,2026-03-23,24,Contaduría Pública,8,Híbrida,Nocturno,"95,8",15.7,99.8,"92,3",73.6,0,No,"91,3"
+EST-1127,27/01/2026,19,Ingeniería en Sistemas,1,Presencial,Matutino,85.9,11.1,83.7,78.8,83.5,1,Sí,72.7
+EST-1036,2026-03-31,20,Ingeniería Industrial,2,Presencial,Matutino,91.8,10.3,73.8%,"66,6","80,9",2,No,76.3
+EST-1088,01/06/2026,22,Contaduría Pública,2,presencial,Matutino,95.5,10.1,82.4,"68,6","77,6",0,No,86.8
+EST-1494,2026-03-15,23,Ing Sistemas,5,Presencial,Vespertino,74.8,6.7,63.4,63.6,64.3,2,No,"56,8"
+EST-1294,2026-01-19,24,Contaduría Pública,8, PRESENCIAL ,Vespertino,47.2%,1.7,57.0,44.2,47.1,4,Yes,31.6
+EST-1042,2026-04-09,21,Ingeniería en Sistemas,7,Presencial,Vespertino,86.9,18.4,89.7,97.8,92.4,0,NO,100.0
+EST-1346,12/06/2026,19,Ingeniería en Sistemas,25,En Línea,Matutino,73.0,11.7,55.2,80.4,53.6,1,No,66.9
+EST-1325,07/06/2026,23,Ingeniería Industrial,6,Presencial,Vespertino,84.6,8.4,"83,7",72.3,69.9,2,No,79.0
+EST-1297,2026-05-18,24,Ingeniería en Sistemas,7,presencial, MATUTINO ,72.4,8.0,66.3,64.0,75.4,2,No,61.2
+EST-1093,25/01/2026,23,ADMIN. EMPRESAS,9,Presencial,Matutino,69.3,5.4,61.0,70.5,65.4,4,Sí,68.4
+EST-1050,19/05/2026,19,Ciencia de Datos,4,en linea,Matutino,"80,2",8.6,80.7,79.3,"88,6",0,Sí,77.3
+EST-1010,2026-03-22,22, CIENCIA DE DATOS ,6,N/A,Matutino,"82,5",9.4,70.6,84.4,80.4,0,No,80.4
+EST-1378,03/02/2026,22,  ING. SISTEMAS ,5,Online,Matutino,78.0,15.1,"80,3","89,6",68.5,0,0,"75,2"
+EST-1080,2026-07-05,18,Ingeniería en Sistemas,1,Presencial , NOCTURNO ,83.9,9.4,81.0,75.3,76.4,0,Sí,"73,4"
+EST-1359,2026-05-05,20,Ciencia de Datos,3,Presencial,Matutino,96.9%,"15,2",93.7,"92,8","95,4",0,No,"93,2"
+EST-1410,2026-04-16,22,Ingeniería en Sistemas,3,Presencial,Matutino,100.0,17.0,100.0,96.2,97.8,0,No,92.0
+EST-1424,15/05/2026,17,Administración de Empresas,2,Híbrida,Nocturno,61.2,1.0,43.1,"40,9","50,0",3,0,40.8
+EST-1518,2026-04-13,22,contaduria publica,6,Presencial,Matutino,94.0,9.5,"88,3",80.9,"76,6",2,No,71.7
+EST-1252,2026-07-09,22,Ingeniería Industrial,4,Híbrida, MATUTINO ,"88,9",15.2,90.0%,89.9,78.6,2,Sí,80.7
+EST-1438,2026-03-09,19,Ciencia de Datos,5,Presencial,Nocturno,"97,8",23.3,100.0,"100,0","100,0",0,Sí,99.3
+EST-1413,2026-03-28,20,administracion de empresas,7,hibrida,matutino,60.9,1.2,51.0,49.4,49.9,4,Sí,"40,3"
+EST-1402,2026/07/02,17,Ciencia de Datos,2,,Matutino,"97,8","16,5","95,4","89,3",82.1,0,Sí,83.7
+EST-1527,02/03/2026,19,Administración de Empresas,1,Híbrida,Vespertino,67.3,3.2,57.2,60.5,65.4,2,No,54.3
+EST-1027,2026-06-29,23,Ciencia de Datos,5,En Línea,Matutino,"83,7",12.1,N/A,72.7,"61,2",2,No,63.3
+EST-1277,22/06/2026,-4, Contaduria Publica ,2,Presencial,Nocturno,73.5%,8.5,65.0,70.0,64.1,2,si,57.0
+EST-1162,2026/04/26,21,CONTADURIA,2,Presencial,Vespertino,93.1,16.3,100.0,96.3,90.4,0,Sí,"93,7"
+EST-1063,2026-02-07,23,Administración de Empresas,9,Presencial,Matutino,74.6,"8,5",76.9,78.9,75.5,1,Sí,78.2
+EST-1155,2026-06-07,25,Ingeniería en Sistemas,9,Presencial,Nocturno,56.5,1.0,"38,8",38.1,45.0,2,No,40.8
+EST-1154,2026-03-17,26,Ingeniería en Sistemas,3,Presencial,Matutino,70.4,8.6,71.5,"54,4","59,0",1,No,56.6
+EST-1374,2026-04-01,18,ingenieria en sistemas,2,Presencial,Matutino,100.0%,17.1,100.0%,99.3,97.8,0,No,96.5
+EST-1448,2026/04/27,24,Ingeniería en Sistemas,3,Presencial,Matutino,84.3,"6,2",71.6,61.4,72.3,2,SI,73.2
+EST-1049,2026-04-23,25, Ing Industrial ,5,Híbrida,,69.4,6.5,55.7%,54.9,50.1,4,1,37.6
+EST-1237,2026-05-11,20,Contaduría Pública,3,En Línea,Vespertino,"73,1",5.6,79.2,62.0,60.4,1,No,71.8
+EST-1178,22/04/2026,23,Contaduría Pública,2,En Línea, VESPERTINO ,"87,7",15.4,80.8,80.3,88.0,1,No,80.2
+EST-1466,2026-02-16,24,Contaduría Pública,1,presencial,Matutino,85.6%,"13,7",73.4,91.6,"77,4",1,Sí,82.3
+EST-1223,2026-05-08,17,Ingeniería Industrial,3,linea,Nocturno,92.6,14.9,95.0%,"100,0",72.9,1,si,100.0
+EST-1230,2026/04/17,22,Ingeniería Industrial,9,Híbrida,Matutino,75.5,"6,7",55.2,55.2,41.6,3,No,57.6
+EST-1201,26/03/2026,23,Ingeniería Industrial,1,Híbrida,Vespertino,68.6,7.9,66.2,68.7,"73,2",2,No,83.1
+EST-1498,04/05/2026,24,Contaduría Pública,8,Híbrida,Vespertino,93.5,14.2,97.1,92.5,"90,5",0,No,82.7
+EST-1328,2026-06-24,23,Contaduría Pública,9,Presencial,Matutino,97.1,15.2,"81,7",94.8,86.9,0,Sí,91.5
+EST-1187,09/04/2026,22,CONTADURIA,7,Híbrida,Vespertino,66.2,3.8,62.2,"80,3",51.4,2,No,"60,0"
+EST-1282,2026-05-25,22,Administración de Empresas,9,presencial,Vespertino,75.2,4.6,79.7,78.2,68.0,0,si,"66,5"
+EST-1184,2026-02-25,21,Ingeniería en Sistemas,2,Presencial,Matutino,145%,7.2,55.8,56.2,49.1,3,no,57.3
+EST-1013,2026-04-30,24,Ingeniería en Sistemas,3,hibrida, MATUTINO ,N/A,5.5,67.5,75.0,54.1,2,NO,64.8
+EST-1279,2026-06-21,26,Ingeniería Industrial,7,Presencial,Matutino,70.1%,2.3,53.4,"60,0",66.3,2,No,60.7
+EST-1360,2026-06-22,25, Administracion ,7,Presencial,Matutino,70.2,"9,5",75.5,63.2,72.0,1,No,68.2
+EST-1232,2026-05-11,23,Ingeniería en Sistemas,2,Presencial,Vespertino,86.4,12.7,82.0,65.6,75.3,0,No,80.5
+EST-1047,2026-06-08,23,Contaduría Pública,6,En Línea,Vespertino,81.4,13.0,86.9,77.4,88.0,1,No,91.9
+EST-1133,2026/06/17,22,Administración de Empresas,6,Híbrida, MATUTINO ,79.7,1.9,65.2,58.9,"57,4",3,No,59.1
+EST-1278,02/06/2026,20,ciencia de datos,3,Presencial,Vespertino,97.4,16.2,94.5,100.0,92.3,0,Sí,95.3
+EST-1476,2026-05-26,23,Administración de Empresas,7,Híbrida,Matutino,84.0%,10.1,"79,2",83.9,86.1,0,No,71.9
+EST-1102,10/06/2026,20,Ingeniería en Sistemas,4,Híbrida,Matutino,84.6,"8,1",93.0,92.8,88.8,2,No,"89,3"
+EST-1123,2026-07-05,22,ingenieria industrial,9,Presencial,Matutino,63.8,8.2,65.9,85.2,60.2,1,Sí,75.4
+EST-1029,2026-04-28,19,contaduria publica,1,Híbrida,Vespertino,85.2,8.4,81.8,"63,7",74.8,0,0,65.3
+EST-1166,22/04/2026,18,Ingeniería en Sistemas,2,En Línea,Vespertino,87.2,"14,7",84.9,79.3,80.0,1,No,"76,5"
+EST-1392,2026-02-17,19,Ciencia de Datos,2,En Línea,Nocturno,83.6,"9,8",78.3,83.5,75.9,1,No,84.0
+EST-1014,2026-04-09,24,Ingeniería en Sistemas,2,En Línea,Matutino,82.3%,9.1,75.0,67.0,78.6,1,no,72.7
+EST-1364,2026-07-09,26,Lic. Ciencia de Datos,8, Híbrida ,Vespertino,77.5%,8.7,74.4,83.6,78.5,1,Sí,88.4
+EST-1030,2026/03/30,23,Contaduría Pública,5, PRESENCIAL ,Vespertino,75.6,9.5,null,66.8,82.5,2,NO,76.6
+EST-1316,2026-06-27,22,Ingeniería Industrial,4,Híbrida,Matutino,73.0%,4.8,66.4,"57,7","57,0",3,No,43.3
+EST-1120,26/06/2026,23,Ingeniería en Sistemas,1,presencial,Vespertino,92.1,12.9,89.8%,82.3,88.8,0,No,"85,0"
+EST-1377,2026-06-21,24,Ingeniería Industrial,6,presencial,Matutino,85.3,"15,7",90.0,66.6,78.0,0,NO,"86,3"
+EST-1426,2026-03-30,19,Ingeniería Industrial,3,Híbrida,Matutino,75.1,9.8,69.9,66.4,75.4,0,0,75.6
+EST-1433,2026/03/26,17,Ingeniería en Sistemas,2, PRESENCIAL ,Matutino,85.0%,"11,2",74.0,87.6,75.6,0,No,79.2
+EST-1452,12/05/2026,21,Ingeniería Industrial,3,Presencial,vespertino,80.9,6.0,"81,5",54.6,61.7,3,No,67.3
+EST-1437,2026/01/19,23,ingenieria en sistemas,4,presencial, MATUTINO ,61.1,5.4,66.9,68.5,47.2,4,No,"51,5"
+EST-1239,2026/05/19,17,Ingeniería en Sistemas,1,En Línea,Matutino,61.1,6.2,57.1,"70,7","55,2",2,No,60.2
+EST-1185,2026-02-14,24, CIENCIA DE DATOS ,4,Presencial,Vespertino,"84,7",7.7,73.3%,69.5,67.0,1,No,62.4
+EST-1067,2026-07-08,22,Ingeniería Industrial,8,Presencial,Matutino,76.7,11.4,"76,5","65,8",75.0,3,No,"77,0"
+EST-1081,2026-02-08,21,Contaduría Pública,3,Presencial,vespertino,100.0%,"17,4",N/A,89.3,85.4,0,No,89.8
+EST-1072,2026-06-19,25,Ingeniería Industrial,7,Híbrida, NOCTURNO ,78.2,"13,3",74.6,N/A,71.1,0,No,72.1
+EST-1306,2026-03-15,18,Ciencia de Datos,5,Presencial,matutino,70.5,11.3,76.4,90.5,89.1,0,Sí,"82,8"
+EST-1335,2026-05-15,23,Administración de Empresas,6, PRESENCIAL ,,80.8,9.5,84.2,"73,2","84,2",1,Sí,84.4
+EST-1191,2026-05-29,24,Ingeniería Industrial,6,Presencial ,Nocturno,62.6,4.6,"37,7","46,5",47.0,4,NO,49.2
+EST-1109,2026-03-27,29,Ingeniería en Sistemas,8,Híbrida,Vespertino,82.6,10.3,88.0,100.0,"93,5",0,Sí,95.4
+EST-1429,17/05/2026,19,Administración de Empresas,2, Híbrida ,Vespertino,,18.1,100.0,99.9,100.0,0,1,93.0
+EST-1336,2026-03-12,20,Administración de Empresas,3,En Línea, NOCTURNO ,"98,8","12,0",94.8%,"93,5","96,2",0,No,97.3
+EST-1298,14/06/2026,23,Ingeniería en Sistemas,7,En Línea,nocturno,"88,2","14,1",69.5,68.9,74.5,1,Sí,79.5
+EST-1192,2026-05-07,20,Ingeniería en Sistemas,5, PRESENCIAL ,Matutino,70.5,"9,0",76.4%,74.9,"69,4",2,Sí,64.8
+EST-1153,2026-06-26,20,ingenieria en sistemas,2,En Línea,Matutino,75.2%,12.8,73.7,"72,4","87,7",0,1,"75,1"
+EST-1234,2026-05-21,26,Contaduría Pública,7,Híbrida,Matutino,"81,0","14,6",79.3,"89,7",95.3,1,No,89.3
+EST-1478,21/05/2026,24,Contaduría Pública,3,Presencial,Matutino,"84,4",12.4,86.2,79.6,87.6,1,No,77.4
+EST-1085,2026-04-30,22,Administración de Empresas,2,Híbrida,Vespertino,79.3,9.0,75.9%,"73,5",74.3,2,No,71.0
+EST-1150,2026-05-24,19, Administracion ,3,Híbrida,Matutino,55.3,1.0,52.3,52.2,53.7,4,0,42.6
+EST-1152,2026-03-08,23,Administración de Empresas,9,Híbrida,Vespertino,71.3,6.7,73.3,54.6,"73,1",2,no,56.7
+EST-1136,2026-02-13,21,Ingeniería Industrial,9,presencial,Vespertino,68.9%,5.6,"52,7",42.0,51.5,4,No,44.3
+EST-1168,2026/06/06,26,Ingeniería Industrial,8, Híbrida ,Matutino,75.5,"13,8","78,0",73.9,67.6,1,No,71.4
+EST-1339,2026-06-20,21,Contaduría Pública,2,EN LÍNEA,Vespertino,83.6,9.1,87.9,91.2,"78,8",0,Yes,"81,7"
+EST-1134,2026-06-26,21,Contaduría Pública,2,Híbrida, MATUTINO ,86.1,9.6,84.1,76.8,76.1,3,no,68.6
+EST-1389,2026/05/04,23, Ing Industrial ,6,Presencial,Vespertino,86.6,7.4,70.7,"75,0","65,8",2,NO,67.4
+EST-1396,2026-01-23,24,Ingeniería Industrial,2,En Línea,Matutino,78.8,14.1,84.3,83.0,"83,1",0,0,81.5
+EST-1059,2026/07/13,23,Ciencia de Datos,6,Presencial,Matutino,93.9%,13.2,75.5,67.8,74.3,2,No,76.1
+EST-1286,2026-06-09,23,Ingeniería en Sistemas,3,Presencial ,Nocturno,68.9,"4,1",60.3,62.6,"56,0",2,Sí,"62,1"
+EST-1470,2026-04-11,23,Ingeniería Industrial,7,Presencial,Vespertino,74.6,14.5,74.0,72.2,64.6,1,Sí,71.1
+EST-1179,2026/01/22,21,Contaduría Pública,5,Presencial, MATUTINO ,76.7,11.4,89.0,"73,4",86.7,0,no,76.7
+EST-1202,2026-04-13,23,Ing Sistemas,5, Híbrida ,Matutino,80.0,"9,0",60.8,71.8,70.9,1,Sí,62.9
+EST-1493,2026-04-26,19,Administración de Empresas,25,Presencial, MATUTINO ,93.0,10.3,97.4,86.8,78.2,0,Sí,87.6
+EST-1362,2026-07-03,19,Administración de Empresas,-2,Presencial ,Matutino,63.8,"9,1",56.3,52.9,67.4,3,No,61.1
+EST-1199,2026-07-14,23,Ingeniería Industrial,2,Híbrida,Nocturno,95.8,10.6,86.0,"71,9",80.6,1,No,79.2
+EST-1022,26/06/2026,18,Administración de Empresas,3,Presencial ,vespertino,88.3,6.7,72.0,82.1,75.6,0,No,90.3
+EST-1028,2026-03-24,20,Contaduría Pública,1,Híbrida,Matutino,73.9,10.0,66.7,46.3,57.0,3,No,53.6
+EST-1521,2026-02-21,23,Contaduría Pública,4,En Línea,matutino,85.4,11.9,68.1,69.3,78.4,2,Sí,74.4
+EST-1204,2026-06-16,20,Ciencia de Datos,2,Híbrida,Matutino,98.4,17.3,85.2,80.9,"82,3",2,No,"77,2"
+EST-1477,2026-01-17,24,Ingeniería en Sistemas,6,En Línea,vespertino,210,"16,0",91.5,95.7,95.4,0,No,"95,9"
+EST-1137,21/06/2026,22,CONTADURIA,4, Híbrida ,Vespertino,99.2,21.4,100.0,100.0,92.4,0,No,94.3
+EST-1214,2026-02-27,24,contaduria publica,9,En Línea,Matutino,42.7%,1.0,23.3,44.4,31.9,5,No,23.9
+EST-1337,04/03/2026,21,Contaduría Pública,4, Híbrida ,Matutino,100.0%,20.2,100.0,"98,1",96.8,0,No,"95,3"
+EST-1258,2026-01-26,22,Contaduría Pública,5,En Línea,Matutino,"73,4","14,1","75,2",54.6,73.6,2,No,48.5
+EST-1348,2026/02/09,29,Ciencia de Datos,9,Presencial,Vespertino,70.7,12.0,"75,8",77.1,"75,3",1,no,"73,9"
+EST-1463,2026-01-27,26,Ingeniería Industrial,7,Presencial,Nocturno,87.5,-8,88.1,74.8,"64,3",1,No,84.9
+EST-1311,10/06/2026,23,Contaduría Pública,8,Presencial , VESPERTINO ,70.4,null,"65,9",78.8,"70,1",2,No,70.3
+EST-1405,23/01/2026,23,Ingeniería Industrial,8,Presencial,nocturno,"75,0",8.5,69.8%,67.3,"68,5",1,si,72.0
+EST-1017,15/02/2026,24,Administración de Empresas,3,en linea,Vespertino,84.0,"7,3",72.0,77.7,64.9,1,0,79.1
+EST-1177,08/03/2026,19, Contaduria Publica ,9,Híbrida,vespertino,53.3,1.0,54.7%,49.4,52.2,3,No,49.7
+EST-1304,2026-04-23,20,Ingeniería Industrial,4,Híbrida,Nocturno,"76,4","14,8",83.3,83.6,"98,3",2,No,84.2
+EST-1517,2026-06-27,25,  ING. SISTEMAS ,5,Presencial,Matutino,72.1,null,65.6,85.2,70.1,2,NO,72.9
+EST-1176,2026-06-16,21,Ingeniería en Sistemas,5,presencial,Matutino,79.0,null,89.0,"87,2","82,6",1,No,90.8
+EST-1347,2026-07-06,21,Lic. Ciencia de Datos,1,En Línea,Matutino,84.1,5.9,"70,6",94.6,65.8,1,No,78.1
+EST-1380,2026-06-02,22,Ingeniería Industrial,1,En Línea,Vespertino,83.7,12.9,79.8,80.4,67.5,2,Sí,64.9
+EST-1459,2026-04-11,17,Administración de Empresas,2,Híbrida,Matutino,62.5,5.7,66.4%,68.2,"61,0",3,1,72.1
+EST-1241,2026-06-19,20,Ingeniería en Sistemas,1,Híbrida,Vespertino,100.0,"16,7",100.0,100.0,86.0,0,si,85.2
+EST-1352,23/06/2026,26,Ingeniería en Sistemas,7,Presencial,Vespertino,76.7,"9,8","75,3","73,2",70.2,1,no,"81,8"
+EST-1292,2026-04-11,17,Lic. Ciencia de Datos,2,Presencial,Nocturno,81.5,13.0,87.3,81.3,"72,6",2,NO,74.5
+EST-1302,2026/03/24,25,Administración de Empresas,8,Híbrida, VESPERTINO ,76.1,"9,6",81.3%,83.4,62.0,1,Sí,62.6
+EST-1186,2026/04/01,21,Ingeniería Industrial,2, PRESENCIAL ,Matutino,70.9,8.0,64.2%,63.0,"58,1",2,Sí,61.5
+EST-1428,2026/05/31,21,CONTADURIA,2,En Línea,Matutino,83.6,"9,7",64.4,"68,5","70,0",1,No,62.9
+EST-1305,2026-01-22,22,Ciencia de Datos,6,En Línea,Vespertino,90.3,12.3,90.9,82.6,79.9,1,No,78.2
+EST-1035,2026-04-15,21,Lic. Ciencia de Datos,4,hibrida,Vespertino,56.2,1.0,"53,9",44.3,57.1,2,No,48.6
+EST-1367,08/06/2026,20, Ing Industrial ,1,Híbrida,Matutino,86.0,8.8,80.1,"82,0",67.3,1,No,74.0
+EST-1484,2026/02/21,21,Contaduría Pública,6,presencial,Vespertino,94.7,"18,4",100.0,81.3,93.7,0,No,93.8
+EST-1248,2026-02-13,20,Administración de Empresas,1,Presencial,Nocturno,76.3,"8,3",66.7,"71,3",64.2,2,No,"76,3"
+EST-1260,08/07/2026,21,Ingeniería Industrial,1,Presencial,Vespertino,76.4,7.6,77.9,61.5,67.8,2,No,66.3
+EST-1016,2026/02/07,20,Ciencia de Datos,5,Presencial,Matutino,91.7,"12,7",80.0,92.5,91.0,0,Sí,98.3
+EST-1257,2026-05-15,21,Ciencia de Datos,4,Presencial, VESPERTINO ,77.8%,-8,56.3,63.3,69.9,3,Sí,62.9
+EST-1468,2026/03/15,24,Ingeniería en Sistemas,7,Presencial,Matutino,"55,9",3.0,50.8,50.3,54.6,3,No,42.0
+EST-1407,2026-05-08,19,Ingeniería en Sistemas,5,Híbrida, VESPERTINO ,"94,2","12,9",84.1,72.4,89.4,0,No,94.9
+EST-1227,13/02/2026,18,ciencia de datos,1,presencial,Matutino,89.5%,"13,9",89.9,97.4,"86,4",1,No,"91,5"
+EST-1054,29/05/2026,18,ingenieria industrial,2,En Línea,Vespertino,76.9,"9,5",70.7,77.5,"72,6",1,No,67.5
+EST-1372,23/04/2026,20,administracion de empresas,2,Presencial ,Matutino,79.1,9.5,88.7,"80,9","86,5",1,si,86.3
+EST-1467,2026-06-28,21,Ingeniería en Sistemas,7,Presencial,Nocturno,76.2,"13,8",84.1,84.6,"70,5",1,No,"75,9"
+EST-1258,2026-01-26,22,Contaduría Pública,5,En Línea,Nocturno,"73,4","14,1","75,2",54.6,73.6,2,No,48.5
+EST-1188,2026-02-14,26,Ingeniería en Sistemas,8,HIBRIDA,Matutino,74.6,13.3,95.6%,"80,4",89.4,0,NO,85.5
+EST-1012,2026/02/03,22,Ciencia de Datos,9,Presencial,Matutino,78.6,5.6,"85,7","70,0",63.3,2,No,"74,9"
+EST-1462,2026-05-09,19,Ciencia de Datos,5,En Línea,Matutino,82.1,13.2,83.0,75.7,92.6,1,No,81.8
+EST-1060,2026-06-05,22,Contaduría Pública,3,Híbrida,Matutino,88.0%,13.7,93.6,99.2,"87,0",1,No,100.0
+EST-1041,2026-06-18,18,ADMIN. EMPRESAS,2,Híbrida,matutino,65.4%,1.4,59.7,57.7,47.5,3,No,50.0
+EST-1381,09/06/2026,22,Contaduría Pública,5,Presencial,Matutino,68.7,"2,8",53.9,57.2,66.6,3,Sí,"53,8"
+EST-1045,31/05/2026,22,Ciencia de Datos,9,Híbrida, VESPERTINO ,84.6,,93.1%,77.2,87.4,1,No,"79,8"
+EST-1500,2026-03-20,22,Contaduría Pública,2,hibrida,Vespertino,82.3,9.3,80.9,75.7,75.6,2,no,70.9
+EST-1386,2026-04-17,20,ADMIN. EMPRESAS,4,Presencial ,Matutino,81.2,7.3,77.4,82.6,"80,9",0,No,"84,4"
+EST-1310,2026-02-22,20,Administración de Empresas,4,Presencial,Matutino,57.5%,"5,1",58.7,45.6,51.0,2,No,"39,7"
+EST-1342,17/06/2026,19, Administracion ,1,linea,Matutino,75.8,12.7,57.8%,null,66.2,2,No,60.0
+EST-1147,2026-01-26,21,Ingeniería en Sistemas,6,Presencial ,Nocturno,67.9,6.5,64.1,"46,0","51,3",3,No,"53,0"
+EST-1161,2026-02-04,22,ciencia de datos,6,Presencial,Matutino,"89,0","16,4",91.6%,72.8,79.3,0,No,"77,2"
+EST-1025,07/05/2026,21,Ingeniería Industrial,3,En Línea,Matutino,71.8,9.9,73.1,81.6,57.8,1,Sí,72.5
+EST-1356,2026-01-26,21,Ingeniería en Sistemas,1,En Línea,Matutino,60.8%,5.3,65.2,66.1,70.2,3,Sí,70.1
+EST-1007,2026/02/01,22,Ingeniería en Sistemas,6,Presencial,Matutino,84.6%,8.1,61.5,72.3,"66,0",2,Sí,"71,9"
+EST-1043,21/01/2026,22,Contaduría Pública,5,Presencial,matutino,56.4,"2,3",45.2%,"44,5",25.6,4,No,39.1
+EST-1327,2026/03/19,20, CIENCIA DE DATOS ,9, PRESENCIAL ,Vespertino,73.0,1.9,54.6%,59.5,50.7,4,Sí,59.1
+EST-1520,2026-03-22,23,Contaduría Pública,9,Híbrida,Nocturno,70.5,10.1,N/A,60.8,67.9,2,NO,"71,9"
+EST-1116,2026-07-09,22,administracion de empresas,4,Presencial,Matutino,71.6,"13,0",66.1,"63,5",82.1,1,0,76.8
+EST-1353,05/04/2026,19,Ingeniería en Sistemas,1,Presencial, MATUTINO ,98.0,12.7,"83,1",80.1,83.0,1,No,81.2
+EST-1092,2026-02-18,24, CIENCIA DE DATOS ,7,linea,Vespertino,69.3,9.7,62.5,66.4,65.9,2,No,58.0
+EST-1507,2026/06/17,19,Ingeniería Industrial,3,EN LÍNEA,Vespertino,92.9,11.7,81.6,"84,6","82,8",1,No,77.8
+EST-1090,2026-07-02,23,Administración de Empresas,7, PRESENCIAL ,Vespertino,72.5,8.0,66.0,54.7,71.6,2,Yes,62.9
+EST-1404,2026-03-20,25,  ING. SISTEMAS ,9,En Línea,vespertino,90.3,"17,1",91.0,97.5,100.0,0,Sí,87.2
+EST-1287,23/04/2026,22,Ingeniería Industrial,4,Presencial,Vespertino,87.8,"15,5",75.5,88.3,"87,1",1,No,82.0
+EST-1442,2026-05-13,22, Administracion ,9,Presencial,Nocturno,94.1,"16,8",89.2,98.9,100.0,0,no,94.8
+EST-1143,2026/04/13,23,Ciencia de Datos,7,En Línea,Nocturno,85.0,13.2,"77,4",94.3,"86,7",0,0,"94,9"
+EST-1514,31/05/2026,20, CIENCIA DE DATOS ,4,Híbrida,Matutino,92.1,"5,6",78.2,"80,8",63.7,1,si,"76,4"
+EST-1046,2026-04-04,20,ingenieria industrial,4,presencial,Matutino,95.7,16.2,85.5,75.8,91.7,0,No,82.0
+EST-1052,25/03/2026,23,Administración de Empresas,9,Presencial,Matutino,89.1%,11.0,80.9,78.9,"78,2",2,No,95.8
+EST-1170,2026-06-28,22,Administración de Empresas,8, Híbrida ,Vespertino,80.1,13.3,76.4,85.3,"79,2",2,Sí,"76,3"
+EST-1299,2026-06-29,23,ciencia de datos,5,Híbrida,nocturno,86.2,11.8,87.4,79.1,null,1,NO,73.6
+EST-1111,02/02/2026,20,Ingeniería Industrial,7,Híbrida,Matutino,100.0,"22,2",100.0%,96.1,89.3,0,No,100.0
+EST-1439,2026/05/27,18,Ing Sistemas,3,Híbrida,Matutino,80.6,12.4,90.8,77.0,85.1,1,No,"85,9"
+EST-1004,2026/06/01,26, Ing Industrial ,7,En Línea,Matutino,96.9%,17.0,97.0,99.0,94.4,1,1,150
+EST-1086,2026-04-22,25, Ing Industrial ,8,Presencial,Vespertino,145%,10.1,99.5,"88,8",100.0,1,No,"89,3"
+EST-1397,2026-03-07,20,Ingeniería en Sistemas,5,En Línea,Vespertino,88.1%,15.6,N/A,79.3,"86,4",1,Sí,92.1
+EST-1486,2026-05-11,21,Ingeniería Industrial,4,Híbrida,Matutino,100.0,"22,8",100.0,99.3,96.8,0,Sí,100.0
+EST-1503,2026-03-04,21,Administración de Empresas,8,Presencial ,Matutino,92.6,"13,0",95.2,87.1,83.1,1,No,"69,1"
+EST-1312,2026-07-11,19,Ciencia de Datos,1,Híbrida,Vespertino,93.1,15.6,95.7,88.4,98.8,1,Sí,91.5
+EST-1333,2026-06-04,24, Administracion ,9,Híbrida,Vespertino,64.4,8.3,61.0%,64.6,61.0,1,NO,79.6
+EST-1275,2026-01-21,23,Ciencia de Datos,7,En Línea,Nocturno,"92,1","14,5",89.7,95.9,"74,0",0,Sí,88.9
+EST-1161,2026-02-04,22,ciencia de datos,6,Presencial,Matutino,"89,0","16,4",91.6%,72.8,79.3,0,No,"77,2"
+EST-1122,2026/07/01,21, Ing Industrial ,4,Presencial,Vespertino,78.8,10.1,79.2,68.2,64.6,0,No,53.5
+EST-1444,2026-01-17,24,Contaduría Pública,8,Presencial,Matutino,80.6,11.1,85.7,75.3,86.3,0,No,84.8
+EST-1048,16/05/2026,22,Contaduría Pública,3,En Línea,Matutino,83.0,"19,2",100.0,91.4,97.7,1,No,91.9
+EST-1480,2026-04-16,20,Administración de Empresas,6,Presencial,Vespertino,"92,5",14.1,89.4,"97,3","74,0",0,Sí,90.1
+EST-1400,2026/02/14,21,Administración de Empresas,5,Híbrida,Nocturno,84.8,6.7,67.6%,82.0,77.0,2,SI,"61,6"
+EST-1513,2026-05-06,9,Ingeniería Industrial,3,presencial,Matutino,91.5,12.8,84.2,92.4,86.4,0,Sí,"75,6"
+EST-1502,2026-06-10,23,Lic. Ciencia de Datos,4,Presencial,Nocturno,82.7%,10.8,72.2%,83.9,79.4,0,NO,83.5
+EST-1210,2026-06-12,19,Ingeniería en Sistemas,3,Presencial,Nocturno,80.4,10.3,null,78.8,66.8,1,No,"63,0"
+EST-1218,2026-07-11,22,Ingeniería en Sistemas,4,En Línea,Matutino,88.2%,15.3,87.7,100.0,74.6,0,Sí,"87,5"
+EST-1132,2026-02-04,24,ADMIN. EMPRESAS,8,En Línea,Matutino,74.7,4.2,68.7,65.5,60.8,3,No,60.8
+EST-1019,2026-03-12,21,Ingeniería Industrial,7,Presencial,matutino,69.7,1.0,64.5,64.5,50.6,3,No,54.2
+EST-1323,2026-04-18,23,Ingeniería Industrial,6,Híbrida,Matutino,78.0,8.5,75.2,66.1,67.4,2,Sí,"66,4"
+EST-1491,26/02/2026,27,Administración de Empresas,8,Híbrida,Matutino,74.6,7.8,85.4,91.6,66.1,0,Sí,83.5
+EST-1486,2026-05-11,21,Ingeniería Industrial,4,Híbrida,Matutino,100.0,"22,8",100.0,99.3,96.8,0,Sí,100.0
+EST-1317,05/06/2026,17,Administración de Empresas,1,En Línea,Matutino,59.0,8.7,82.0,61.5,"75,9",1,No,"76,2"
+EST-1114,2026-02-26,23,Contaduría Pública,7,Presencial,matutino,99.5,13.7,"78,3","95,5","89,6",0,Sí,93.0
+EST-1070,2026/06/28,23,Contaduría Pública,9,Presencial,Nocturno,74.3,"8,9",71.1,"73,2","76,5",1,0,81.3
+EST-1226,2026/07/12,20,Ingeniería Industrial,2,Híbrida,Matutino,94.5,14.7,81.8,84.2,88.1,1,Sí,91.8
+EST-1281,2026/01/31,22,ingenieria en sistemas,3,EN LÍNEA,Matutino,90.0,"17,1",80.1%,88.3,77.5,0,No,"86,3"
+EST-1303,2026-03-19,21,Ingeniería Industrial,8,Híbrida,Vespertino,100.0,12.1,84.4,85.0,88.2,1,Sí,88.4
+EST-1038,2026-03-27,22,Ingeniería en Sistemas,6,Presencial,Matutino,75.7%,1.0,"68,2","59,0",57.9,3,Sí,"72,7"
+EST-1274,2026-07-07,25,Ing Sistemas,9,Híbrida,Vespertino,93.2,13.2,82.3,77.3,86.8,1,no,77.2
+EST-1421,2026-04-27,24,Contaduría Pública,7,Presencial,Matutino,70.0,5.8,66.8%,61.4,60.5,1,No,57.5
+EST-1240,2026/04/09,23,Contaduría Pública,7,Online,Vespertino,82.9,10.7,81.7,89.4,89.9,0,No,"89,9"
+EST-1523,2026-03-01,19,ingenieria en sistemas,3,,Nocturno,56.6,1.1,N/A,"66,9",N/A,4,No,"56,3"
+EST-1023,27/03/2026,22,CONTADURIA,5,Híbrida,Vespertino,85.1,12.8,75.4,77.1,"78,9",1,No,"75,4"
+EST-1460,01/03/2026,22,Administración de Empresas,3,Presencial,Vespertino,52.7,6.8,46.2,56.9,48.2,5,No,42.4
+EST-1495,2026/03/20,20,Ciencia de Datos,6,En Línea,Vespertino,87.5,10.0,97.5,89.8,91.1,0,No,84.7
+EST-1071,19/03/2026,22,Ingeniería en Sistemas,5,Presencial,Matutino,87.4,13.4,"85,7",77.8,74.6,1,No,82.4
+EST-1450,2026-03-12,20,Contaduría Pública,7,Híbrida,null,70.4,10.4,66.7,72.1,66.6,0,No,74.3
+EST-1053,09/05/2026,20, Contaduria Publica ,1,En Línea, MATUTINO ,81.2,"10,5",83.3,85.0,"84,9",0,No,78.9
+EST-1040,2026-02-11,23, Administracion ,9,Presencial,Vespertino,90.8,14.5,100.0,N/A,84.8,3,no,78.5
+EST-1388,2026-05-06,25,ingenieria industrial,8,Híbrida,Vespertino,57.5,2.5,55.6,49.1,44.8,4,No,37.7
+EST-1288,2026/05/12,21, Ing Industrial ,4, PRESENCIAL ,Matutino,74.1,"1,0",59.5,52.9,47.7,3,Sí,45.9
+EST-1221,2026-04-09,23,Ingeniería Industrial,8,En Línea,Nocturno,45.2%,1.0,37.4,"43,0",42.0,5,No,42.5
+EST-1117,2026/02/01,24,Ingeniería en Sistemas,7,Híbrida,Vespertino,78.6,6.8,53.8,66.9,66.4,2,NO,118.5
+EST-1253,11/05/2026,22,Administración de Empresas,5,Presencial,Nocturno,81.9,9.1,69.6,83.4,76.7,1,Sí,85.4
+EST-1171,2026-05-27,21,Ingeniería en Sistemas,2,Híbrida,Vespertino,,N/A,97.0,100.0,100.0,0,Sí,94.9
+EST-1273,12/03/2026,20,Ciencia de Datos,8,En Línea,Matutino,95.9%,10.5,73.7,77.6,87.8,1,no,83.4
+EST-1361,04/05/2026,23,Ingeniería Industrial,1,Presencial,Matutino,77.0%,9.8,79.4,78.5,82.0,0,no,82.8
+EST-1321,24/04/2026,22,Lic. Ciencia de Datos,2,en linea,Vespertino,90.1,13.3,"92,1",89.3,"89,5",0,SI,85.2
+EST-1324,26/03/2026,25,Ciencia de Datos,7,Presencial,Matutino,77.4,"14,6",71.0%,68.8,70.1,2,No,68.5
+EST-1399,2026-05-20,22,Contaduría Pública,8,Presencial ,Vespertino,100.0,10.3,99.0%,87.2,82.6,0,0,"89,4"
+EST-1492,23/01/2026,21,Ingeniería en Sistemas,5,presencial,Matutino,100.0,"22,4",100.0,"94,8",100.0,0,No,"89,1"
+EST-1461,2026-05-09,27,Ingeniería en Sistemas,9,Presencial, MATUTINO ,100.0,18.1,100.0,81.2,"97,3",0,No,87.4
+EST-1358,2026-02-11,21,Lic. Ciencia de Datos,4,En Línea,Matutino,71.1%,7.0,69.9,74.5,78.5,1,0,"70,8"
+EST-1101,2026-07-04,23,Ciencia de Datos,2,Presencial ,Matutino,71.8,"10,3",77.7,"70,3","55,0",2,No,62.7
+EST-1320,19/02/2026,23,Ingeniería Industrial,7,Presencial,nocturno,91.1,14.9,90.9,86.9,null,1,No,70.5
+EST-1242,2026-01-23,23,Ingeniería Industrial,2,En Línea,Nocturno,65.9%,"1,9",38.8,33.7,43.5,4,No,"29,6"
+EST-1195,15/06/2026,22, Administracion ,7,Híbrida,Matutino,73.8,4.1,71.0%,"59,0","60,7",2,No,65.6
+EST-1050,19/05/2026,19,Ciencia de Datos,4,en linea,Matutino,"80,2",8.6,80.7,79.3,"88,6",0,Sí,77.3
+EST-1183,2026-05-27,20,ingenieria en sistemas,4,Presencial,Matutino,94.6,"19,5",100.0,100.0,100.0,0,0,90.4
+EST-1289,12/07/2026,21,Contaduría Pública,2,Presencial,Nocturno,100.0,"18,9","100,0","97,8","93,5",0,Sí,78.8
+EST-1290,2026-07-06,23,Administración de Empresas,7,Presencial,N/A,"94,5",14.7,88.0,"83,9","88,2",0,Sí,88.2
+EST-1309,2026-06-12,24,Ingeniería en Sistemas,5,Presencial ,Matutino,100.0,"18,3",97.5%,100.0,98.3,0,Sí,91.2
+EST-1206,2026-01-24,20, Administracion ,5,Presencial,Matutino,99.2,17.5,90.3,99.4,93.6,0,No,93.8
+EST-1489,2026-06-12,24,ING. INDUSTRIAL,9,En Línea,Matutino,93.0,12.9,83.4,"88,6","90,1",0,No,84.8
+EST-1399,2026-05-20,22,Contaduría Pública,8,Presencial ,Vespertino,100.0,10.3,99.0%,87.2,82.6,0,0,"89,4"
+EST-1406,2026/01/30,23,Ingeniería Industrial,2,En Línea, MATUTINO ,61.3,"4,2",71.7,45.2,,4,No,"67,4"
+EST-1376,2026-01-25,18,Ingeniería en Sistemas,1,Presencial,Matutino,62.5,4.5,50.2,52.8,"54,5",3,0,45.8
+EST-1129,30/03/2026,25,Ingeniería Industrial,6,Presencial,Matutino,70.7,7.6,51.9,"63,1","55,8",4,Yes,52.8
+EST-1218,2026-07-11,22,Ingeniería en Sistemas,4,En Línea,Matutino,88.2%,15.3,87.7,100.0,74.6,0,Sí,"87,5"
+EST-1157,2026-07-07,22,administracion de empresas,1, Híbrida ,Vespertino,68.5,12.1,"92,3",59.5,82.3,0,No,78.3
+EST-1056,2026-03-03,23, Administracion ,8,Presencial,Vespertino,98.4%,8.4,100.0,96.1,95.7,0,Sí,100.0
+EST-1096,08/07/2026,17,Ingeniería en Sistemas,1, PRESENCIAL ,vespertino,100.0,"16,3",96.0,92.0,91.8,0,NO,90.8
+EST-1100,2026/05/03,20,Administración de Empresas,2,Híbrida,Vespertino,"90,2","19,4",77.4,"93,2",76.8,1,Sí,"77,7"
+EST-1247,2026-02-20,17, Ing Industrial ,2,Presencial, NOCTURNO ,"81,4","14,1","86,4",91.8,"68,5",1,Sí,73.3
+EST-1001,27/06/2026,21,Ingeniería en Sistemas,1,Híbrida,Matutino,"78,1",11.1,84.9,"78,7",87.7,1,No,"72,7"
+EST-1472,2026/06/24,20,Ingeniería en Sistemas,2,Híbrida,Matutino,86.1,14.2,79.8,"80,3",86.3,1,Sí,84.8
+EST-1363,2026-03-05,19,Administración de Empresas,2,En Línea,Nocturno,63.6,1.0,47.9,49.5,"38,9",5,No,"23,3"
+EST-1215,2026-07-12,23,Ingeniería en Sistemas,8,Presencial,Matutino,64.4,"6,4",58.0,58.1,48.1,6,No,"49,2"
+EST-1284,2026-07-08,22,Ingeniería Industrial,4,Híbrida,Nocturno,72.3,"10,9",76.9,"87,3",75.6,1,No,71.9
+EST-1168,2026/06/06,26,Ingeniería Industrial,8, Híbrida ,Matutino,75.5,"13,8","78,0",73.9,67.6,1,No,71.4
+EST-1497,2026-01-15,20,Contaduría Pública,2,Presencial,nocturno,70.5,8.7,55.0,67.2,68.0,1,No,"63,3"
+EST-1077,2026-05-13,22,Ingeniería en Sistemas,9,Presencial, MATUTINO ,81.8,12.1,72.8,65.2,"75,8",1,Sí,76.3
+EST-1434,2026-02-22,24,Ciencia de Datos,5,Híbrida,Vespertino,80.3,6.3,"61,5",55.1,"73,7",2,No,70.8
+EST-1508,2026-05-20,22,Contaduría Pública,2,Presencial,Matutino,94.3%,13.9,84.9,81.5,"80,8",1,1,"80,6"
+EST-1255,31/03/2026,20,Contaduría Pública,7,Presencial,Matutino,72.9,2.3,54.1,"56,7",67.3,2,No,51.4
+EST-1322,2026/02/10,21,Contaduría Pública,3,Presencial,,"86,7",10.1,84.3%,82.9,"84,0",1,No,"82,9"
+EST-1094,27/02/2026,24,ingenieria industrial,5, PRESENCIAL ,Matutino,97.5,22.1,100.0,81.5,100.0,0,No,92.8
+EST-1408,03/04/2026,23,Ciencia de Datos,3, PRESENCIAL ,Matutino,89.3,6.9,85.4,"85,0",85.8,1,Sí,83.8
+EST-1483,19/03/2026,25,Ciencia de Datos,6,Híbrida,Nocturno,"67,2",7.4,59.3,53.9,43.7,3,No,58.0
+EST-1315,12/03/2026,17, Administracion ,2, Híbrida ,Matutino,78.0,8.0,"67,1",63.0,70.1,3,No,65.0
+EST-1285,2026-05-27,135,Contaduría Pública,9,Híbrida,Vespertino,93.5,17.7,85.9,83.6,95.7,0,Sí,84.3
+EST-1028,2026-03-24,20,Contaduría Pública,1,Híbrida,Matutino,73.9,10.0,66.7,46.3,57.0,3,No,53.6
+EST-1126,11/05/2026,24,Contaduría Pública,9,Presencial,Nocturno,77.3,95,64.5,52.0,52.9,4,NO,53.8
+EST-1435,2026-03-06,24,Ingeniería Industrial,5,null,Nocturno,97.1,"10,9",93.1%,"95,1",87.3,0,No,"74,7"
+EST-1145,2026-03-27,21,Ciencia de Datos,9,Presencial,Vespertino,72.3,2.8,65.0,62.3,56.5,2,0,63.3
+EST-1124,22/06/2026,21,Ingeniería en Sistemas,8,En Línea,Vespertino,75.3,11.9,"71,2",74.6,"62,6",2,No,70.7
+EST-1473,2026-02-22,20,Lic. Ciencia de Datos,7,Presencial,Nocturno,87.6,11.5,89.4,98.5,96.6,0,No,"97,0"
+EST-1291,27/02/2026,19,Ingeniería en Sistemas,1,Híbrida,Matutino,89.5,12.7,"84,7","91,7",77.7,0,Yes,82.6
+EST-1033,11/07/2026,19,Ingeniería Industrial,1,Presencial ,Vespertino,88.8,15.3,95.5,100.0,"99,2",0,Sí,94.3
+EST-1011,17/01/2026,23,Contaduría Pública,5,linea,Matutino,72.9,6.1,66.7,55.1,70.9,3,NO,"64,5"
+EST-1207,2026-02-07,25,Ingeniería Industrial,9,En Línea,Matutino,69.0,8.4,70.6,"66,6",76.0,2,Sí,74.7
+EST-1159,2026-03-16,24,Contaduría Pública,7,En Línea,Matutino,67.1,3.5,63.8,47.5,47.0,4,NO,43.6
+EST-1265,2026-04-19,18,Contaduría Pública,5,Presencial,matutino,100.0,21.7,100.0,100.0,100.0,0,Sí,100.0
+EST-1458,2026/06/17,23,Ciencia de Datos,3, PRESENCIAL ,Nocturno,80.6,"6,4",80.2,"61,2",67.4,1,No,72.0
+EST-1525,2026-01-30,23,Contaduría Pública,2,presencial,Nocturno,95.7,18.7,97.7%,78.8,100.0,1,Sí,86.0
+EST-1051,2026/03/28,22,Administración de Empresas,4,Híbrida,matutino,59.9,"10,6",70.6,64.2,72.9,2,0,49.7
+EST-1509,2026/06/18,22,Contaduría Pública,5,En Línea,Matutino,"82,0",9.2,"84,6","75,8","76,8",1,no,"80,9"
+EST-1131,2026-03-13,26, Ing Industrial ,9,Híbrida,Vespertino,89.9,18.5,82.9,67.5,80.3,1,Yes,83.9
+EST-1268,2026/06/02,22,Lic. Ciencia de Datos,5,Presencial,Matutino,86.2%,"12,1",85.3,"84,7",90.1,1,Sí,87.4
+EST-1145,2026-03-27,21,Ciencia de Datos,9,Presencial,Vespertino,72.3,2.8,65.0,62.3,56.5,2,0,63.3
+EST-1056,2026-03-03,23, Administracion ,8,Presencial,Matutino,98.4%,8.4,100.0,96.1,95.7,0,Sí,100.0
+EST-1138,31/03/2026,23,Administración de Empresas,3,En Línea,matutino,76.0,11.6,75.8,79.7,75.7,1,No,"75,0"
+EST-1420,2026-07-06,17,Administración de Empresas,1,Presencial,Vespertino,67.8,6.9,"52,5","72,7",67.9,2,0,63.5
+EST-1449,27/02/2026,24,ADMIN. EMPRESAS,5,Presencial,Matutino,73.6,14.2,69.9%,86.2,76.8,0,No,70.9
+EST-1504,2026-07-05,22,Ingeniería Industrial,7,Presencial, NOCTURNO ,92.6,18.8,92.0,"100,0",91.1,0,Sí,91.2
+EST-1261,05/04/2026,19,Ingeniería Industrial,1,En Línea, NOCTURNO ,68.0,"4,2",63.2,58.2,"67,1",1,No,65.2
+EST-1283,2026-02-05,25,Ingeniería Industrial,8,Presencial,Matutino,83.0%,"14,1","80,3","82,3",84.2,1,Sí,76.9
+EST-1409,2026-06-01,19,Contaduría Pública,4,En Línea,Matutino,61.6,11.8,,64.1,74.1,2,Sí,"63,3"
+EST-1197,2026-01-28,26,Ing Sistemas,9,En Línea,Matutino,,"2,5",56.1%,49.4,"62,7",3,Sí,49.1
+EST-1249,2026-05-22,21,Ingeniería en Sistemas,6,Presencial,Vespertino,80.6,5.3,66.4,68.0,"53,0",3,No,"45,4"
+EST-1331,2026-02-12,22, Administracion ,3,EN LÍNEA,Matutino,78.2,12.5,79.4,83.9,81.0,1,Sí,75.0
+EST-1121,2026-02-17,23,Ciencia de Datos,1, PRESENCIAL ,Vespertino,72.8,13.4,74.1,76.6,81.6,1,No,67.9
+EST-1009,2026-07-12,26,Contaduría Pública,8,Presencial,Matutino,78.0,"8,6",66.4%,73.9,67.7,1,No,71.7
+EST-1487,29/01/2026,25,Ciencia de Datos,8,Presencial,Matutino,93.3,"18,8",96.6,82.9,"100,0",0,No,85.4
+EST-1225,2026-02-14,23,Ingeniería Industrial,9,Híbrida,Matutino,"92,0",18.4,98.1,88.9,100.0,0,Sí,96.6
+EST-1113,2026/02/26,20,ADMIN. EMPRESAS,8,linea,Matutino,86.3%,13.5,94.0,84.3,"81,8",1,No,88.1
+EST-1246,2026-06-06,20,Ing Sistemas,1,Presencial, MATUTINO ,100.0,-8,100.0,"97,5",99.6,0,no,100.0
+EST-1083,2026-06-02,26,Ingeniería Industrial,7,HIBRIDA,Matutino,81.5,9.9,"63,1",62.0,79.7,2,No,73.7
+EST-1139,2026-04-06,22,Contaduría Pública,4,En Línea,Vespertino,68.5,"8,8",74.9,67.9,"76,4",1,No,"78,2"
+EST-1447,16/05/2026,24,Administración de Empresas,6,N/A,Nocturno,76.3,"15,8",63.6,"86,1",81.7,0,no,86.2
+EST-1499,2026-02-07,23,ingenieria en sistemas,4,Híbrida,Vespertino,"75,9",15.5,75.9,77.3,null,2,0,68.8
+EST-1485,2026/06/01,24,Ciencia de Datos,4,linea,vespertino,95.4,18.8,"87,5",72.8,91.5,2,No,86.4
+EST-1526,2026/05/22,20,Administración de Empresas,7,HIBRIDA,Nocturno,"80,3",12.3,"76,1",70.3,76.8,2,No,69.0
+EST-1103,2026-05-27,22,Ingeniería en Sistemas,7,Presencial, MATUTINO ,100.0%,19.8,"100,0",95.9,100.0,0,Sí,91.0
+EST-1231,2026/07/07,20,Ingeniería en Sistemas,2, PRESENCIAL ,Matutino,80.1,9.3,79.9,56.6,62.7,1,No,"72,2"
+EST-1115,2026-02-04,17,Administración de Empresas,2,Presencial,matutino,82.8,"12,0",88.1%,80.6,88.1,0,Sí,80.8
+EST-1330,2026-04-11,22,  ING. SISTEMAS ,4,Presencial ,Vespertino,80.6,10.1,82.3,78.7,78.8,0,0,79.2
+EST-1156,2026-04-15,18,contaduria publica,9,Presencial, NOCTURNO ,"100,0","17,6",96.1,"93,2","87,2",0,SI,100.0
+EST-1179,2026/01/22,21,Contaduría Pública,5,Presencial, MATUTINO ,76.7,11.4,89.0,"73,4",86.7,0,no,76.7
+EST-1233,02/06/2026,17,Contaduría Pública,1,linea,Matutino,88.0,16.1,85.9,73.6,82.3,0,0,77.8
+EST-1301,02/03/2026,18,Ciencia de Datos,5,EN LÍNEA,N/A,91.1%,"13,9",93.7,92.8,91.8,0,1,93.0
+EST-1034,2026/06/14,22,Ingeniería Industrial,7,Híbrida, MATUTINO ,100.0,22.1,100.0,100.0,100.0,0,Sí,"98,8"
+EST-1272,30/06/2026,28,Ing Sistemas,9,Presencial,Nocturno,71.4,10.5,"59,0",72.8,70.5,1,No,59.1
+EST-1391,2026/04/15,20,Ingeniería en Sistemas,4,Híbrida,Matutino,"71,1","10,0",74.9,79.7,"68,9",1,0,81.6
+EST-1465,2026-05-19,19, Ing Industrial ,1,HIBRIDA,Matutino,70.5%,9.7,74.4,57.1,62.2,4,No,50.7
+EST-1243,2026-04-27,23, CIENCIA DE DATOS ,5,Presencial,matutino,97.1,11.0,96.7,"90,5","82,4",0,No,80.1
+EST-1475,2026-05-28,21,Ingeniería en Sistemas,8,Presencial, MATUTINO ,75.6,6.7,61.5,50.8,47.7,5,Yes,46.2
+EST-1394,2026-06-07,20,ingenieria industrial,5,Híbrida,Matutino,75.0,10.3,70.4%,79.8,77.1,2,NO,75.2
+EST-1219,2026-03-15,21,Contaduría Pública,6,Presencial,Matutino,69.4,3.0,"61,9",69.3,"70,1",2,NO,"67,3"
+EST-1091,2026-06-22,21,Ciencia de Datos,5,En Línea,Vespertino,"78,4",9.7,73.8,"61,6",64.1,3,si,"56,1"
+EST-1144,2026-05-19,22,Administración de Empresas,6,Híbrida, MATUTINO ,68.9,5.8,72.0,"61,5",63.5,3,No,"69,5"
+EST-1146,2026-05-23,22,Ingeniería en Sistemas,4,En Línea,vespertino,92.0%,"10,9",84.6,74.1,89.6,2,NO,78.8
+EST-1073,2026/05/20,25,Ingeniería en Sistemas,9,Presencial,Matutino,82.1,12.4,"86,8","80,0",80.6,1,No,80.5
+EST-1148,2026-06-28,22,Ingeniería Industrial,4,Presencial,Matutino,80.5,"11,1",88.3,"83,0",65.7,2,No,"75,1"
+EST-1478,21/05/2026,24,Contaduría Pública,3,Presencial,Vespertino,"84,4",12.4,86.2,79.6,87.6,1,No,77.4
+EST-1474,2026-05-20,22,Contaduría Pública,6,En Línea,Nocturno,86.1,11.1,88.2,96.2,80.0,2,No,76.1
+EST-1105,2026-05-06,23,Ciencia de Datos,4,Presencial,Nocturno,73.1,11.1,72.7%,"71,6",72.8,4,No,68.1
+EST-1149,2026-04-28,22,Contaduría Pública,1,En Línea, VESPERTINO ,53.3,"1,0",45.3,"42,8","48,6",4,Sí,31.8
+EST-1269,13/02/2026,20,Ingeniería Industrial,1,Presencial,Vespertino,"83,0",10.7,"69,5","85,1",82.4,1,No,78.0
+EST-1235,13/02/2026,17,Ingeniería Industrial,3,presencial,Matutino,90.1,11.4,80.4,90.6,82.6,0,No,80.2
+EST-1384,17/04/2026,23,ING. INDUSTRIAL,7,En Línea,Matutino,"79,8",8.2,78.3,79.0,74.9,2,No,76.8
+EST-1031,2026-06-03,25,Administración de Empresas,8,En Línea, NOCTURNO ,81.7,"7,5",70.5,"75,3","65,2",2,No,78.8
+EST-1427,21/04/2026,19,Administración de Empresas,3,En Línea,Vespertino,84.0,"11,0",77.4,64.5,66.2,2,no,69.5
+EST-1401,2026/05/01,24,Ciencia de Datos,3,Presencial,Nocturno,90.7,13.7,90.6,84.4,85.2,1,Sí,77.1
+EST-1032,2026/02/23,23,Ingeniería en Sistemas,8,Híbrida,Matutino,78.6,7.4,81.8%,73.7,66.6,0,NO,64.5
+EST-1082,08/06/2026,23,  ING. SISTEMAS ,9,en linea,Matutino,67.3,"7,2","84,5","62,8",57.8,2,No,59.7
+EST-1238,2026-01-31,19,Ciencia de Datos,7,Presencial,Matutino,78.0,10.9,81.9,"74,7",69.2,3,SI,75.7
+EST-1222,2026-01-20,24,Ingeniería en Sistemas,9,En Línea,Vespertino,89.8,10.6,88.9%,84.5,80.9,0,NO,79.6
+EST-1227,13/02/2026,18,ciencia de datos,1,presencial,Matutino,89.5%,"13,9",89.9,97.4,"86,4",1,No,"91,5"
+EST-1516,2026-04-21,19,Ingeniería Industrial,6,presencial,Vespertino,94.5,12.1,74.4,76.7,"92,0",0,0,92.2
+EST-1026,2026/01/30,21,CONTADURIA,2,En Línea,Matutino,77.0,10.5,77.9,74.4,69.1,2,Sí,67.6
+EST-1470,2026-04-11,23,Ingeniería Industrial,7,Presencial,Vespertino,74.6,14.5,74.0,72.2,64.6,1,Sí,71.1
+EST-1455,2026-05-27,26,Contaduría Pública,7,hibrida,Nocturno,88.4,9.1,73.5,,"62,3",2,No,70.6
+EST-1443,21/06/2026,20,Ingeniería en Sistemas,4,Presencial,matutino,69.1,"4,7",54.0,63.3,"59,1",1,No,52.0
+EST-1251,16/04/2026,24,Ingeniería en Sistemas,6,presencial,Vespertino,64.2%,9.3,70.5%,61.9,72.4,1,No,70.9
+EST-1125,2026-02-27,23,Contaduría Pública,3,Presencial,Vespertino,145%,17.2,85.4,"84,5","89,1",1,NO,88.8
+EST-1453,2026/04/14,25,Ingeniería Industrial,8,En Línea,Vespertino,"70,3",7.7,73.9,"76,7",67.0,0,Sí,64.7
+EST-1451,2026-01-25,18,Ingeniería Industrial,8,En Línea,Vespertino,68.8,5.3,69.6,"62,3",63.1,2,No,"64,0"
+EST-1341,2026-04-27,23,  ING. SISTEMAS ,4,Presencial , MATUTINO ,93.1%,"11,5",95.1,99.0,75.8,1,No,"88,0"
+EST-1097,07/02/2026,18,Ingeniería en Sistemas,1, PRESENCIAL ,Matutino,78.3,"7,8",78.0,63.8,"58,7",3,no,61.8
+EST-1181,2026-06-09,-4, Contaduria Publica ,4,Híbrida,matutino,88.8,"14,4","68,0","81,8",85.6,1,No,76.9
+EST-1200,2026-06-10,25,Ingeniería Industrial,7,Presencial,Nocturno,100.0,,88.6%,86.2,85.1,0,Sí,82.6
+EST-1471,2026-03-07,20,Ciencia de Datos,6,Híbrida,matutino,86.3,16.7,84.7,84.6,98.7,1,Sí,85.2
+EST-1075,2026-03-04,20,ingenieria en sistemas,1,En Línea,Matutino,60.3,3.8,61.1,53.4,51.8,4,SI,"48,2"
+EST-1326,2026-04-27,22,CONTADURIA,5,Presencial,Matutino,79.3,12.7,71.9,"79,1",78.6,0,No,"89,1"
+EST-1440,2026-06-28,25,administracion de empresas,8,Presencial,Nocturno,"82,8","12,4",76.7,75.0,79.8,2,No,79.9
+EST-1104,2026/04/10,23,Ingeniería en Sistemas,7,En Línea,Vespertino,74.2%,"7,4",70.0%,65.7,"80,1",3,Sí,75.2
+EST-1340,09/06/2026,20,Administración de Empresas,1,Presencial,Matutino,"62,6",3.1,65.2%,54.8,66.1,2,No,"61,4"
+EST-1228,2026-07-02,24,contaduria publica,1,Presencial,Nocturno,"85,2",12.8,83.2,"80,3",89.7,0,Sí,"93,1"
+EST-1141,13/07/2026,19,Administración de Empresas,2,Híbrida,Matutino,96.9,14.4,76.2,"89,6",94.5,0,Sí,"84,0"
+EST-1349,2026-03-18,24,Administración de Empresas,5,Híbrida,Matutino,72.3%,"7,6",N/A,"69,0",68.0,2,No,66.5
+EST-1266,19/06/2026,20,Ciencia de Datos,3,Presencial,Matutino,62.6,1.0,62.5,47.2,54.6,3,No,55.4
+EST-1338,2026-06-14,24,Administración de Empresas,8,HIBRIDA,Nocturno,97.5,15.5,88.4,77.4,96.6,0,SI,"81,0"
+EST-1194,2026-04-08,24,Administración de Empresas,8,Presencial,Matutino,75.0,8.4,59.5,67.8,70.8,2,No,118.5
+EST-1211,2026/03/02,20,Administración de Empresas,2,hibrida,Vespertino,90.9,"14,4",88.3,"87,3",77.4,1,Sí,84.7
+EST-1167,04/07/2026,24,Lic. Ciencia de Datos,2, PRESENCIAL ,Matutino,79.7%,12.3,88.3,75.6,"69,1",1,No,"79,9"
+EST-1189,2026-07-06,20,Administración de Empresas,8,HIBRIDA,Vespertino,78.0,10.7,80.7%,79.0,65.4,0,No,71.4
+EST-1445,2026-05-27,23,Ingeniería Industrial,2,Híbrida,Matutino,97.5,"12,1",92.5%,89.2,89.2,2,1,80.7
+EST-1064,2026-07-08,22,Contaduría Pública,2,Presencial,Matutino,95.1,"14,9",97.1,86.7,93.3,0,no,92.3
+EST-1403,2026/02/20,24,Ciencia de Datos,8,Online,,69.4,10.4,68.4,71.2,70.5,3,no,61.4
+EST-1332,2026/02/22,23,Ciencia de Datos,6,Presencial,Matutino,100.0,20.1,100.0%,92.9,95.4,0,No,98.6
+EST-1371,2026-06-29,24,administracion de empresas,7,En Línea,Vespertino,"93,3",14.2,91.2,80.1,"84,0",0,No,86.2
+EST-1076,2026-02-20,19,Contaduría Pública,4,Presencial,Matutino,"60,4",6.5,"67,9","57,9",52.6,3,No,"60,1"
+EST-1074,2026-05-02,23,ingenieria industrial,7,Presencial,Nocturno,100.0,20.9,100.0,"94,8",100.0,0,No,"98,0"
+EST-1229,2026-06-12,23,Ingeniería en Sistemas,9, PRESENCIAL ,Matutino,100.0,19.2,100.0,94.5,89.5,0,No,89.1
+EST-1106,12/07/2026,21,Contaduría Pública,1,Presencial,Nocturno,63.7%,"8,7",74.5,85.3,"80,6",1,Sí,89.9
+EST-1175,2026-02-17,19,Ingeniería Industrial,2,Presencial,vespertino,70.5,"11,1",74.5,75.5,80.2,1,No,68.0
+EST-1055,2026-05-13,21,Administración de Empresas,3,EN LÍNEA,Matutino,74.3,7.2,80.7,45.9,66.2,3,SI,53.7
+EST-1212,2026/05/06,26,Ingeniería Industrial,6,Híbrida,Nocturno,"85,1","10,2","79,6","75,7",79.0,2,No,"77,4"
+EST-1008,2026/05/09,24,Ciencia de Datos,7,Presencial ,Matutino,"100,0","18,0",96.3,87.0,97.9,0,0,94.5
+EST-1357,18/05/2026,23,Ciencia de Datos,2,Presencial,Matutino,83.5,9.7,86.4,80.9,77.9,1,No,83.5
+EST-1425,2026-06-12,22,Ingeniería en Sistemas,3,Presencial ,Vespertino,87.2,"15,2",82.2,"82,6",73.7,0,No,80.2
+EST-1057,29/01/2026,21,Ingeniería en Sistemas,7,Presencial,Vespertino,51.9,1.0,54.1,52.8,"44,5",3,Sí,"39,5"
+EST-1368,2026/02/23,23, Ing Industrial ,5,Híbrida,Nocturno,72.9,9.8,72.2,59.2,65.5,3,0,63.4
+EST-1108,2026-06-21,23,Lic. Ciencia de Datos,5,Presencial,Nocturno,93.5,10.9,93.2,"78,0",92.8,1,No,"86,1"
+EST-1334,2026/05/02,21,ciencia de datos,4,EN LÍNEA,Matutino,98.7,17.3,100.0,"95,6",93.8,0,1,87.9
+EST-1515,29/03/2026,22,Administración de Empresas,9,Híbrida,Vespertino,"75,9",12.7,93.5,74.3,76.4,0,No,78.3
+EST-1022,26/06/2026,18,Administración de Empresas,3,Presencial ,vespertino,88.3,6.7,72.0,82.1,75.6,0,No,90.3
+EST-1058,03/03/2026,25,Administración de Empresas,9,Presencial,Vespertino,90.2,13.7,80.6,76.4,"91,3",2,SI,89.1
+EST-1142,2026-07-09,22,Ingeniería Industrial,2, PRESENCIAL ,Nocturno,81.0%,11.9,82.6,65.1,82.1,1,no,70.7
+EST-1112,09/06/2026,19,Ingeniería en Sistemas,3,HIBRIDA,Nocturno,90.7,12.8,78.7,"75,1",85.1,1,no,79.5
+EST-1069,2026/03/07,23,Ingeniería Industrial,6,Presencial, MATUTINO ,67.7,"1,0",77.6,"48,9",68.4,3,Sí,59.8
+EST-1203,30/06/2026,22,Ingeniería Industrial,6,Presencial,Vespertino,94.4,14.4,89.2,"77,6",87.3,0,No,"90,3"
+EST-1351,05/02/2026,24,Ciencia de Datos,5,Presencial, MATUTINO ,81.1,15.0,73.0,83.5,75.8,1,No,80.7
+EST-1037,2026-06-07,18,Ingeniería Industrial,4,Híbrida,Vespertino,86.2,12.5,100.0,85.1,84.6,2,No,78.7
+EST-1375,2026-01-22,23,Ingeniería en Sistemas,6,Presencial,Matutino,84.4,9.0,79.4,90.3,85.6,0,Sí,"88,6"
+EST-1024,14/02/2026,23,Contaduría Pública,3,Presencial,Vespertino,63.6%,1.0,51.2,48.4,49.8,3,Sí,50.5
+EST-1382,2026-05-13,25,Ingeniería en Sistemas,8, PRESENCIAL ,Matutino,"66,2",4.3,70.8,"63,5",38.2,4,No,"45,0"
+EST-1499,2026-02-07,23,ingenieria en sistemas,4,Híbrida,Vespertino,"75,9",15.5,75.9,77.3,null,2,0,68.8
+EST-1119,2026-05-01,22,Contaduría Pública,2,presencial,Matutino,71.0,1.0,53.1,50.4,62.0,3,No,60.5
+EST-1021,2026-02-11,22,Contaduría Pública,1,En Línea, VESPERTINO ,75.5,10.8,70.4,67.8,"63,8",2,No,60.4
+EST-1365,2026-02-06,20,ING. INDUSTRIAL,3,linea,Matutino,75.8,"10,9",80.6%,64.4,90.9,0,Sí,118.5
+EST-1068,2026-05-08,22,Ingeniería Industrial,0,Presencial,Nocturno,74.9,12.1,79.1,77.6,79.6,2,si,72.7
+EST-1519,2026-04-25,21,Lic. Ciencia de Datos,1,Presencial,Matutino,97.4%,10.3,84.0,89.4,84.0,1,Sí,89.6
+EST-1344,16/02/2026,23,Administración de Empresas,2,Presencial,Vespertino,69.5%,8.2,71.1,73.7,61.0,2,Sí,51.9
+EST-1496,11/06/2026,19,Ingeniería en Sistemas,5,En Línea,Vespertino,94.5,"11,7",85.8,"71,7",77.8,1,Sí,76.0
+EST-1062,05/04/2026,22,Ingeniería Industrial,6,en linea,Matutino,"68,1","4,5",65.2,65.3,60.1,2,No,66.1
+EST-1298,14/06/2026,23,Ingeniería en Sistemas,7,En Línea,nocturno,"88,2","14,1",69.5,68.9,74.5,1,Sí,79.5
+EST-1329,2026-04-25,21,Contaduría Pública,4,Presencial,Matutino,100.0,21.5,100.0,"92,3",93.7,0,No,100.0
+EST-1417,03/02/2026,22,Ingeniería Industrial,6,Presencial,vespertino,55.5,4.1,52.1,48.4,58.1,4,Sí,51.0
+EST-1095,2026-02-07,25,Administración de Empresas,9,Híbrida,Vespertino,62.5,95,68.4,"72,0",59.6,2,No,58.8
+EST-1296,2026-03-08,23,Lic. Ciencia de Datos,2,Presencial,vespertino,"91,1",9.4,85.1,84.0,70.7,1,NO,82.4
+EST-1066,2026-01-23,21,Contaduría Pública,2,Presencial,Matutino,76.3,4.6,69.1,74.5,70.2,0,No,63.4
+EST-1354,2026-05-02,23,Ingeniería en Sistemas,2,Presencial,Vespertino,82.3,14.9,78.6,79.7,76.2,1,0,77.8
+EST-1492,23/01/2026,21,Ingeniería en Sistemas,5,presencial,Matutino,100.0,"22,4",100.0,"94,8",100.0,0,No,"89,1"
+EST-1383,2026/05/24,25,Administración de Empresas,6,Presencial,vespertino,91.4,"18,2",93.8,92.4,"84,5",0,Sí,88.3
+EST-1196,2026-06-26,22,Ingeniería en Sistemas,3,Híbrida,Matutino,71.7,10.0,84.5,90.2,"70,3",1,Sí,66.2
+EST-1003,2026-04-15,24,Ciencia de Datos,5,Híbrida,Matutino,88.3,15.9,83.3,"78,1","75,2",2,NO,71.6
+EST-1118,28/02/2026,22,Ingeniería Industrial,7, PRESENCIAL ,Vespertino,100.0,"18,2",100.0,78.7,96.8,0,No,90.9
+EST-1002,2026/04/22,21,Ingeniería en Sistemas,6,En Línea,Vespertino,70.7,11.6,71.7,71.8,N/A,0,No,"61,5"
+EST-1510,2026-03-17,25,Ingeniería Industrial,7,Híbrida,Vespertino,84.7,14.4,83.9,89.3,77.2,0,No,88.7
+EST-1262,2026-05-28,18,Ingeniería Industrial,3,Presencial,Nocturno,90.2,"9,2",82.5,81.7,85.3,0,No,80.6
+EST-1431,2026-03-15,21,Lic. Ciencia de Datos,5,Presencial,Matutino,78.5,9.5,82.8,79.9,"65,4",1,Sí,78.1
+EST-1128,07/03/2026,22,Ingeniería Industrial,7,Presencial, MATUTINO ,100.0,13.0,85.7,"73,9",94.0,0,NO,79.3
+EST-1256,2026/05/16,23,Ingeniería en Sistemas,8,Híbrida,Vespertino,76.0,7.8,61.8,72.4,59.3,1,No,60.3
+EST-1276,2026-02-15,19,Ingeniería en Sistemas,1,linea,Matutino,63.3,11.5,71.5,67.5,60.9,3,No,61.5
+EST-1295,2026-03-27,19,Ingeniería Industrial,1,Híbrida,Nocturno,80.2%,7.4,73.2%,"77,5",62.1,3,Sí,"66,9"
+EST-1422,2026-07-08,22,ingenieria en sistemas,7, Híbrida ,null,83.3,11.4,87.7,79.8,"72,9",1,No,74.9
+EST-1415,2026-05-10,25, Contaduria Publica ,6,Híbrida,Vespertino,62.0%,5.0,52.6,61.0,60.7,2,Yes,65.1
+EST-1140,07/04/2026,20,Administración de Empresas,2,Presencial,N/A,"97,8",15.4,"100,0",96.2,99.4,0,Sí,"95,9"
+EST-1353,05/04/2026,19,Ingeniería en Sistemas,1,Presencial, MATUTINO ,98.0,12.7,"83,1",80.1,83.0,1,No,81.2
+EST-1300,2026-02-06,17,Ingeniería en Sistemas,6,linea,matutino,"74,6",12.8,79.6,79.4,"80,4",1,si,"71,5"
+EST-1198,2026-07-02,19,Administración de Empresas,3,Presencial,Vespertino,64.1,1.3,49.6,56.0,40.2,4,No,42.0
+EST-1398,2026-02-20,20,Ingeniería en Sistemas,2,Híbrida,Matutino,210,5.1,79.9,72.6,"74,9",0,No,73.0
+EST-1217,2026-02-19,21,Ingeniería Industrial,4,Híbrida,Vespertino,59.2,1.0,54.9,61.6,49.2,2,No,50.8
+EST-1441,2026-03-02,21,Ingeniería Industrial,2,Híbrida,Matutino,96.4%,11.7,"91,7",96.1,"89,3",0,No,92.7
+EST-1061,2026-02-23,22, CIENCIA DE DATOS ,6,En Línea,Vespertino,76.3%,"7,9",69.9,67.8,"82,4",0,Sí,66.4
+EST-1244,20/06/2026,21,Ciencia de Datos,2,En Línea,Matutino,89.8%,10.2,"84,0",80.2,79.9,2,No,77.9
+EST-1505,30/06/2026,25,ING. INDUSTRIAL,5,linea,Vespertino,59.1%,6.2,67.1,50.7,57.1,2,No,"45,3"
+EST-1193,2026-06-15,22,Administración de Empresas,6,Presencial,Vespertino,73.4,3.7,53.8,"63,1",41.0,3,no,44.0
+EST-1280,2026-04-17,17,Ingeniería en Sistemas,1,Presencial,Matutino,87.9,12.9,76.8,86.4,81.8,1,Yes,84.5
+EST-1053,09/05/2026,20, Contaduria Publica ,1,En Línea, MATUTINO ,81.2,"10,5",83.3,85.0,"84,9",0,No,78.9
+EST-1006,2026-05-19,25,  ING. SISTEMAS ,9,Híbrida,Matutino,71.1%,9.2,61.6,"74,4",64.7,2,no,"61,4"
+EST-1418,27/01/2026,26, Ing Industrial ,8,Presencial,Nocturno,79.0,"10,2","78,5",80.9,"78,0",1,Sí,78.2
+EST-1245,2026/05/21,22,Administración de Empresas,3,Presencial,matutino,100.0,"19,6",100.0,100.0,95.9,0,NO,"94,3"
+EST-1522,2026-04-03,24,Ciencia de Datos,8,En Línea, VESPERTINO ,66.4%,7.4,58.6,59.2,65.7,2,0,"63,6"
+EST-1174,2026-04-14,22,Administración de Empresas,7,en linea, MATUTINO ,68.2,12.9,70.3,"71,1",66.4,1,No,66.5
+EST-1130,2026-02-24,21,Ingeniería en Sistemas,7,En Línea,Vespertino,67.5,"5,2",48.3,39.7,49.2,4,No,29.9
+EST-1224,2026-01-25,24,ingenieria industrial,5, PRESENCIAL ,Vespertino,83.7,11.5,93.2,84.3,84.1,0,Sí,81.5
+EST-1482,2026-02-01,23,Ingeniería Industrial,8,Híbrida,Matutino,73.1,"1,3",68.6,56.6,"57,8",2,No,65.6
+EST-1018,2026/02/19,19,Lic. Ciencia de Datos,4,Presencial,Matutino,78.7,7.9,71.8,64.8,73.5,2,Yes,"53,9"
+EST-1107,2026-04-20,23,Ingeniería en Sistemas,5,En Línea,Matutino,80.0,8.8,82.1,92.0,"91,6",0,No,100.0
+EST-1190,2026/06/10,26,CONTADURIA,7, PRESENCIAL ,Matutino,83.0,"7,0",62.1,71.5,"53,8",3,No,68.3
+EST-1173,2026-07-10,23,Ingeniería Industrial,9,Presencial,Vespertino,81.2,11.3,78.5,"76,8","83,4",1,No,71.6
+EST-1343,2026-02-26,19,Ciencia de Datos,6,EN LÍNEA,vespertino,63.6,10.4,58.0,52.1,60.9,1,No,59.2
+EST-1084,2026-03-31,20,ciencia de datos,2,Presencial,Matutino,61.7%,5.4,65.3,57.8,53.8,3,No,"56,8"
+EST-1254,2026/04/02,21,Ingeniería en Sistemas,3,Presencial ,matutino,75.2,12.4,75.4,"76,6",80.3,2,no,"64,7"
+EST-1163,16/06/2026,22, Administracion ,7,Híbrida,Vespertino,92.9,11.6,85.0,81.8,81.9,1,No,86.8
+EST-1271,06/06/2026,24,ingenieria industrial,7,Presencial,vespertino,48.3,1.0,49.0,43.4,41.2,3,No,43.0
+EST-1110,2026-06-09,25,contaduria publica,3,Híbrida,Matutino,"86,5",13.0,"96,1","86,9",85.7,1,NO,93.3
+EST-1506,2026-04-07,19,Ciencia de Datos,4, PRESENCIAL ,Matutino,68.6,6.0,70.5%,53.6,67.6,2,No,"58,2"
+EST-1416,21/01/2026,21,contaduria publica,5,Presencial,Matutino,"84,6",7.3,69.3,71.2,68.5,3,Yes,69.4
+EST-1370,2026-07-02,22,Contaduría Pública,8,Presencial, NOCTURNO ,64.7,"2,7",75.3,73.6,55.2,2,NO,"62,7"
+EST-1481,25/06/2026,24,Ciencia de Datos,7,Presencial,Matutino,65.9,3.1,"62,9",58.2,"63,8",3,1,53.8
+EST-1044,25/03/2026,24,Administración de Empresas,7,Presencial,matutino,82.5,10.2,84.4%,76.0,82.7,0,Sí,"79,1"
